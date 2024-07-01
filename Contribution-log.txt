@@ -5,3 +5,4 @@
 2024-07-02T03:20:31: refactor(nav): simplify routing logic
 2024-07-02T03:47:36: refactor(api): standardize error response format
 2024-07-02T03:58:47: wip
+2024-07-02T04:16:47: docs(readme): add setup instructions
