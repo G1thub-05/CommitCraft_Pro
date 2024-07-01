@@ -6,3 +6,4 @@
 2024-07-02T03:47:36: refactor(api): standardize error response format
 2024-07-02T03:58:47: wip
 2024-07-02T04:16:47: docs(readme): add setup instructions
+2024-07-02T04:42:19: feat(email): integrate SendGrid
