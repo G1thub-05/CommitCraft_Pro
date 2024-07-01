@@ -1,2 +1,3 @@
 2024-07-02T01:09:29: typo
 2024-07-02T01:15:29: feat(auth): add user registration endpoint
+2024-07-02T01:55:12: perf(bundle): enable tree-shaking
