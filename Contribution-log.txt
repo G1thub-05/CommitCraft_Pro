@@ -1,1 +1,2 @@
 2024-07-02T01:09:29: typo
+2024-07-02T01:15:29: feat(auth): add user registration endpoint
