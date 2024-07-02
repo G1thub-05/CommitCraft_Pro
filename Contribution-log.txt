@@ -8,3 +8,4 @@
 2024-07-02T04:16:47: docs(readme): add setup instructions
 2024-07-02T04:42:19: feat(email): integrate SendGrid
 2024-07-02T04:49:53: just committing
+2024-07-02T06:22:54: chore(lint): fix pre-commit hook errors
