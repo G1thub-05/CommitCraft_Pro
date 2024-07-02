@@ -17,3 +17,4 @@
 2024-07-02T11:42:49: docs(readme): add setup instructions
 2024-07-02T12:06:16: fix(api): correct calculation error in tax module
 2024-07-02T12:38:00: fix(perf): resolve memory leak in data stream
+2024-07-02T14:01:03: docs(api): document user endpoints
