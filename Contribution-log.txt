@@ -20,3 +20,4 @@
 2024-07-02T14:01:03: docs(api): document user endpoints
 2024-07-02T17:32:38: refactor(code): replace hardcoded constants
 2024-07-02T17:43:00: refactor(db): extract repository layer
+2024-07-02T18:11:03: feat(search): implement fuzzy search
