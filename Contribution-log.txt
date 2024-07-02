@@ -11,3 +11,4 @@
 2024-07-02T06:22:54: chore(lint): fix pre-commit hook errors
 2024-07-02T06:58:26: minor tweaks
 2024-07-02T07:26:49: refactor(nav): simplify routing logic
+2024-07-02T07:41:40: refactor(utils): remove unused helper functions
