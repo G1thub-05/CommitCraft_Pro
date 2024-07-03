@@ -39,3 +39,4 @@
 2024-07-04T03:56:10: refactor(css): migrate to CSS variables
 2024-07-04T04:03:36: refactor(nav): simplify routing logic
 2024-07-04T04:26:19: chore(husky): add commit-msg linting
+2024-07-04T04:29:21: polishing
