@@ -29,3 +29,4 @@
 2024-07-02T22:54:22: refactor(service): improve dependency injection
 2024-07-02T23:15:22: final touch
 2024-07-02T23:58:58: chore(lint): fix pre-commit hook errors
+2024-07-03T08:16:45: refactor(utils): remove unused helper functions
