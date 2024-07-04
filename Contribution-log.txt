@@ -48,3 +48,4 @@
 2024-07-04T10:04:05: chore(lint): fix pre-commit hook errors
 2024-07-04T10:08:46: perf(bundle): enable tree-shaking
 2024-07-04T11:45:37: updates
+2024-07-04T11:46:22: chore(build): remove legacy scripts
