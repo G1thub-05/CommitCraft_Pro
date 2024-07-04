@@ -42,3 +42,4 @@
 2024-07-04T04:29:21: polishing
 2024-07-04T06:12:49: chore(deps-dev): update jest to latest
 2024-07-04T07:19:35: fix(ui): fix overflow issue on mobile
+2024-07-04T07:45:22: refactor(service): improve dependency injection
