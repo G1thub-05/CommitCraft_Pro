@@ -51,3 +51,4 @@
 2024-07-04T11:46:22: chore(build): remove legacy scripts
 2024-07-04T12:01:39: ez patch
 2024-07-04T12:13:11: typo
+2024-07-04T12:27:35: perf(bundle): enable tree-shaking
