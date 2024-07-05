@@ -77,3 +77,4 @@
 2024-07-05T13:02:58: chore(deps): bump dependencies
 2024-07-05T13:22:51: minor tweaks
 2024-07-05T23:29:06: feat(profile): allow users to upload avatar
+2024-07-06T00:42:26: feat(cart): add 'save for later' functionality
