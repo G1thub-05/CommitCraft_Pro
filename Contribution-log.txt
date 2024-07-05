@@ -69,3 +69,4 @@
 2024-07-05T05:21:53: refactor(code): replace hardcoded constants
 2024-07-05T06:24:21: fix(deps): update vulnerable library version
 2024-07-05T08:02:28: minor tweaks
+2024-07-05T08:08:20: feat(email): integrate SendGrid
