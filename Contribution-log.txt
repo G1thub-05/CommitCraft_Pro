@@ -95,3 +95,4 @@
 2024-07-08T22:28:43: fix(forms): fix submit button disabled state
 2024-07-08T23:11:07: fix(search): handle empty queries gracefully
 2024-07-08T23:15:38: chore(docker): update base image
+2024-07-09T05:31:18: minor tweaks
