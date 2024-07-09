@@ -103,3 +103,4 @@
 2024-07-10T01:10:54: refactor(utils): remove unused helper functions
 2024-07-10T01:19:19: refactor(utils): remove unused helper functions
 2024-07-10T01:26:22: fix(css): fix z-index conflict in header
+2024-07-10T01:36:05: docs(style): fix typos in README
