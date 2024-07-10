@@ -136,3 +136,4 @@
 2024-07-10T17:41:42: refactor(auth): move auth logic to middleware
 2024-07-10T17:53:35: more stuff
 2024-07-10T18:16:35: perf(query): reduce database fetch operations
+2024-07-10T19:34:24: refactor(auth): move auth logic to middleware
