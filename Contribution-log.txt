@@ -132,3 +132,4 @@
 2024-07-10T16:33:20: more stuff
 2024-07-10T16:42:25: feat(filter): add price range filter
 2024-07-10T17:26:05: refactor(utils): remove unused helper functions
+2024-07-10T17:40:20: chore(docker): update base image
