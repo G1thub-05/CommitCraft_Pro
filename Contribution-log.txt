@@ -127,3 +127,4 @@
 2024-07-10T15:13:38: docs(architecture): add component diagram
 2024-07-10T15:27:52: refactor(service): improve dependency injection
 2024-07-10T15:29:17: refactor(ui): split large component into smaller ones
+2024-07-10T16:22:57: perf(assets): compress static images
