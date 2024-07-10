@@ -130,3 +130,4 @@
 2024-07-10T16:22:57: perf(assets): compress static images
 2024-07-10T16:31:03: oops
 2024-07-10T16:33:20: more stuff
+2024-07-10T16:42:25: feat(filter): add price range filter
