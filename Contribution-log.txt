@@ -139,3 +139,4 @@
 2024-07-10T19:34:24: refactor(auth): move auth logic to middleware
 2024-07-10T20:05:13: docs(style): fix typos in README
 2024-07-10T20:11:21: just committing
+2024-07-10T20:28:14: docs(readme): add project badges
