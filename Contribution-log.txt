@@ -143,3 +143,4 @@
 2024-07-10T20:33:38: refactor(service): improve dependency injection
 2024-07-10T21:22:13: feat(email): integrate SendGrid
 2024-07-10T21:38:53: feat(auth): add user registration endpoint
+2024-07-10T22:03:09: refactor(service): improve dependency injection
