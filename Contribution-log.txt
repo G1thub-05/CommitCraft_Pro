@@ -120,3 +120,4 @@
 2024-07-10T06:53:26: perf(db): add index to email column
 2024-07-10T10:25:46: feat(profile): allow users to upload avatar
 2024-07-10T10:49:05: refactor(ui): split large component into smaller ones
+2024-07-10T11:15:38: fix(forms): fix submit button disabled state
