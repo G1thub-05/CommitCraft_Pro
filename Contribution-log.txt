@@ -155,3 +155,4 @@
 2024-07-11T09:28:58: refactor(code): replace hardcoded constants
 2024-07-11T11:02:11: refactor(ui): split large component into smaller ones
 2024-07-11T16:19:00: feat(cart): add 'save for later' functionality
+2024-07-11T17:54:33: fix(route): fix redirect loop after login
