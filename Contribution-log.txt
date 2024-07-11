@@ -165,3 +165,4 @@
 2024-07-12T02:34:06: feat(notifications): add push notification support
 2024-07-12T02:36:40: cleanup
 2024-07-12T03:56:50: feat(ui): implement dark mode toggle
+2024-07-12T04:18:59: refactor(api): standardize error response format
