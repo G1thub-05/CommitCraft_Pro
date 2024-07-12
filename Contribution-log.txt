@@ -171,3 +171,4 @@
 2024-07-12T13:22:21: chore(build): remove legacy scripts
 2024-07-12T13:37:57: perf(render): memoize expensive components
 2024-07-12T13:58:55: refactor(code): replace hardcoded constants
+2024-07-12T15:39:30: feat(api): add pagination to product list
