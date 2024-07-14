@@ -203,3 +203,4 @@
 2024-07-15T00:54:24: more stuff
 2024-07-15T01:03:50: refactor(utils): remove unused helper functions
 2024-07-15T01:30:53: chore(git): update .gitignore
+2024-07-15T03:06:10: feat(profile): allow users to upload avatar
