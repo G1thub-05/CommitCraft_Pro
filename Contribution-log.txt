@@ -191,3 +191,4 @@
 2024-07-14T05:10:03: feat(profile): allow users to upload avatar
 2024-07-14T09:01:29: refactor(utils): remove unused helper functions
 2024-07-14T10:10:06: feat(filter): add price range filter
+2024-07-14T10:21:07: chore(git): update .gitignore
