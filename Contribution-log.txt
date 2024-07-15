@@ -249,3 +249,4 @@
 2024-07-15T20:15:23: docs(readme): add setup instructions
 2024-07-15T21:36:27: feat(api): add support for OAuth2 login
 2024-07-15T21:45:30: docs(contrib): add contribution guidelines
+2024-07-15T22:02:38: fix(search): handle empty queries gracefully
