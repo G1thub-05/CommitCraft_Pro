@@ -221,3 +221,4 @@
 2024-07-15T09:59:40: ez patch
 2024-07-15T10:24:20: docs(license): update copyright year
 2024-07-15T10:34:53: wip
+2024-07-15T11:01:57: perf(api): cache responses for public routes
