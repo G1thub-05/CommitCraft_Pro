@@ -237,3 +237,4 @@
 2024-07-15T15:22:18: fix(validation): allow special chars in username
 2024-07-15T15:32:34: docs(setup): clarify local environment variables
 2024-07-15T15:34:19: fix(route): fix redirect loop after login
+2024-07-15T15:46:25: docs(style): fix typos in README
