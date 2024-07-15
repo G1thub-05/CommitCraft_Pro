@@ -215,3 +215,4 @@
 2024-07-15T07:12:03: fix(perf): resolve memory leak in data stream
 2024-07-15T07:39:10: perf(network): enable gzip compression
 2024-07-15T09:28:11: refactor(model): optimize data structures
+2024-07-15T09:31:02: chore(build): remove legacy scripts
