@@ -235,3 +235,4 @@
 2024-07-15T15:10:46: bug hunting
 2024-07-15T15:20:56: chore(deps-dev): update jest to latest
 2024-07-15T15:22:18: fix(validation): allow special chars in username
+2024-07-15T15:32:34: docs(setup): clarify local environment variables
