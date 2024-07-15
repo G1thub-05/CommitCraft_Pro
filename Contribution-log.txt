@@ -227,3 +227,4 @@
 2024-07-15T11:58:30: quick fix
 2024-07-15T12:30:43: fix(logs): suppress sensitive data in console
 2024-07-15T13:12:53: feat(export): add CSV export for reports
+2024-07-15T13:25:12: feat(map): integrate Google Maps API
