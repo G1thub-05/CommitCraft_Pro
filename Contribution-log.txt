@@ -207,3 +207,4 @@
 2024-07-15T03:08:10: feat(cart): add 'save for later' functionality
 2024-07-15T03:45:34: perf(bundle): enable tree-shaking
 2024-07-15T05:17:48: more stuff
+2024-07-15T05:41:55: minor tweaks
