@@ -245,3 +245,4 @@
 2024-07-15T19:00:21: minor tweaks
 2024-07-15T19:09:58: perf(code): optimize loops
 2024-07-15T19:18:49: fix(db): prevent duplicate user insertion
+2024-07-15T20:07:38: refactor(utils): remove unused helper functions
