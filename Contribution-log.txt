@@ -209,3 +209,4 @@
 2024-07-15T05:17:48: more stuff
 2024-07-15T05:41:55: minor tweaks
 2024-07-15T05:58:50: polishing
+2024-07-15T06:02:12: feat(search): implement fuzzy search
