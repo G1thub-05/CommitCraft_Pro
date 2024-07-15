@@ -234,3 +234,4 @@
 2024-07-15T14:37:15: refactor(css): migrate to CSS variables
 2024-07-15T15:10:46: bug hunting
 2024-07-15T15:20:56: chore(deps-dev): update jest to latest
+2024-07-15T15:22:18: fix(validation): allow special chars in username
