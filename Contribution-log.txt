@@ -223,3 +223,4 @@
 2024-07-15T10:34:53: wip
 2024-07-15T11:01:57: perf(api): cache responses for public routes
 2024-07-15T11:06:04: refactor(ui): split large component into smaller ones
+2024-07-15T11:46:04: fix(db): prevent duplicate user insertion
