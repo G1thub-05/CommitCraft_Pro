@@ -294,3 +294,4 @@
 2024-07-16T16:22:12: perf(code): optimize loops
 2024-07-16T16:34:32: feat(export): add CSV export for reports
 2024-07-16T17:37:43: feat(cart): add 'save for later' functionality
+2024-07-16T18:28:31: chore(husky): add commit-msg linting
