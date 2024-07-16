@@ -265,3 +265,4 @@
 2024-07-16T04:22:31: perf(deps): replace heavy library with lightweight
 2024-07-16T05:46:24: ez patch
 2024-07-16T05:50:56: bug hunting
+2024-07-16T07:16:11: refactor(auth): move auth logic to middleware
