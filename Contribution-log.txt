@@ -288,3 +288,4 @@
 2024-07-16T15:41:24: refactor(db): extract repository layer
 2024-07-16T15:41:50: more stuff
 2024-07-16T15:44:40: minor tweaks
+2024-07-16T15:52:01: chore(config): update tailwind.config.js
