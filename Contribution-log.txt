@@ -276,3 +276,4 @@
 2024-07-16T10:10:24: docs(changelog): add release notes for v1.2.0
 2024-07-16T10:43:11: fix(api): fix incorrect status code on 404
 2024-07-16T10:50:28: docs(style): fix typos in README
+2024-07-16T11:47:58: feat(api): add support for OAuth2 login
