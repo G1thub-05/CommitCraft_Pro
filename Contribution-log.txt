@@ -270,3 +270,4 @@
 2024-07-16T08:17:00: perf(api): cache responses for public routes
 2024-07-16T08:25:02: feat(email): integrate SendGrid
 2024-07-16T08:42:00: feat(filter): add price range filter
+2024-07-16T08:50:08: cleanup
