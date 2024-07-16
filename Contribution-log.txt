@@ -273,3 +273,4 @@
 2024-07-16T08:50:08: cleanup
 2024-07-16T08:59:03: refactor(model): optimize data structures
 2024-07-16T09:58:25: fix(ui): fix overflow issue on mobile
+2024-07-16T10:10:24: docs(changelog): add release notes for v1.2.0
