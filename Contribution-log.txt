@@ -314,3 +314,4 @@
 2024-07-16T23:22:57: refactor(api): standardize error response format
 2024-07-18T01:53:01: more stuff
 2024-07-18T01:54:32: fix(api): fix incorrect status code on 404
+2024-07-18T03:25:33: fix(ui): fix overflow issue on mobile
