@@ -317,3 +317,4 @@
 2024-07-18T03:25:33: fix(ui): fix overflow issue on mobile
 2024-07-18T03:30:41: fix(route): fix redirect loop after login
 2024-07-18T04:51:21: feat(email): integrate SendGrid
+2024-07-18T07:11:31: minor tweaks
