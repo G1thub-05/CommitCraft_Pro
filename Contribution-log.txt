@@ -330,3 +330,4 @@
 2024-07-19T17:06:05: perf(code): optimize loops
 2024-07-19T20:27:23: quick fix
 2024-07-19T22:09:04: just committing
+2024-07-20T02:26:07: fix(validation): allow special chars in username
