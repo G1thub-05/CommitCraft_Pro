@@ -332,3 +332,4 @@
 2024-07-19T22:09:04: just committing
 2024-07-20T02:26:07: fix(validation): allow special chars in username
 2024-07-20T05:37:48: fix(route): fix redirect loop after login
+2024-07-20T14:08:29: refactor(db): extract repository layer
