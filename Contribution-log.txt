@@ -355,3 +355,4 @@
 2024-07-24T01:11:52: feat(email): integrate SendGrid
 2024-07-24T01:50:09: minor tweaks
 2024-07-24T02:06:09: feat(filter): add price range filter
+2024-07-24T02:30:20: refactor(code): replace hardcoded constants
