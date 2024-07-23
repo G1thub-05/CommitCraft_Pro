@@ -360,3 +360,4 @@
 2024-07-24T03:56:42: oops
 2024-07-24T04:02:07: feat(api): add pagination to product list
 2024-07-24T04:02:42: refactor(css): migrate to CSS variables
+2024-07-24T04:53:07: docs(changelog): add release notes for v1.2.0
