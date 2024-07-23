@@ -351,3 +351,4 @@
 2024-07-23T22:40:35: perf(render): memoize expensive components
 2024-07-24T00:21:46: fix(search): handle empty queries gracefully
 2024-07-24T00:29:32: docs(readme): add project badges
+2024-07-24T01:00:10: fix(db): prevent duplicate user insertion
