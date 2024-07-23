@@ -362,3 +362,4 @@
 2024-07-24T04:02:42: refactor(css): migrate to CSS variables
 2024-07-24T04:53:07: docs(changelog): add release notes for v1.2.0
 2024-07-24T05:05:54: perf(assets): compress static images
+2024-07-24T05:14:11: chore(lint): fix pre-commit hook errors
