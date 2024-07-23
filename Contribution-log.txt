@@ -346,3 +346,4 @@
 2024-07-23T13:49:47: refactor(ui): split large component into smaller ones
 2024-07-23T15:08:24: refactor(utils): remove unused helper functions
 2024-07-23T15:11:30: refactor(ui): split large component into smaller ones
+2024-07-23T17:08:37: refactor(service): improve dependency injection
