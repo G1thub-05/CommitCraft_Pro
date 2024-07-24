@@ -389,3 +389,4 @@
 2024-07-24T14:38:39: ez patch
 2024-07-24T15:00:51: minor tweaks
 2024-07-24T15:04:00: just committing
+2024-07-24T15:29:03: perf(ui): lazy load images
