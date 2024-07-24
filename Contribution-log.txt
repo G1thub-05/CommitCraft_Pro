@@ -372,3 +372,4 @@
 2024-07-24T08:52:20: feat(email): integrate SendGrid
 2024-07-24T08:53:20: chore(deps-dev): update jest to latest
 2024-07-24T09:08:17: perf(assets): compress static images
+2024-07-24T09:14:56: refactor(nav): simplify routing logic
