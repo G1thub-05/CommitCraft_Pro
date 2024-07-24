@@ -374,3 +374,4 @@
 2024-07-24T09:08:17: perf(assets): compress static images
 2024-07-24T09:14:56: refactor(nav): simplify routing logic
 2024-07-24T09:33:53: refactor(api): standardize error response format
+2024-07-24T09:45:11: refactor(css): migrate to CSS variables
