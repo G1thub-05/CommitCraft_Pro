@@ -403,3 +403,4 @@
 2024-07-24T20:17:44: fix(perf): resolve memory leak in data stream
 2024-07-24T21:04:05: feat(export): add CSV export for reports
 2024-07-24T21:29:33: refactor(auth): move auth logic to middleware
+2024-07-24T21:59:01: feat(auth): add user registration endpoint
