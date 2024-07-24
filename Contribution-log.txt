@@ -392,3 +392,4 @@
 2024-07-24T15:29:03: perf(ui): lazy load images
 2024-07-24T16:08:40: refactor(code): replace hardcoded constants
 2024-07-24T16:37:43: feat(chat): implement real-time message delivery
+2024-07-24T16:58:58: refactor(auth): move auth logic to middleware
