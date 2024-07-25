@@ -411,3 +411,4 @@
 2024-07-25T11:19:29: polishing
 2024-07-25T16:24:08: fix(css): fix z-index conflict in header
 2024-07-25T20:13:00: cleanup
+2024-07-26T01:03:49: docs(style): fix typos in README
