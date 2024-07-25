@@ -407,3 +407,4 @@
 2024-07-24T23:08:41: feat(profile): allow users to upload avatar
 2024-07-24T23:47:39: updates
 2024-07-25T05:49:41: minor tweaks
+2024-07-25T05:57:13: feat(search): implement fuzzy search
