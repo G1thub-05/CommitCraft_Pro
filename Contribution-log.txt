@@ -406,3 +406,4 @@
 2024-07-24T21:59:01: feat(auth): add user registration endpoint
 2024-07-24T23:08:41: feat(profile): allow users to upload avatar
 2024-07-24T23:47:39: updates
+2024-07-25T05:49:41: minor tweaks
