@@ -414,3 +414,4 @@
 2024-07-26T01:03:49: docs(style): fix typos in README
 2024-07-26T01:26:45: refactor(db): extract repository layer
 2024-07-26T02:09:32: fix(ui): fix overflow issue on mobile
+2024-07-26T02:50:44: perf(bundle): enable tree-shaking
