@@ -417,3 +417,4 @@
 2024-07-26T02:50:44: perf(bundle): enable tree-shaking
 2024-07-26T03:45:51: docs(readme): add project badges
 2024-07-26T04:56:11: chore(lint): fix pre-commit hook errors
+2024-07-26T05:05:46: perf(ui): lazy load images
