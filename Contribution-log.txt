@@ -443,3 +443,4 @@
 2024-07-26T20:16:23: refactor(model): optimize data structures
 2024-07-26T20:22:19: quick fix
 2024-07-26T22:01:08: perf(assets): compress static images
+2024-07-26T22:30:51: refactor(api): standardize error response format
