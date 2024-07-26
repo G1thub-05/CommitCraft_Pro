@@ -428,3 +428,4 @@
 2024-07-26T11:26:11: feat(dashboard): add activity summary widget
 2024-07-26T12:03:29: refactor(ui): split large component into smaller ones
 2024-07-26T12:13:02: bug hunting
+2024-07-26T13:06:04: feat(email): integrate SendGrid
