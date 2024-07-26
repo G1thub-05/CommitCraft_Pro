@@ -456,3 +456,4 @@
 2024-07-27T01:47:02: perf(assets): compress static images
 2024-07-27T02:46:57: feat(chat): implement real-time message delivery
 2024-07-27T02:56:47: wip
+2024-07-27T03:04:50: feat(api): add support for OAuth2 login
