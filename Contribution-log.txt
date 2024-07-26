@@ -448,3 +448,4 @@
 2024-07-26T23:46:09: wip
 2024-07-26T23:49:25: minor tweaks
 2024-07-27T00:08:52: refactor(db): extract repository layer
+2024-07-27T01:05:53: docs(setup): clarify local environment variables
