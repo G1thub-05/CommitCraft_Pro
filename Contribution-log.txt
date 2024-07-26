@@ -431,3 +431,4 @@
 2024-07-26T13:06:04: feat(email): integrate SendGrid
 2024-07-26T13:23:00: refactor(css): migrate to CSS variables
 2024-07-26T13:44:57: bug hunting
+2024-07-26T17:25:37: fix(logs): suppress sensitive data in console
