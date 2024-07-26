@@ -437,3 +437,4 @@
 2024-07-26T18:57:57: feat(filter): add price range filter
 2024-07-26T19:14:51: feat(map): integrate Google Maps API
 2024-07-26T19:18:05: refactor(model): optimize data structures
+2024-07-26T19:22:02: chore(docker): update base image
