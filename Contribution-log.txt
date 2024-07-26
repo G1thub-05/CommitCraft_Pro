@@ -458,3 +458,4 @@
 2024-07-27T02:56:47: wip
 2024-07-27T03:04:50: feat(api): add support for OAuth2 login
 2024-07-27T03:12:05: refactor(auth): move auth logic to middleware
+2024-07-27T03:14:24: fix(logs): suppress sensitive data in console
