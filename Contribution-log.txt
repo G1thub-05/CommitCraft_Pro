@@ -461,3 +461,4 @@
 2024-07-27T03:14:24: fix(logs): suppress sensitive data in console
 2024-07-27T03:59:57: fix(i18n): fix broken string interpolation
 2024-07-27T04:20:12: perf(bundle): enable tree-shaking
+2024-07-27T04:32:02: feat(profile): allow users to upload avatar
