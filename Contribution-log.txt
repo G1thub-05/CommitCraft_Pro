@@ -453,3 +453,4 @@
 2024-07-27T01:10:51: docs(style): fix typos in README
 2024-07-27T01:14:55: more stuff
 2024-07-27T01:23:36: refactor(css): migrate to CSS variables
+2024-07-27T01:47:02: perf(assets): compress static images
