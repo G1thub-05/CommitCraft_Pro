@@ -466,3 +466,4 @@
 2024-07-27T04:44:22: docs(setup): clarify local environment variables
 2024-07-27T04:52:48: fix(auth): resolve race condition in token refresh
 2024-07-27T05:00:42: fix(logs): suppress sensitive data in console
+2024-07-27T05:39:21: fix(route): fix redirect loop after login
