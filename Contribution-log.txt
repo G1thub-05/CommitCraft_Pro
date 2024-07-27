@@ -494,3 +494,4 @@
 2024-07-27T18:48:44: oops
 2024-07-27T18:59:46: docs(license): update copyright year
 2024-07-27T19:05:09: chore(assets): remove unused icons
+2024-07-27T19:08:55: chore(ci): update build pipeline configuration
