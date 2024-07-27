@@ -482,3 +482,4 @@
 2024-07-27T14:05:11: feat(api): add support for OAuth2 login
 2024-07-27T14:20:23: docs(api): document user endpoints
 2024-07-27T14:22:35: chore(ci): update build pipeline configuration
+2024-07-27T14:42:38: docs(license): update copyright year
