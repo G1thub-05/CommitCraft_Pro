@@ -469,3 +469,4 @@
 2024-07-27T05:39:21: fix(route): fix redirect loop after login
 2024-07-27T06:31:31: refactor(db): extract repository layer
 2024-07-27T06:41:12: just committing
+2024-07-27T06:43:30: docs(changelog): add release notes for v1.2.0
