@@ -472,3 +472,4 @@
 2024-07-27T06:43:30: docs(changelog): add release notes for v1.2.0
 2024-07-27T08:06:44: docs(readme): add project badges
 2024-07-27T08:10:18: cleanup
+2024-07-27T09:22:29: refactor(api): standardize error response format
