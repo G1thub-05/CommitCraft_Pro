@@ -480,3 +480,4 @@
 2024-07-27T11:51:52: feat(chat): implement real-time message delivery
 2024-07-27T13:46:13: refactor(db): extract repository layer
 2024-07-27T14:05:11: feat(api): add support for OAuth2 login
+2024-07-27T14:20:23: docs(api): document user endpoints
