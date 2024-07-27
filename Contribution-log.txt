@@ -503,3 +503,4 @@
 2024-07-27T21:22:06: docs(readme): add setup instructions
 2024-07-27T21:22:17: refactor(utils): remove unused helper functions
 2024-07-27T21:28:18: minor tweaks
+2024-07-27T21:38:42: refactor(css): migrate to CSS variables
