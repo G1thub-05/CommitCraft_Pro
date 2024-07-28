@@ -506,3 +506,4 @@
 2024-07-27T21:38:42: refactor(css): migrate to CSS variables
 2024-07-27T22:43:30: feat(api): add support for OAuth2 login
 2024-07-27T22:44:52: refactor(service): improve dependency injection
+2024-07-28T07:50:33: fix(search): handle empty queries gracefully
