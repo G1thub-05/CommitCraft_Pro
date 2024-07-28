@@ -512,3 +512,4 @@
 2024-07-28T20:19:02: fix(cart): resolve state mismatch
 2024-07-28T23:54:38: feat(api): add support for OAuth2 login
 2024-07-29T03:31:33: fix(api): correct calculation error in tax module
+2024-07-29T03:33:53: feat(ui): implement dark mode toggle
