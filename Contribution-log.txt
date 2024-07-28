@@ -508,3 +508,4 @@
 2024-07-27T22:44:52: refactor(service): improve dependency injection
 2024-07-28T07:50:33: fix(search): handle empty queries gracefully
 2024-07-28T08:27:02: feat(cart): add 'save for later' functionality
+2024-07-28T18:11:22: chore(deps-dev): update jest to latest
