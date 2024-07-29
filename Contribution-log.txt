@@ -518,3 +518,4 @@
 2024-07-29T11:35:40: refactor(service): improve dependency injection
 2024-07-29T12:04:00: typo
 2024-07-29T12:52:18: feat(chat): implement real-time message delivery
+2024-07-29T14:05:35: perf(api): cache responses for public routes
