@@ -520,3 +520,4 @@
 2024-07-29T12:52:18: feat(chat): implement real-time message delivery
 2024-07-29T14:05:35: perf(api): cache responses for public routes
 2024-07-31T00:54:57: minor tweaks
+2024-07-31T01:43:17: refactor(service): improve dependency injection
