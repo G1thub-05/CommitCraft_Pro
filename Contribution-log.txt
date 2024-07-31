@@ -524,3 +524,4 @@
 2024-07-31T03:32:08: docs(license): update copyright year
 2024-07-31T04:56:30: feat(search): implement fuzzy search
 2024-07-31T11:06:37: chore(lint): fix pre-commit hook errors
+2024-07-31T12:04:44: refactor(auth): move auth logic to middleware
