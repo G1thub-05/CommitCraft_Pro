@@ -532,3 +532,4 @@
 2024-07-31T17:08:36: fix(logs): suppress sensitive data in console
 2024-07-31T21:24:39: refactor(service): improve dependency injection
 2024-07-31T22:03:23: feat(email): integrate SendGrid
+2024-07-31T22:58:59: refactor(ui): split large component into smaller ones
