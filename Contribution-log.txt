@@ -526,3 +526,4 @@
 2024-07-31T11:06:37: chore(lint): fix pre-commit hook errors
 2024-07-31T12:04:44: refactor(auth): move auth logic to middleware
 2024-07-31T12:54:24: fix(api): correct calculation error in tax module
+2024-07-31T13:30:15: fix(i18n): fix broken string interpolation
