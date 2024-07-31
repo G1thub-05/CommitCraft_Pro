@@ -530,3 +530,4 @@
 2024-07-31T14:22:16: refactor(api): standardize error response format
 2024-07-31T15:20:24: docs(readme): add setup instructions
 2024-07-31T17:08:36: fix(logs): suppress sensitive data in console
+2024-07-31T21:24:39: refactor(service): improve dependency injection
