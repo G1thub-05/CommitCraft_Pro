@@ -536,3 +536,4 @@
 2024-08-01T09:26:38: cleanup
 2024-08-01T10:08:22: docs(setup): clarify local environment variables
 2024-08-01T13:01:42: fix(auth): resolve race condition in token refresh
+2024-08-01T14:53:06: refactor(ui): split large component into smaller ones
