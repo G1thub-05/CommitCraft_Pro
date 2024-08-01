@@ -538,3 +538,4 @@
 2024-08-01T13:01:42: fix(auth): resolve race condition in token refresh
 2024-08-01T14:53:06: refactor(ui): split large component into smaller ones
 2024-08-01T17:29:00: wip
+2024-08-01T18:00:25: fix(ui): fix overflow issue on mobile
