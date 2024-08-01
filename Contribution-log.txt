@@ -541,3 +541,4 @@
 2024-08-01T18:00:25: fix(ui): fix overflow issue on mobile
 2024-08-01T18:06:22: refactor(service): improve dependency injection
 2024-08-01T20:46:24: fix(auth): resolve race condition in token refresh
+2024-08-01T22:29:01: fix(forms): fix submit button disabled state
