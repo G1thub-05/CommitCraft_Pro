@@ -534,3 +534,4 @@
 2024-07-31T22:03:23: feat(email): integrate SendGrid
 2024-07-31T22:58:59: refactor(ui): split large component into smaller ones
 2024-08-01T09:26:38: cleanup
+2024-08-01T10:08:22: docs(setup): clarify local environment variables
