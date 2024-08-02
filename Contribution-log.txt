@@ -548,3 +548,4 @@
 2024-08-02T09:07:21: minor tweaks
 2024-08-02T09:23:12: fix(cart): resolve state mismatch
 2024-08-02T10:13:46: perf(query): reduce database fetch operations
+2024-08-02T12:13:35: docs(config): document environment configuration
