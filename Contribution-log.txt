@@ -549,3 +549,4 @@
 2024-08-02T09:23:12: fix(cart): resolve state mismatch
 2024-08-02T10:13:46: perf(query): reduce database fetch operations
 2024-08-02T12:13:35: docs(config): document environment configuration
+2024-08-02T15:24:54: perf(bundle): enable tree-shaking
