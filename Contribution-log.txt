@@ -572,3 +572,4 @@
 2024-08-08T02:04:33: final touch
 2024-08-08T03:03:39: feat(export): add CSV export for reports
 2024-08-08T03:46:00: perf(bundle): enable tree-shaking
+2024-08-08T03:58:51: feat(notifications): add push notification support
