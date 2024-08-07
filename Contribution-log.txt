@@ -568,3 +568,4 @@
 2024-08-07T13:08:02: feat(search): implement fuzzy search
 2024-08-07T17:32:08: docs(setup): clarify local environment variables
 2024-08-07T19:18:54: perf(bundle): enable tree-shaking
+2024-08-08T01:51:59: chore(deps-dev): update jest to latest
