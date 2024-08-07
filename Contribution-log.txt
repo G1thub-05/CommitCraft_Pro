@@ -564,3 +564,4 @@
 2024-08-06T14:19:29: perf(ui): lazy load images
 2024-08-06T14:41:01: feat(dashboard): add activity summary widget
 2024-08-07T06:45:20: fix(api): fix incorrect status code on 404
+2024-08-07T12:59:37: perf(bundle): enable tree-shaking
