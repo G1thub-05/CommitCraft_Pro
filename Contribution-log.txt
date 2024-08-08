@@ -600,3 +600,4 @@
 2024-08-08T16:11:24: perf(code): optimize loops
 2024-08-08T16:32:35: docs(setup): clarify local environment variables
 2024-08-08T16:37:36: feat(export): add CSV export for reports
+2024-08-08T16:53:04: refactor(ui): split large component into smaller ones
