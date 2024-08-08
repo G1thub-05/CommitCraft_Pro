@@ -595,3 +595,4 @@
 2024-08-08T13:43:43: cleanup
 2024-08-08T14:26:46: ez patch
 2024-08-08T15:57:23: feat(email): integrate SendGrid
+2024-08-08T16:01:29: feat(filter): add price range filter
