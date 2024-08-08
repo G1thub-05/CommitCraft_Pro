@@ -601,3 +601,4 @@
 2024-08-08T16:32:35: docs(setup): clarify local environment variables
 2024-08-08T16:37:36: feat(export): add CSV export for reports
 2024-08-08T16:53:04: refactor(ui): split large component into smaller ones
+2024-08-08T16:57:27: docs(style): fix typos in README
