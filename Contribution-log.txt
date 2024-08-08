@@ -587,3 +587,4 @@
 2024-08-08T10:29:35: typo
 2024-08-08T10:57:37: docs(architecture): add component diagram
 2024-08-08T11:43:33: fix(css): fix z-index conflict in header
+2024-08-08T11:49:17: feat(api): add support for OAuth2 login
