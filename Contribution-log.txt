@@ -585,3 +585,4 @@
 2024-08-08T10:10:35: feat(search): implement fuzzy search
 2024-08-08T10:18:38: quick fix
 2024-08-08T10:29:35: typo
+2024-08-08T10:57:37: docs(architecture): add component diagram
