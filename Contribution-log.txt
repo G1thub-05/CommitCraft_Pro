@@ -614,3 +614,4 @@
 2024-08-08T22:41:23: fix(i18n): fix broken string interpolation
 2024-08-08T22:50:54: fix(forms): fix submit button disabled state
 2024-08-08T22:58:25: refactor(model): optimize data structures
+2024-08-08T23:41:16: refactor(nav): simplify routing logic
