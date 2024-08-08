@@ -620,3 +620,4 @@
 2024-08-09T00:03:36: chore(config): update tailwind.config.js
 2024-08-09T00:14:07: refactor(auth): move auth logic to middleware
 2024-08-09T00:17:41: refactor(css): migrate to CSS variables
+2024-08-09T00:59:18: fix(i18n): fix broken string interpolation
