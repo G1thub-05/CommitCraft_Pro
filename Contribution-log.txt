@@ -577,3 +577,4 @@
 2024-08-08T05:56:26: perf(db): add index to email column
 2024-08-08T05:57:40: perf(bundle): enable tree-shaking
 2024-08-08T07:35:27: fix(deps): update vulnerable library version
+2024-08-08T07:37:57: refactor(ui): split large component into smaller ones
