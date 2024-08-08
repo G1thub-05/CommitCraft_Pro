@@ -579,3 +579,4 @@
 2024-08-08T07:35:27: fix(deps): update vulnerable library version
 2024-08-08T07:37:57: refactor(ui): split large component into smaller ones
 2024-08-08T08:36:58: chore(git): update .gitignore
+2024-08-08T08:45:45: fix(ui): fix overflow issue on mobile
