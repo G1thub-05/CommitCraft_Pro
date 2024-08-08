@@ -574,3 +574,4 @@
 2024-08-08T03:46:00: perf(bundle): enable tree-shaking
 2024-08-08T03:58:51: feat(notifications): add push notification support
 2024-08-08T05:28:24: fix(api): correct calculation error in tax module
+2024-08-08T05:56:26: perf(db): add index to email column
