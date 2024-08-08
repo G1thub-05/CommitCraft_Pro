@@ -598,3 +598,4 @@
 2024-08-08T16:01:29: feat(filter): add price range filter
 2024-08-08T16:06:24: refactor(api): standardize error response format
 2024-08-08T16:11:24: perf(code): optimize loops
+2024-08-08T16:32:35: docs(setup): clarify local environment variables
