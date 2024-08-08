@@ -607,3 +607,4 @@
 2024-08-08T18:26:46: fix(route): fix redirect loop after login
 2024-08-08T18:55:20: perf(code): optimize loops
 2024-08-08T19:01:16: docs(license): update copyright year
+2024-08-08T19:05:22: feat(auth): add user registration endpoint
