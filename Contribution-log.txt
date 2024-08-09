@@ -656,3 +656,4 @@
 2024-08-09T21:33:39: perf(bundle): enable tree-shaking
 2024-08-09T21:35:58: typo
 2024-08-09T22:01:14: feat(profile): allow users to upload avatar
+2024-08-09T22:30:31: refactor(model): optimize data structures
