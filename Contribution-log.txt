@@ -646,3 +646,4 @@
 2024-08-09T15:15:45: fix(route): fix redirect loop after login
 2024-08-09T15:27:28: chore(ci): update build pipeline configuration
 2024-08-09T15:37:24: feat(dashboard): add activity summary widget
+2024-08-09T16:50:13: fix(ui): fix overflow issue on mobile
