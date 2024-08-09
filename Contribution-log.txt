@@ -643,3 +643,4 @@
 2024-08-09T13:16:33: refactor(ui): split large component into smaller ones
 2024-08-09T14:51:05: perf(code): optimize loops
 2024-08-09T14:53:11: refactor(service): improve dependency injection
+2024-08-09T15:15:45: fix(route): fix redirect loop after login
