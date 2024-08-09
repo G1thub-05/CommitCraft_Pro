@@ -636,3 +636,4 @@
 2024-08-09T06:43:38: refactor(code): replace hardcoded constants
 2024-08-09T08:49:05: docs(config): document environment configuration
 2024-08-09T09:18:27: wip
+2024-08-09T09:50:02: refactor(service): improve dependency injection
