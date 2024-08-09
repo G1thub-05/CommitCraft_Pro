@@ -653,3 +653,4 @@
 2024-08-09T21:26:47: docs(style): fix typos in README
 2024-08-09T21:32:11: refactor(code): replace hardcoded constants
 2024-08-09T21:33:11: refactor(nav): simplify routing logic
+2024-08-09T21:33:39: perf(bundle): enable tree-shaking
