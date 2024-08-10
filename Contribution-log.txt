@@ -664,3 +664,4 @@
 2024-08-11T00:35:06: fix(cart): resolve state mismatch
 2024-08-11T01:12:19: feat(email): integrate SendGrid
 2024-08-11T01:35:44: docs(api): document user endpoints
+2024-08-11T01:54:38: feat(profile): allow users to upload avatar
