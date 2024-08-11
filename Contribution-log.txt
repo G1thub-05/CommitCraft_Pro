@@ -678,3 +678,4 @@
 2024-08-11T10:51:44: docs(style): fix typos in README
 2024-08-11T11:07:16: quick fix
 2024-08-11T11:41:30: chore(docker): update base image
+2024-08-11T12:27:19: refactor(db): extract repository layer
