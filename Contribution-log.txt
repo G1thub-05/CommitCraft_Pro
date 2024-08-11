@@ -705,3 +705,4 @@
 2024-08-11T22:39:26: feat(map): integrate Google Maps API
 2024-08-11T22:44:26: docs(api): document user endpoints
 2024-08-11T23:12:30: perf(network): enable gzip compression
+2024-08-11T23:13:07: refactor(nav): simplify routing logic
