@@ -675,3 +675,4 @@
 2024-08-11T07:51:54: perf(ui): lazy load images
 2024-08-11T08:06:34: chore(git): update .gitignore
 2024-08-11T10:01:43: feat(export): add CSV export for reports
+2024-08-11T10:51:44: docs(style): fix typos in README
