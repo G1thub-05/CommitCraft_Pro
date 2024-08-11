@@ -680,3 +680,4 @@
 2024-08-11T11:41:30: chore(docker): update base image
 2024-08-11T12:27:19: refactor(db): extract repository layer
 2024-08-11T12:30:42: feat(search): implement fuzzy search
+2024-08-11T12:32:23: refactor(auth): move auth logic to middleware
