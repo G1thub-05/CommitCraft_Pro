@@ -688,3 +688,4 @@
 2024-08-11T15:43:54: fix(perf): resolve memory leak in data stream
 2024-08-11T16:21:21: chore(deps): bump dependencies
 2024-08-11T16:43:56: docs(readme): add project badges
+2024-08-11T16:55:42: refactor(api): standardize error response format
