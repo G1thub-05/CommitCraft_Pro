@@ -696,3 +696,4 @@
 2024-08-11T19:43:22: docs(contrib): add contribution guidelines
 2024-08-11T19:45:04: fix(logs): suppress sensitive data in console
 2024-08-11T20:25:15: perf(deps): replace heavy library with lightweight
+2024-08-11T20:25:38: docs(changelog): add release notes for v1.2.0
