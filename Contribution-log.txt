@@ -698,3 +698,4 @@
 2024-08-11T20:25:15: perf(deps): replace heavy library with lightweight
 2024-08-11T20:25:38: docs(changelog): add release notes for v1.2.0
 2024-08-11T20:59:17: chore(docker): update base image
+2024-08-11T21:11:01: fix(deps): update vulnerable library version
