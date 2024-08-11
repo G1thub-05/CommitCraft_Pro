@@ -683,3 +683,4 @@
 2024-08-11T12:32:23: refactor(auth): move auth logic to middleware
 2024-08-11T13:28:41: wip
 2024-08-11T13:58:15: docs(architecture): add component diagram
+2024-08-11T14:09:33: refactor(auth): move auth logic to middleware
