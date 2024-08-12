@@ -721,3 +721,4 @@
 2024-08-12T18:49:48: refactor(api): standardize error response format
 2024-08-12T21:57:58: fix(search): handle empty queries gracefully
 2024-08-13T00:08:44: feat(auth): add user registration endpoint
+2024-08-13T04:55:10: feat(filter): add price range filter
