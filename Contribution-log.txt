@@ -729,3 +729,4 @@
 2024-08-13T14:05:34: fix(cart): resolve state mismatch
 2024-08-13T14:09:56: fix(api): fix incorrect status code on 404
 2024-08-13T19:26:38: refactor(utils): remove unused helper functions
+2024-08-13T19:42:28: perf(network): enable gzip compression
