@@ -727,3 +727,4 @@
 2024-08-13T09:31:35: updates
 2024-08-13T11:16:23: refactor(db): extract repository layer
 2024-08-13T14:05:34: fix(cart): resolve state mismatch
+2024-08-13T14:09:56: fix(api): fix incorrect status code on 404
