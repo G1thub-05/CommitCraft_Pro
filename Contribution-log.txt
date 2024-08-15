@@ -770,3 +770,4 @@
 2024-08-15T23:58:39: perf(ui): lazy load images
 2024-08-16T01:08:05: refactor(auth): move auth logic to middleware
 2024-08-16T01:22:51: fix(cart): resolve state mismatch
+2024-08-16T01:44:24: refactor(api): standardize error response format
