@@ -748,3 +748,4 @@
 2024-08-15T11:29:46: fix(api): correct calculation error in tax module
 2024-08-15T11:40:41: typo
 2024-08-15T11:56:47: chore(git): update .gitignore
+2024-08-15T12:36:10: chore(docker): update base image
