@@ -768,3 +768,4 @@
 2024-08-15T23:40:35: cleanup
 2024-08-15T23:52:08: feat(settings): add password strength meter
 2024-08-15T23:58:39: perf(ui): lazy load images
+2024-08-16T01:08:05: refactor(auth): move auth logic to middleware
