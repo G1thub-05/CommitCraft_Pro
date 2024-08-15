@@ -747,3 +747,4 @@
 2024-08-15T10:29:46: docs(config): document environment configuration
 2024-08-15T11:29:46: fix(api): correct calculation error in tax module
 2024-08-15T11:40:41: typo
+2024-08-15T11:56:47: chore(git): update .gitignore
