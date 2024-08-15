@@ -771,3 +771,4 @@
 2024-08-16T01:08:05: refactor(auth): move auth logic to middleware
 2024-08-16T01:22:51: fix(cart): resolve state mismatch
 2024-08-16T01:44:24: refactor(api): standardize error response format
+2024-08-16T01:55:30: chore(assets): remove unused icons
