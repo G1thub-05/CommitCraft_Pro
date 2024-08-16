@@ -790,3 +790,4 @@
 2024-08-16T08:39:10: feat(settings): add password strength meter
 2024-08-16T09:07:23: refactor(css): migrate to CSS variables
 2024-08-16T10:37:01: refactor(model): optimize data structures
+2024-08-16T10:45:14: refactor(db): extract repository layer
