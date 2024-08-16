@@ -798,3 +798,4 @@
 2024-08-16T14:39:43: refactor(api): standardize error response format
 2024-08-16T15:17:16: fix(ui): fix overflow issue on mobile
 2024-08-16T15:40:09: feat(notifications): add push notification support
+2024-08-16T17:46:06: chore(lint): fix pre-commit hook errors
