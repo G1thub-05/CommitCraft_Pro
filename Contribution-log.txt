@@ -784,3 +784,4 @@
 2024-08-16T07:50:52: feat(filter): add price range filter
 2024-08-16T07:54:42: feat(api): add support for OAuth2 login
 2024-08-16T07:57:21: refactor(code): replace hardcoded constants
+2024-08-16T08:19:35: docs(architecture): add component diagram
