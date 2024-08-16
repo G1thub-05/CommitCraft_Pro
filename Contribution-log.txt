@@ -777,3 +777,4 @@
 2024-08-16T03:25:52: fix(db): prevent duplicate user insertion
 2024-08-16T04:40:21: feat(notifications): add push notification support
 2024-08-16T05:30:32: feat(settings): add password strength meter
+2024-08-16T06:01:33: perf(api): cache responses for public routes
