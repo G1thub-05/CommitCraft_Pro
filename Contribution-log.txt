@@ -812,3 +812,4 @@
 2024-08-17T02:21:07: feat(auth): add user registration endpoint
 2024-08-17T02:30:31: refactor(service): improve dependency injection
 2024-08-17T03:13:01: fix(deps): update vulnerable library version
+2024-08-17T04:07:00: refactor(utils): remove unused helper functions
