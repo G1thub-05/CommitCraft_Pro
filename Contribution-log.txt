@@ -801,3 +801,4 @@
 2024-08-16T17:46:06: chore(lint): fix pre-commit hook errors
 2024-08-16T17:55:09: chore(ci): update build pipeline configuration
 2024-08-16T18:14:10: feat(search): implement fuzzy search
+2024-08-16T18:51:14: fix(validation): allow special chars in username
