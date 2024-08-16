@@ -793,3 +793,4 @@
 2024-08-16T10:45:14: refactor(db): extract repository layer
 2024-08-16T11:34:48: feat(filter): add price range filter
 2024-08-16T11:39:21: chore(husky): add commit-msg linting
+2024-08-16T12:54:12: refactor(css): migrate to CSS variables
