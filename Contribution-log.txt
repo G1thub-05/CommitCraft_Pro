@@ -779,3 +779,4 @@
 2024-08-16T05:30:32: feat(settings): add password strength meter
 2024-08-16T06:01:33: perf(api): cache responses for public routes
 2024-08-16T06:03:52: docs(style): fix typos in README
+2024-08-16T06:10:03: refactor(utils): remove unused helper functions
