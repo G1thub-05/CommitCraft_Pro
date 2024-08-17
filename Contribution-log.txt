@@ -836,3 +836,4 @@
 2024-08-17T19:05:34: docs(readme): add setup instructions
 2024-08-17T19:38:15: updates
 2024-08-17T19:49:31: chore(build): remove legacy scripts
+2024-08-17T19:57:00: chore(husky): add commit-msg linting
