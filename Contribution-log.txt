@@ -830,3 +830,4 @@
 2024-08-17T15:05:15: oops
 2024-08-17T15:11:22: docs(readme): add project badges
 2024-08-17T15:13:54: feat(ui): implement dark mode toggle
+2024-08-17T15:18:58: refactor(css): migrate to CSS variables
