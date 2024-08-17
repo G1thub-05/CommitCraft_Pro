@@ -833,3 +833,4 @@
 2024-08-17T15:18:58: refactor(css): migrate to CSS variables
 2024-08-17T15:24:41: refactor(api): standardize error response format
 2024-08-17T16:54:22: final touch
+2024-08-17T19:05:34: docs(readme): add setup instructions
