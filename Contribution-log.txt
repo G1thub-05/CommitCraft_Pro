@@ -851,3 +851,4 @@
 2024-08-18T14:27:09: docs(config): document environment configuration
 2024-08-18T15:30:39: perf(bundle): enable tree-shaking
 2024-08-18T23:07:34: fix(perf): resolve memory leak in data stream
+2024-08-19T00:03:40: refactor(auth): move auth logic to middleware
