@@ -859,3 +859,4 @@
 2024-08-19T03:19:47: chore(docker): update base image
 2024-08-19T03:35:14: docs(architecture): add component diagram
 2024-08-19T03:52:22: refactor(ui): split large component into smaller ones
+2024-08-19T03:56:09: fix(db): prevent duplicate user insertion
