@@ -862,3 +862,4 @@
 2024-08-19T03:56:09: fix(db): prevent duplicate user insertion
 2024-08-19T04:36:04: docs(changelog): add release notes for v1.2.0
 2024-08-19T04:53:16: fix(logs): suppress sensitive data in console
+2024-08-19T05:31:07: chore(git): update .gitignore
