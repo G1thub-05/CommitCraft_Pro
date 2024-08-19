@@ -874,3 +874,4 @@
 2024-08-19T13:23:23: wip
 2024-08-19T13:27:55: feat(api): add pagination to product list
 2024-08-19T13:30:28: feat(api): add pagination to product list
+2024-08-19T13:30:59: chore(lint): fix pre-commit hook errors
