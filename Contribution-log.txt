@@ -881,3 +881,4 @@
 2024-08-19T16:18:57: docs(config): document environment configuration
 2024-08-19T16:57:40: refactor(auth): move auth logic to middleware
 2024-08-19T17:23:53: minor tweaks
+2024-08-19T17:27:33: chore(git): update .gitignore
