@@ -872,3 +872,4 @@
 2024-08-19T12:27:08: perf(render): memoize expensive components
 2024-08-19T12:52:12: feat(search): implement fuzzy search
 2024-08-19T13:23:23: wip
+2024-08-19T13:27:55: feat(api): add pagination to product list
