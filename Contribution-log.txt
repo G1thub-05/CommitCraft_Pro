@@ -870,3 +870,4 @@
 2024-08-19T11:47:42: fix(ui): fix overflow issue on mobile
 2024-08-19T12:17:21: typo
 2024-08-19T12:27:08: perf(render): memoize expensive components
+2024-08-19T12:52:12: feat(search): implement fuzzy search
