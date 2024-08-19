@@ -878,3 +878,4 @@
 2024-08-19T13:54:11: quick fix
 2024-08-19T14:14:29: fix(cart): resolve state mismatch
 2024-08-19T15:12:17: docs(architecture): add component diagram
+2024-08-19T16:18:57: docs(config): document environment configuration
