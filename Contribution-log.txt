@@ -879,3 +879,4 @@
 2024-08-19T14:14:29: fix(cart): resolve state mismatch
 2024-08-19T15:12:17: docs(architecture): add component diagram
 2024-08-19T16:18:57: docs(config): document environment configuration
+2024-08-19T16:57:40: refactor(auth): move auth logic to middleware
