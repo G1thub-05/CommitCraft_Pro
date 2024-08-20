@@ -920,3 +920,4 @@
 2024-08-20T17:03:52: updates
 2024-08-20T17:18:01: more stuff
 2024-08-20T17:48:28: fix(validation): allow special chars in username
+2024-08-20T17:49:15: fix(i18n): fix broken string interpolation
