@@ -916,3 +916,4 @@
 2024-08-20T14:10:12: just committing
 2024-08-20T15:17:55: feat(profile): allow users to upload avatar
 2024-08-20T16:15:03: polishing
+2024-08-20T17:03:49: perf(code): optimize loops
