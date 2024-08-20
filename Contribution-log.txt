@@ -919,3 +919,4 @@
 2024-08-20T17:03:49: perf(code): optimize loops
 2024-08-20T17:03:52: updates
 2024-08-20T17:18:01: more stuff
+2024-08-20T17:48:28: fix(validation): allow special chars in username
