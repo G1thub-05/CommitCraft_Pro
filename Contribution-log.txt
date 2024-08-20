@@ -908,3 +908,4 @@
 2024-08-20T07:40:03: feat(notifications): add push notification support
 2024-08-20T08:53:15: chore(docker): update base image
 2024-08-20T10:14:54: ez patch
+2024-08-20T11:25:28: perf(deps): replace heavy library with lightweight
