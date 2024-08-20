@@ -922,3 +922,4 @@
 2024-08-20T17:48:28: fix(validation): allow special chars in username
 2024-08-20T17:49:15: fix(i18n): fix broken string interpolation
 2024-08-20T18:17:14: refactor(code): replace hardcoded constants
+2024-08-20T18:21:36: fix(logs): suppress sensitive data in console
