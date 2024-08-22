@@ -937,3 +937,4 @@
 2024-08-22T08:00:24: feat(export): add CSV export for reports
 2024-08-22T12:22:43: fix(search): handle empty queries gracefully
 2024-08-22T12:52:22: refactor(service): improve dependency injection
+2024-08-22T12:56:03: refactor(utils): remove unused helper functions
