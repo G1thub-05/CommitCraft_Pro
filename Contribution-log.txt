@@ -954,3 +954,4 @@
 2024-08-23T14:50:51: refactor(db): extract repository layer
 2024-08-23T16:39:51: refactor(nav): simplify routing logic
 2024-08-23T17:01:12: fix(db): prevent duplicate user insertion
+2024-08-23T22:13:27: docs(config): document environment configuration
