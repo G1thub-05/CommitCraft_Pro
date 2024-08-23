@@ -942,3 +942,4 @@
 2024-08-22T15:44:14: refactor(model): optimize data structures
 2024-08-23T00:36:33: docs(setup): clarify local environment variables
 2024-08-23T02:55:36: refactor(css): migrate to CSS variables
+2024-08-23T05:31:28: refactor(utils): remove unused helper functions
