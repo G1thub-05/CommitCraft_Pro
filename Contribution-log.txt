@@ -955,3 +955,4 @@
 2024-08-23T16:39:51: refactor(nav): simplify routing logic
 2024-08-23T17:01:12: fix(db): prevent duplicate user insertion
 2024-08-23T22:13:27: docs(config): document environment configuration
+2024-08-24T00:35:13: perf(ui): lazy load images
