@@ -960,3 +960,4 @@
 2024-08-24T01:14:19: feat(email): integrate SendGrid
 2024-08-24T01:15:21: fix(auth): resolve race condition in token refresh
 2024-08-24T01:46:46: perf(deps): replace heavy library with lightweight
+2024-08-24T01:56:23: feat(cart): add 'save for later' functionality
