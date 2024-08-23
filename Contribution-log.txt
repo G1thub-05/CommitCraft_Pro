@@ -966,3 +966,4 @@
 2024-08-24T02:50:49: cleanup
 2024-08-24T03:54:14: feat(profile): allow users to upload avatar
 2024-08-24T03:59:00: refactor(model): optimize data structures
+2024-08-24T04:44:52: feat(api): add pagination to product list
