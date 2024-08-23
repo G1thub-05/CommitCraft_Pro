@@ -957,3 +957,4 @@
 2024-08-23T22:13:27: docs(config): document environment configuration
 2024-08-24T00:35:13: perf(ui): lazy load images
 2024-08-24T00:46:28: bug hunting
+2024-08-24T01:14:19: feat(email): integrate SendGrid
