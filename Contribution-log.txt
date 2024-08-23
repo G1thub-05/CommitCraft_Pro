@@ -962,3 +962,4 @@
 2024-08-24T01:46:46: perf(deps): replace heavy library with lightweight
 2024-08-24T01:56:23: feat(cart): add 'save for later' functionality
 2024-08-24T02:10:02: polishing
+2024-08-24T02:22:37: feat(notifications): add push notification support
