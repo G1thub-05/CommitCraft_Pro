@@ -947,3 +947,4 @@
 2024-08-23T06:27:14: refactor(code): replace hardcoded constants
 2024-08-23T07:31:11: refactor(service): improve dependency injection
 2024-08-23T07:47:11: feat(email): integrate SendGrid
+2024-08-23T08:43:41: refactor(css): migrate to CSS variables
