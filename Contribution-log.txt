@@ -977,3 +977,4 @@
 2024-08-24T07:36:51: docs(license): update copyright year
 2024-08-24T07:39:41: minor tweaks
 2024-08-24T07:41:32: just committing
+2024-08-24T08:11:58: feat(auth): add user registration endpoint
