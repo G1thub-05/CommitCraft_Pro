@@ -969,3 +969,4 @@
 2024-08-24T04:44:52: feat(api): add pagination to product list
 2024-08-24T05:02:53: feat(filter): add price range filter
 2024-08-24T05:29:08: cleanup
+2024-08-24T05:39:35: docs(setup): clarify local environment variables
