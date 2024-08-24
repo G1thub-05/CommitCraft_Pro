@@ -970,3 +970,4 @@
 2024-08-24T05:02:53: feat(filter): add price range filter
 2024-08-24T05:29:08: cleanup
 2024-08-24T05:39:35: docs(setup): clarify local environment variables
+2024-08-24T06:31:27: fix(auth): resolve race condition in token refresh
