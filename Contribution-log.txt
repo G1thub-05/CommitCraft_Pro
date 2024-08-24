@@ -972,3 +972,4 @@
 2024-08-24T05:39:35: docs(setup): clarify local environment variables
 2024-08-24T06:31:27: fix(auth): resolve race condition in token refresh
 2024-08-24T06:34:24: perf(ui): lazy load images
+2024-08-24T07:13:31: fix(css): fix z-index conflict in header
