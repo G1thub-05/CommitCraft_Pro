@@ -975,3 +975,4 @@
 2024-08-24T07:13:31: fix(css): fix z-index conflict in header
 2024-08-24T07:35:31: docs(license): update copyright year
 2024-08-24T07:36:51: docs(license): update copyright year
+2024-08-24T07:39:41: minor tweaks
