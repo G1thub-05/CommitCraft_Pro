@@ -983,3 +983,4 @@
 2024-08-24T10:54:41: fix(auth): resolve race condition in token refresh
 2024-08-24T11:55:45: wip
 2024-08-24T11:58:28: feat(export): add CSV export for reports
+2024-08-24T12:25:42: chore(ci): update build pipeline configuration
