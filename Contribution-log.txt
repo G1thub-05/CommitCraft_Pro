@@ -1000,3 +1000,4 @@
 2024-08-24T21:19:42: docs(changelog): add release notes for v1.2.0
 2024-08-24T22:14:23: perf(deps): replace heavy library with lightweight
 2024-08-24T22:30:19: refactor(utils): remove unused helper functions
+2024-08-24T22:35:38: refactor(ui): split large component into smaller ones
