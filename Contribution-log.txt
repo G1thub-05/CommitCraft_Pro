@@ -1010,3 +1010,4 @@
 2024-08-26T09:10:16: feat(auth): add user registration endpoint
 2024-08-26T10:54:37: chore(lint): fix pre-commit hook errors
 2024-08-26T12:51:02: feat(search): implement fuzzy search
+2024-08-26T15:22:58: chore(husky): add commit-msg linting
