@@ -1022,3 +1022,4 @@
 2024-08-27T17:46:29: feat(profile): allow users to upload avatar
 2024-08-27T19:03:33: perf(assets): compress static images
 2024-08-27T21:18:03: refactor(ui): split large component into smaller ones
+2024-08-27T22:17:38: docs(architecture): add component diagram
