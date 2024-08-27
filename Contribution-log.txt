@@ -1020,3 +1020,4 @@
 2024-08-27T12:02:09: just committing
 2024-08-27T13:56:44: refactor(api): standardize error response format
 2024-08-27T17:46:29: feat(profile): allow users to upload avatar
+2024-08-27T19:03:33: perf(assets): compress static images
