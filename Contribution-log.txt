@@ -1024,3 +1024,4 @@
 2024-08-27T21:18:03: refactor(ui): split large component into smaller ones
 2024-08-27T22:17:38: docs(architecture): add component diagram
 2024-08-28T02:27:06: feat(notifications): add push notification support
+2024-08-28T07:00:58: refactor(service): improve dependency injection
