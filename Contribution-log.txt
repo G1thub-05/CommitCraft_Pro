@@ -1025,3 +1025,4 @@
 2024-08-27T22:17:38: docs(architecture): add component diagram
 2024-08-28T02:27:06: feat(notifications): add push notification support
 2024-08-28T07:00:58: refactor(service): improve dependency injection
+2024-08-28T09:59:16: refactor(utils): remove unused helper functions
