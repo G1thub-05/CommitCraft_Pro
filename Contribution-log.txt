@@ -1036,3 +1036,4 @@
 2024-08-29T11:57:58: more stuff
 2024-08-29T13:09:24: chore(assets): remove unused icons
 2024-08-29T13:16:38: refactor(ui): split large component into smaller ones
+2024-08-29T13:19:14: perf(ui): lazy load images
