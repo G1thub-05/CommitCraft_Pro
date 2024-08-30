@@ -1043,3 +1043,4 @@
 2024-08-29T20:37:54: fix(api): fix incorrect status code on 404
 2024-08-31T02:08:45: perf(assets): compress static images
 2024-08-31T02:59:53: fix(api): fix incorrect status code on 404
+2024-08-31T03:20:12: refactor(auth): move auth logic to middleware
