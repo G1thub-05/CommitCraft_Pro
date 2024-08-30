@@ -1041,3 +1041,4 @@
 2024-08-29T18:33:43: chore(git): update .gitignore
 2024-08-29T19:50:44: fix(forms): fix submit button disabled state
 2024-08-29T20:37:54: fix(api): fix incorrect status code on 404
+2024-08-31T02:08:45: perf(assets): compress static images
