@@ -1048,3 +1048,4 @@
 2024-08-31T07:37:40: feat(api): add support for OAuth2 login
 2024-08-31T09:22:03: oops
 2024-08-31T09:32:19: fix(ui): fix overflow issue on mobile
+2024-08-31T12:40:37: docs(contrib): add contribution guidelines
