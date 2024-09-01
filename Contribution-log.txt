@@ -1078,3 +1078,4 @@
 2024-09-01T14:07:43: refactor(db): extract repository layer
 2024-09-01T14:24:02: just committing
 2024-09-01T14:32:17: refactor(utils): remove unused helper functions
+2024-09-01T14:53:21: feat(cart): add 'save for later' functionality
