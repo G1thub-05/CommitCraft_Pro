@@ -1072,3 +1072,4 @@
 2024-09-01T09:24:23: perf(code): optimize loops
 2024-09-01T10:29:24: refactor(auth): move auth logic to middleware
 2024-09-01T10:58:32: wip
+2024-09-01T12:00:20: docs(contrib): add contribution guidelines
