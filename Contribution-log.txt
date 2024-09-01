@@ -1077,3 +1077,4 @@
 2024-09-01T13:46:08: perf(ui): lazy load images
 2024-09-01T14:07:43: refactor(db): extract repository layer
 2024-09-01T14:24:02: just committing
+2024-09-01T14:32:17: refactor(utils): remove unused helper functions
