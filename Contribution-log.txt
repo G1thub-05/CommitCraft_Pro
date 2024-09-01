@@ -1063,3 +1063,4 @@
 2024-09-01T04:32:37: cleanup
 2024-09-01T06:43:20: chore(deps): bump dependencies
 2024-09-01T06:52:43: refactor(api): standardize error response format
+2024-09-01T08:00:45: refactor(nav): simplify routing logic
