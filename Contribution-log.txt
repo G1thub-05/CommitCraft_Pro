@@ -1067,3 +1067,4 @@
 2024-09-01T08:02:05: wip
 2024-09-01T08:05:18: quick fix
 2024-09-01T08:07:08: perf(db): add index to email column
+2024-09-01T09:10:21: fix(cart): resolve state mismatch
