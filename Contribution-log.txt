@@ -1074,3 +1074,4 @@
 2024-09-01T10:58:32: wip
 2024-09-01T12:00:20: docs(contrib): add contribution guidelines
 2024-09-01T12:15:39: refactor(code): replace hardcoded constants
+2024-09-01T13:46:08: perf(ui): lazy load images
