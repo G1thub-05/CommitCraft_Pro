@@ -1119,3 +1119,4 @@
 2024-09-03T04:34:35: fix(forms): fix submit button disabled state
 2024-09-03T05:01:30: minor tweaks
 2024-09-03T05:18:58: feat(notifications): add push notification support
+2024-09-03T05:25:26: refactor(api): standardize error response format
