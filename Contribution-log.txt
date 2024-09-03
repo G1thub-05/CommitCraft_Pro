@@ -1142,3 +1142,4 @@
 2024-09-03T14:13:59: chore(husky): add commit-msg linting
 2024-09-03T14:20:20: final touch
 2024-09-03T14:35:51: docs(api): document user endpoints
+2024-09-03T14:51:57: chore(assets): remove unused icons
