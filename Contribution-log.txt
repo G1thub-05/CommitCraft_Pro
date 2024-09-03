@@ -1143,3 +1143,4 @@
 2024-09-03T14:20:20: final touch
 2024-09-03T14:35:51: docs(api): document user endpoints
 2024-09-03T14:51:57: chore(assets): remove unused icons
+2024-09-03T15:15:31: perf(bundle): enable tree-shaking
