@@ -1161,3 +1161,4 @@
 2024-09-03T22:35:00: refactor(code): replace hardcoded constants
 2024-09-03T22:44:43: refactor(api): standardize error response format
 2024-09-03T23:01:27: chore(deps): bump dependencies
+2024-09-03T23:10:39: fix(ui): fix overflow issue on mobile
