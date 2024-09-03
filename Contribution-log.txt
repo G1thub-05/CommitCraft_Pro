@@ -1164,3 +1164,4 @@
 2024-09-03T23:10:39: fix(ui): fix overflow issue on mobile
 2024-09-03T23:29:13: fix(api): correct calculation error in tax module
 2024-09-04T00:28:38: typo
+2024-09-04T04:19:37: fix(route): fix redirect loop after login
