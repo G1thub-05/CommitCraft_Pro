@@ -1137,3 +1137,4 @@
 2024-09-03T11:42:45: fix(api): correct calculation error in tax module
 2024-09-03T11:54:18: wip
 2024-09-03T13:21:43: quick fix
+2024-09-03T13:30:36: refactor(api): standardize error response format
