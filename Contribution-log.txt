@@ -1191,3 +1191,4 @@
 2024-09-05T16:13:46: docs(style): fix typos in README
 2024-09-05T18:42:12: refactor(model): optimize data structures
 2024-09-05T21:27:57: more stuff
+2024-09-06T00:21:08: refactor(utils): remove unused helper functions
