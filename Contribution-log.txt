@@ -1202,3 +1202,4 @@
 2024-09-06T13:58:11: docs(architecture): add component diagram
 2024-09-06T15:21:01: fix(perf): resolve memory leak in data stream
 2024-09-06T20:03:45: typo
+2024-09-06T20:21:06: chore(build): remove legacy scripts
