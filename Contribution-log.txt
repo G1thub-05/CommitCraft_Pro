@@ -1234,3 +1234,4 @@
 2024-09-07T17:53:01: chore(assets): remove unused icons
 2024-09-07T18:28:28: docs(readme): add project badges
 2024-09-07T19:04:08: minor tweaks
+2024-09-07T19:14:47: refactor(db): extract repository layer
