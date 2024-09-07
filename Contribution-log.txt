@@ -1239,3 +1239,4 @@
 2024-09-07T21:02:57: oops
 2024-09-07T21:12:01: refactor(ui): split large component into smaller ones
 2024-09-07T21:29:43: fix(api): fix incorrect status code on 404
+2024-09-07T23:45:52: feat(notifications): add push notification support
