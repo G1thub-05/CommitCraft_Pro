@@ -1213,3 +1213,4 @@
 2024-09-07T04:55:29: bug hunting
 2024-09-07T06:17:17: refactor(auth): move auth logic to middleware
 2024-09-07T06:53:21: refactor(css): migrate to CSS variables
+2024-09-07T07:03:24: feat(auth): add user registration endpoint
