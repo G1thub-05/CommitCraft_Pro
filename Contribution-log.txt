@@ -1244,3 +1244,4 @@
 2024-09-07T23:57:32: fix(i18n): fix broken string interpolation
 2024-09-10T00:49:04: perf(network): enable gzip compression
 2024-09-10T01:18:19: docs(changelog): add release notes for v1.2.0
+2024-09-10T01:31:41: fix(css): fix z-index conflict in header
