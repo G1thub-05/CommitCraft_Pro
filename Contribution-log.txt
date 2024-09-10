@@ -1247,3 +1247,4 @@
 2024-09-10T01:31:41: fix(css): fix z-index conflict in header
 2024-09-10T03:15:13: bug hunting
 2024-09-10T08:55:03: chore(build): remove legacy scripts
+2024-09-10T14:55:28: docs(contrib): add contribution guidelines
