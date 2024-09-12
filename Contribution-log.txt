@@ -1261,3 +1261,4 @@
 2024-09-11T19:22:05: fix(i18n): fix broken string interpolation
 2024-09-11T19:53:10: chore(ci): update build pipeline configuration
 2024-09-12T02:08:59: oops
+2024-09-12T09:17:17: feat(api): add pagination to product list
