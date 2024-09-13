@@ -1279,3 +1279,4 @@
 2024-09-13T06:23:36: refactor(db): extract repository layer
 2024-09-13T06:31:32: feat(search): implement fuzzy search
 2024-09-13T06:49:59: feat(cart): add 'save for later' functionality
+2024-09-13T07:22:43: chore(build): remove legacy scripts
