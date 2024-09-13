@@ -1298,3 +1298,4 @@
 2024-09-13T12:09:38: fix(cart): resolve state mismatch
 2024-09-13T12:17:49: fix(forms): fix submit button disabled state
 2024-09-13T12:22:55: feat(filter): add price range filter
+2024-09-13T13:00:52: perf(db): add index to email column
