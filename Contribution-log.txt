@@ -1302,3 +1302,4 @@
 2024-09-13T13:01:30: fix(validation): allow special chars in username
 2024-09-13T13:09:35: chore(husky): add commit-msg linting
 2024-09-13T13:55:31: fix(api): fix incorrect status code on 404
+2024-09-13T13:55:48: chore(git): update .gitignore
