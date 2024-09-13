@@ -1294,3 +1294,4 @@
 2024-09-13T11:30:06: fix(api): fix incorrect status code on 404
 2024-09-13T11:42:15: updates
 2024-09-13T11:44:56: perf(deps): replace heavy library with lightweight
+2024-09-13T11:56:29: perf(api): cache responses for public routes
