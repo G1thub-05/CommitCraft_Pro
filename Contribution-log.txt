@@ -1291,3 +1291,4 @@
 2024-09-13T10:22:42: perf(query): reduce database fetch operations
 2024-09-13T10:25:42: docs(architecture): add component diagram
 2024-09-13T10:57:11: feat(export): add CSV export for reports
+2024-09-13T11:30:06: fix(api): fix incorrect status code on 404
