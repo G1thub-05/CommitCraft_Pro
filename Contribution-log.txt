@@ -1304,3 +1304,4 @@
 2024-09-13T13:55:31: fix(api): fix incorrect status code on 404
 2024-09-13T13:55:48: chore(git): update .gitignore
 2024-09-13T14:00:41: refactor(ui): split large component into smaller ones
+2024-09-13T15:00:59: fix(perf): resolve memory leak in data stream
