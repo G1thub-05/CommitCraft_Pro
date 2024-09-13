@@ -1296,3 +1296,4 @@
 2024-09-13T11:44:56: perf(deps): replace heavy library with lightweight
 2024-09-13T11:56:29: perf(api): cache responses for public routes
 2024-09-13T12:09:38: fix(cart): resolve state mismatch
+2024-09-13T12:17:49: fix(forms): fix submit button disabled state
