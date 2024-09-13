@@ -1303,3 +1303,4 @@
 2024-09-13T13:09:35: chore(husky): add commit-msg linting
 2024-09-13T13:55:31: fix(api): fix incorrect status code on 404
 2024-09-13T13:55:48: chore(git): update .gitignore
+2024-09-13T14:00:41: refactor(ui): split large component into smaller ones
