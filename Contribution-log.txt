@@ -1350,3 +1350,4 @@
 2024-09-14T10:49:21: refactor(nav): simplify routing logic
 2024-09-14T11:18:30: wip
 2024-09-14T11:52:35: more stuff
+2024-09-14T12:25:01: feat(auth): add user registration endpoint
