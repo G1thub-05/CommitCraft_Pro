@@ -1357,3 +1357,4 @@
 2024-09-14T13:44:50: perf(query): reduce database fetch operations
 2024-09-14T14:15:25: perf(bundle): enable tree-shaking
 2024-09-14T15:27:02: docs(architecture): add component diagram
+2024-09-14T16:14:50: refactor(utils): remove unused helper functions
