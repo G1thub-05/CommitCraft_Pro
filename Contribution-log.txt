@@ -1363,3 +1363,4 @@
 2024-09-14T17:35:38: fix(api): fix incorrect status code on 404
 2024-09-14T18:07:32: feat(auth): add user registration endpoint
 2024-09-14T18:35:31: fix(api): correct calculation error in tax module
+2024-09-14T19:05:15: refactor(ui): split large component into smaller ones
