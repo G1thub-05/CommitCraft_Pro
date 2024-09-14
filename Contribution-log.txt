@@ -1352,3 +1352,4 @@
 2024-09-14T11:52:35: more stuff
 2024-09-14T12:25:01: feat(auth): add user registration endpoint
 2024-09-14T12:53:46: chore(deps-dev): update jest to latest
+2024-09-14T13:10:57: refactor(utils): remove unused helper functions
