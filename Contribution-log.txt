@@ -1345,3 +1345,4 @@
 2024-09-14T09:37:41: fix(api): correct calculation error in tax module
 2024-09-14T09:46:03: typo
 2024-09-14T10:06:51: quick fix
+2024-09-14T10:22:51: refactor(utils): remove unused helper functions
