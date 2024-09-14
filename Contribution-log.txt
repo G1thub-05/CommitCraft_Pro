@@ -1331,3 +1331,4 @@
 2024-09-14T04:32:00: chore(lint): fix pre-commit hook errors
 2024-09-14T05:49:05: feat(auth): add user registration endpoint
 2024-09-14T06:08:30: refactor(auth): move auth logic to middleware
+2024-09-14T06:59:53: docs(setup): clarify local environment variables
