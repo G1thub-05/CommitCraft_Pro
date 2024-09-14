@@ -1340,3 +1340,4 @@
 2024-09-14T08:24:25: final touch
 2024-09-14T08:52:42: docs(setup): clarify local environment variables
 2024-09-14T08:53:25: final touch
+2024-09-14T09:09:01: chore(ci): update build pipeline configuration
