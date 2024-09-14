@@ -1360,3 +1360,4 @@
 2024-09-14T16:14:50: refactor(utils): remove unused helper functions
 2024-09-14T16:52:36: fix(ui): fix overflow issue on mobile
 2024-09-14T17:22:29: polishing
+2024-09-14T17:35:38: fix(api): fix incorrect status code on 404
