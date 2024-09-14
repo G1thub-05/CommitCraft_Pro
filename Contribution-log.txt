@@ -1366,3 +1366,4 @@
 2024-09-14T19:05:15: refactor(ui): split large component into smaller ones
 2024-09-14T19:46:01: oops
 2024-09-14T20:07:44: refactor(model): optimize data structures
+2024-09-14T20:15:57: docs(architecture): add component diagram
