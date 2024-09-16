@@ -1402,3 +1402,4 @@
 2024-09-16T09:04:21: refactor(auth): move auth logic to middleware
 2024-09-16T09:55:08: feat(auth): add user registration endpoint
 2024-09-16T11:55:11: fix(api): fix incorrect status code on 404
+2024-09-16T12:34:01: chore(config): update tailwind.config.js
