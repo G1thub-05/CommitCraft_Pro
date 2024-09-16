@@ -1393,3 +1393,4 @@
 2024-09-16T05:30:50: docs(style): fix typos in README
 2024-09-16T05:32:33: docs(license): update copyright year
 2024-09-16T06:24:38: feat(filter): add price range filter
+2024-09-16T06:30:54: refactor(ui): split large component into smaller ones
