@@ -1396,3 +1396,4 @@
 2024-09-16T06:30:54: refactor(ui): split large component into smaller ones
 2024-09-16T06:42:49: refactor(code): replace hardcoded constants
 2024-09-16T07:27:33: final touch
+2024-09-16T08:08:07: refactor(auth): move auth logic to middleware
