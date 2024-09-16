@@ -1399,3 +1399,4 @@
 2024-09-16T08:08:07: refactor(auth): move auth logic to middleware
 2024-09-16T08:15:45: fix(api): fix incorrect status code on 404
 2024-09-16T08:27:53: refactor(ui): split large component into smaller ones
+2024-09-16T09:04:21: refactor(auth): move auth logic to middleware
