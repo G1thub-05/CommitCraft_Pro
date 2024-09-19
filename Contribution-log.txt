@@ -1441,3 +1441,4 @@
 2024-09-18T21:25:18: docs(architecture): add component diagram
 2024-09-18T22:07:23: fix(css): fix z-index conflict in header
 2024-09-18T22:57:42: updates
+2024-09-19T10:15:16: perf(api): cache responses for public routes
