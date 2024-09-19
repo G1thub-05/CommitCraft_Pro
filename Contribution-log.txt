@@ -1447,3 +1447,4 @@
 2024-09-19T20:52:18: chore(build): remove legacy scripts
 2024-09-20T00:42:41: feat(filter): add price range filter
 2024-09-20T01:22:15: refactor(service): improve dependency injection
+2024-09-20T01:34:22: chore(docker): update base image
