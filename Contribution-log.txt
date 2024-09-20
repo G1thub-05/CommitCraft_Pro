@@ -1448,3 +1448,4 @@
 2024-09-20T00:42:41: feat(filter): add price range filter
 2024-09-20T01:22:15: refactor(service): improve dependency injection
 2024-09-20T01:34:22: chore(docker): update base image
+2024-09-20T05:53:20: fix(ui): fix overflow issue on mobile
