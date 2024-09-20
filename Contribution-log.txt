@@ -1467,3 +1467,4 @@
 2024-09-21T02:50:15: feat(cart): add 'save for later' functionality
 2024-09-21T03:07:25: docs(changelog): add release notes for v1.2.0
 2024-09-21T03:13:39: perf(db): add index to email column
+2024-09-21T04:01:54: refactor(code): replace hardcoded constants
