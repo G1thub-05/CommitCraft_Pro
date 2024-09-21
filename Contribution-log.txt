@@ -1502,3 +1502,4 @@
 2024-09-21T21:24:48: perf(assets): compress static images
 2024-09-21T21:26:09: docs(architecture): add component diagram
 2024-09-21T21:34:51: docs(api): document user endpoints
+2024-09-21T21:55:16: fix(i18n): fix broken string interpolation
