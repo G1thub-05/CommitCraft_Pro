@@ -1500,3 +1500,4 @@
 2024-09-21T20:59:48: chore(config): update tailwind.config.js
 2024-09-21T21:19:38: chore(config): update tailwind.config.js
 2024-09-21T21:24:48: perf(assets): compress static images
+2024-09-21T21:26:09: docs(architecture): add component diagram
