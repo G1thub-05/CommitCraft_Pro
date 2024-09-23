@@ -1520,3 +1520,4 @@
 2024-09-23T05:08:31: fix(css): fix z-index conflict in header
 2024-09-23T05:16:28: perf(db): add index to email column
 2024-09-23T05:22:06: feat(api): add support for OAuth2 login
+2024-09-23T05:48:24: fix(i18n): fix broken string interpolation
