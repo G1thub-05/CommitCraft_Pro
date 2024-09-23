@@ -1526,3 +1526,4 @@
 2024-09-23T09:26:05: chore(lint): fix pre-commit hook errors
 2024-09-23T09:45:49: feat(settings): add password strength meter
 2024-09-23T09:47:42: fix(db): prevent duplicate user insertion
+2024-09-23T10:45:43: docs(readme): add setup instructions
