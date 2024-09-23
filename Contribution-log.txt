@@ -1527,3 +1527,4 @@
 2024-09-23T09:45:49: feat(settings): add password strength meter
 2024-09-23T09:47:42: fix(db): prevent duplicate user insertion
 2024-09-23T10:45:43: docs(readme): add setup instructions
+2024-09-23T10:48:06: feat(notifications): add push notification support
