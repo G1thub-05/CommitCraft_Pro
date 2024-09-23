@@ -1538,3 +1538,4 @@
 2024-09-23T15:36:15: fix(ui): fix overflow issue on mobile
 2024-09-23T16:02:17: docs(api): document user endpoints
 2024-09-23T16:16:18: refactor(model): optimize data structures
+2024-09-23T17:02:06: perf(network): enable gzip compression
