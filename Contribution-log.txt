@@ -1530,3 +1530,4 @@
 2024-09-23T10:48:06: feat(notifications): add push notification support
 2024-09-23T10:57:59: refactor(db): extract repository layer
 2024-09-23T12:37:51: fix(i18n): fix broken string interpolation
+2024-09-23T12:50:57: refactor(nav): simplify routing logic
