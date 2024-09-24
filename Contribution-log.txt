@@ -1548,3 +1548,4 @@
 2024-09-23T22:21:04: perf(api): cache responses for public routes
 2024-09-23T22:38:38: feat(email): integrate SendGrid
 2024-09-23T22:42:17: fix(validation): allow special chars in username
+2024-09-25T03:50:59: chore(deps): bump dependencies
