@@ -1565,3 +1565,4 @@
 2024-09-26T02:43:58: docs(api): document user endpoints
 2024-09-26T03:07:01: feat(profile): allow users to upload avatar
 2024-09-26T03:18:41: perf(db): add index to email column
+2024-09-26T03:47:04: final touch
