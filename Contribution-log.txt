@@ -1550,3 +1550,4 @@
 2024-09-23T22:42:17: fix(validation): allow special chars in username
 2024-09-25T03:50:59: chore(deps): bump dependencies
 2024-09-25T04:46:02: feat(profile): allow users to upload avatar
+2024-09-25T11:32:39: feat(search): implement fuzzy search
