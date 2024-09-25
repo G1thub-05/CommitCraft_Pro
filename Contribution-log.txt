@@ -1557,3 +1557,4 @@
 2024-09-25T15:53:57: refactor(code): replace hardcoded constants
 2024-09-25T17:23:10: more stuff
 2024-09-25T17:41:47: refactor(auth): move auth logic to middleware
+2024-09-25T21:42:37: docs(readme): add setup instructions
