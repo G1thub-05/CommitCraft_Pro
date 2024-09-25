@@ -1562,3 +1562,4 @@
 2024-09-26T00:37:03: chore(build): remove legacy scripts
 2024-09-26T01:11:35: chore(ci): update build pipeline configuration
 2024-09-26T01:23:48: fix(search): handle empty queries gracefully
+2024-09-26T02:43:58: docs(api): document user endpoints
