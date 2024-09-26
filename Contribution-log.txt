@@ -1589,3 +1589,4 @@
 2024-09-26T15:02:25: feat(settings): add password strength meter
 2024-09-26T15:05:37: refactor(nav): simplify routing logic
 2024-09-26T15:39:09: fix(i18n): fix broken string interpolation
+2024-09-26T15:49:07: refactor(auth): move auth logic to middleware
