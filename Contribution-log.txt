@@ -1584,3 +1584,4 @@
 2024-09-26T12:18:23: feat(api): add support for OAuth2 login
 2024-09-26T13:43:17: refactor(model): optimize data structures
 2024-09-26T14:19:41: fix(search): handle empty queries gracefully
+2024-09-26T14:33:23: refactor(css): migrate to CSS variables
