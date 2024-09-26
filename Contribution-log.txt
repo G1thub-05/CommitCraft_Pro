@@ -1598,3 +1598,4 @@
 2024-09-26T18:44:13: refactor(utils): remove unused helper functions
 2024-09-26T19:56:28: fix(search): handle empty queries gracefully
 2024-09-26T22:18:32: docs(readme): add project badges
+2024-09-26T22:49:27: refactor(auth): move auth logic to middleware
