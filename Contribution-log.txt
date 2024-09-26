@@ -1594,3 +1594,4 @@
 2024-09-26T16:44:12: just committing
 2024-09-26T17:09:02: perf(bundle): enable tree-shaking
 2024-09-26T18:22:22: quick fix
+2024-09-26T18:36:06: docs(api): document user endpoints
