@@ -1603,3 +1603,4 @@
 2024-09-26T23:24:15: wip
 2024-09-27T00:13:51: feat(map): integrate Google Maps API
 2024-09-27T08:41:02: fix(api): fix incorrect status code on 404
+2024-09-27T09:51:56: refactor(nav): simplify routing logic
