@@ -1615,3 +1615,4 @@
 2024-09-28T19:27:05: feat(auth): add user registration endpoint
 2024-09-28T20:24:30: feat(notifications): add push notification support
 2024-09-28T21:05:57: perf(network): enable gzip compression
+2024-09-28T21:13:24: fix(forms): fix submit button disabled state
