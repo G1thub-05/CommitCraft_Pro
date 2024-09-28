@@ -1616,3 +1616,4 @@
 2024-09-28T20:24:30: feat(notifications): add push notification support
 2024-09-28T21:05:57: perf(network): enable gzip compression
 2024-09-28T21:13:24: fix(forms): fix submit button disabled state
+2024-09-28T22:11:10: feat(cart): add 'save for later' functionality
