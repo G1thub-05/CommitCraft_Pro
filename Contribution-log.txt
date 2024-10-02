@@ -1654,3 +1654,4 @@
 2024-10-02T12:32:10: chore(lint): fix pre-commit hook errors
 2024-10-02T15:14:29: docs(license): update copyright year
 2024-10-02T16:49:46: fix(api): correct calculation error in tax module
+2024-10-02T17:17:36: perf(bundle): enable tree-shaking
