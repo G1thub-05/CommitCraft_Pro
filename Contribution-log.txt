@@ -1686,3 +1686,4 @@
 2024-10-03T15:13:01: fix(css): fix z-index conflict in header
 2024-10-03T17:10:58: final touch
 2024-10-03T18:30:00: final touch
+2024-10-03T19:25:21: feat(api): add support for OAuth2 login
