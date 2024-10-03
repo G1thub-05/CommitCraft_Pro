@@ -1672,3 +1672,4 @@
 2024-10-03T06:15:57: chore(deps-dev): update jest to latest
 2024-10-03T06:41:45: fix(validation): allow special chars in username
 2024-10-03T07:09:21: docs(style): fix typos in README
+2024-10-03T08:20:34: docs(setup): clarify local environment variables
