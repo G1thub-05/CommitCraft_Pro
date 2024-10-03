@@ -1691,3 +1691,4 @@
 2024-10-03T19:59:25: fix(ui): fix overflow issue on mobile
 2024-10-03T20:18:10: docs(api): document user endpoints
 2024-10-03T20:19:51: oops
+2024-10-03T20:28:07: perf(query): reduce database fetch operations
