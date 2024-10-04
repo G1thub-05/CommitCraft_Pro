@@ -1697,3 +1697,4 @@
 2024-10-03T22:41:47: fix(deps): update vulnerable library version
 2024-10-05T00:01:48: chore(deps): bump dependencies
 2024-10-05T00:20:27: chore(docker): update base image
+2024-10-05T00:54:52: perf(ui): lazy load images
