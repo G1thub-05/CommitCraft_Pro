@@ -1701,3 +1701,4 @@
 2024-10-05T00:56:53: perf(ui): lazy load images
 2024-10-05T01:51:26: perf(bundle): enable tree-shaking
 2024-10-05T02:55:57: fix(css): fix z-index conflict in header
+2024-10-05T03:15:31: fix(api): correct calculation error in tax module
