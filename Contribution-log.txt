@@ -1725,3 +1725,4 @@
 2024-10-05T13:14:29: fix(api): correct calculation error in tax module
 2024-10-05T13:16:03: feat(search): implement fuzzy search
 2024-10-05T15:02:47: refactor(ui): split large component into smaller ones
+2024-10-05T15:08:23: chore(docker): update base image
