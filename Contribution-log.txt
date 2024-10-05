@@ -1730,3 +1730,4 @@
 2024-10-05T15:47:07: perf(ui): lazy load images
 2024-10-05T16:31:35: refactor(nav): simplify routing logic
 2024-10-05T16:40:40: feat(email): integrate SendGrid
+2024-10-05T16:49:09: refactor(api): standardize error response format
