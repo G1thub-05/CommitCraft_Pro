@@ -1722,3 +1722,4 @@
 2024-10-05T12:28:06: feat(cart): add 'save for later' functionality
 2024-10-05T12:41:45: refactor(code): replace hardcoded constants
 2024-10-05T12:43:57: minor tweaks
+2024-10-05T13:14:29: fix(api): correct calculation error in tax module
