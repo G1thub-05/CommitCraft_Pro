@@ -1741,3 +1741,4 @@
 2024-10-05T18:20:01: more stuff
 2024-10-05T18:24:28: fix(forms): fix submit button disabled state
 2024-10-05T18:38:43: refactor(code): replace hardcoded constants
+2024-10-05T19:47:23: feat(api): add support for OAuth2 login
