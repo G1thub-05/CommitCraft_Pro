@@ -1705,3 +1705,4 @@
 2024-10-05T05:34:44: refactor(model): optimize data structures
 2024-10-05T05:36:14: more stuff
 2024-10-05T05:57:26: docs(changelog): add release notes for v1.2.0
+2024-10-05T05:57:48: fix(i18n): fix broken string interpolation
