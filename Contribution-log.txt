@@ -1710,3 +1710,4 @@
 2024-10-05T06:40:26: refactor(nav): simplify routing logic
 2024-10-05T07:09:20: more stuff
 2024-10-05T07:23:16: feat(notifications): add push notification support
+2024-10-05T07:35:15: refactor(service): improve dependency injection
