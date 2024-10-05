@@ -1715,3 +1715,4 @@
 2024-10-05T08:38:21: quick fix
 2024-10-05T09:31:45: updates
 2024-10-05T09:46:57: perf(api): cache responses for public routes
+2024-10-05T09:57:16: refactor(utils): remove unused helper functions
