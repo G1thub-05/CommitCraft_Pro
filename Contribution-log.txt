@@ -1720,3 +1720,4 @@
 2024-10-05T11:34:09: updates
 2024-10-05T12:16:22: quick fix
 2024-10-05T12:28:06: feat(cart): add 'save for later' functionality
+2024-10-05T12:41:45: refactor(code): replace hardcoded constants
