@@ -1714,3 +1714,4 @@
 2024-10-05T08:02:02: refactor(nav): simplify routing logic
 2024-10-05T08:38:21: quick fix
 2024-10-05T09:31:45: updates
+2024-10-05T09:46:57: perf(api): cache responses for public routes
