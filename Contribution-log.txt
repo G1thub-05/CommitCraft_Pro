@@ -1749,3 +1749,4 @@
 2024-10-05T21:26:02: refactor(db): extract repository layer
 2024-10-05T21:32:35: refactor(api): standardize error response format
 2024-10-05T21:42:26: ez patch
+2024-10-05T22:17:52: perf(api): cache responses for public routes
