@@ -1739,3 +1739,4 @@
 2024-10-05T18:02:24: refactor(ui): split large component into smaller ones
 2024-10-05T18:03:38: docs(changelog): add release notes for v1.2.0
 2024-10-05T18:20:01: more stuff
+2024-10-05T18:24:28: fix(forms): fix submit button disabled state
