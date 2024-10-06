@@ -1761,3 +1761,4 @@
 2024-10-07T01:40:25: feat(export): add CSV export for reports
 2024-10-07T02:17:31: docs(readme): add setup instructions
 2024-10-07T02:26:36: fix(logs): suppress sensitive data in console
+2024-10-07T02:48:04: fix(auth): resolve race condition in token refresh
