@@ -1755,3 +1755,4 @@
 2024-10-05T23:19:31: fix(ui): fix overflow issue on mobile
 2024-10-06T07:55:22: perf(bundle): enable tree-shaking
 2024-10-06T14:09:49: typo
+2024-10-06T21:27:42: feat(settings): add password strength meter
