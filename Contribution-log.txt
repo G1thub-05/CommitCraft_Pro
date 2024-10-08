@@ -1797,3 +1797,4 @@
 2024-10-08T19:05:04: fix(ui): fix overflow issue on mobile
 2024-10-08T19:31:13: perf(db): add index to email column
 2024-10-08T21:25:30: refactor(code): replace hardcoded constants
+2024-10-08T21:58:08: docs(readme): add setup instructions
