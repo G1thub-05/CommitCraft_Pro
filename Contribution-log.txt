@@ -1793,3 +1793,4 @@
 2024-10-08T11:18:57: fix(db): prevent duplicate user insertion
 2024-10-08T12:02:54: wip
 2024-10-08T14:27:09: docs(style): fix typos in README
+2024-10-08T14:43:15: feat(settings): add password strength meter
