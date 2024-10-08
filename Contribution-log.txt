@@ -1795,3 +1795,4 @@
 2024-10-08T14:27:09: docs(style): fix typos in README
 2024-10-08T14:43:15: feat(settings): add password strength meter
 2024-10-08T19:05:04: fix(ui): fix overflow issue on mobile
+2024-10-08T19:31:13: perf(db): add index to email column
