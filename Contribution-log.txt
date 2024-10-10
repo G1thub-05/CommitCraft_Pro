@@ -1821,3 +1821,4 @@
 2024-10-11T03:29:23: docs(changelog): add release notes for v1.2.0
 2024-10-11T04:31:30: chore(assets): remove unused icons
 2024-10-11T05:04:09: fix(logs): suppress sensitive data in console
+2024-10-11T05:05:51: fix(deps): update vulnerable library version
