@@ -1808,3 +1808,4 @@
 2024-10-10T09:20:04: chore(husky): add commit-msg linting
 2024-10-10T10:08:38: feat(filter): add price range filter
 2024-10-10T13:07:49: feat(profile): allow users to upload avatar
+2024-10-10T14:00:29: just committing
