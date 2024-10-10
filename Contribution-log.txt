@@ -1818,3 +1818,4 @@
 2024-10-11T02:42:28: refactor(auth): move auth logic to middleware
 2024-10-11T03:05:46: chore(deps): bump dependencies
 2024-10-11T03:12:30: ez patch
+2024-10-11T03:29:23: docs(changelog): add release notes for v1.2.0
