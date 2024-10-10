@@ -1807,3 +1807,4 @@
 2024-10-10T07:23:19: docs(config): document environment configuration
 2024-10-10T09:20:04: chore(husky): add commit-msg linting
 2024-10-10T10:08:38: feat(filter): add price range filter
+2024-10-10T13:07:49: feat(profile): allow users to upload avatar
