@@ -1845,3 +1845,4 @@
 2024-10-11T15:51:52: docs(config): document environment configuration
 2024-10-11T16:47:38: fix(db): prevent duplicate user insertion
 2024-10-11T16:49:46: chore(ci): update build pipeline configuration
+2024-10-11T16:54:48: refactor(api): standardize error response format
