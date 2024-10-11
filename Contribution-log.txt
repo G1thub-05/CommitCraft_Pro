@@ -1833,3 +1833,4 @@
 2024-10-11T10:52:03: docs(api): document user endpoints
 2024-10-11T11:00:03: chore(build): remove legacy scripts
 2024-10-11T12:09:26: feat(export): add CSV export for reports
+2024-10-11T12:15:52: feat(ui): implement dark mode toggle
