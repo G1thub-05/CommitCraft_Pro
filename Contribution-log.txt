@@ -1826,3 +1826,4 @@
 2024-10-11T06:41:12: refactor(db): extract repository layer
 2024-10-11T07:11:51: more stuff
 2024-10-11T07:57:32: refactor(utils): remove unused helper functions
+2024-10-11T09:28:24: docs(readme): add project badges
