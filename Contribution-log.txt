@@ -1830,3 +1830,4 @@
 2024-10-11T10:13:52: perf(ui): lazy load images
 2024-10-11T10:40:15: refactor(css): migrate to CSS variables
 2024-10-11T10:49:54: feat(cart): add 'save for later' functionality
+2024-10-11T10:52:03: docs(api): document user endpoints
