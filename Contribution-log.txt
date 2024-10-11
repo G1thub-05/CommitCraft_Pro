@@ -1837,3 +1837,4 @@
 2024-10-11T12:20:49: refactor(utils): remove unused helper functions
 2024-10-11T12:43:35: docs(api): document user endpoints
 2024-10-11T14:16:10: chore(husky): add commit-msg linting
+2024-10-11T14:55:03: chore(git): update .gitignore
