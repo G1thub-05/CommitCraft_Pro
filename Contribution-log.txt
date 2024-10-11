@@ -1848,3 +1848,4 @@
 2024-10-11T16:54:48: refactor(api): standardize error response format
 2024-10-11T17:09:02: fix(perf): resolve memory leak in data stream
 2024-10-11T18:20:18: just committing
+2024-10-11T18:56:29: fix(validation): allow special chars in username
