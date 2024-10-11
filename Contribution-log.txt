@@ -1834,3 +1834,4 @@
 2024-10-11T11:00:03: chore(build): remove legacy scripts
 2024-10-11T12:09:26: feat(export): add CSV export for reports
 2024-10-11T12:15:52: feat(ui): implement dark mode toggle
+2024-10-11T12:20:49: refactor(utils): remove unused helper functions
