@@ -1842,3 +1842,4 @@
 2024-10-11T15:14:11: perf(deps): replace heavy library with lightweight
 2024-10-11T15:40:52: fix(api): fix incorrect status code on 404
 2024-10-11T15:45:26: chore(lint): fix pre-commit hook errors
+2024-10-11T15:51:52: docs(config): document environment configuration
