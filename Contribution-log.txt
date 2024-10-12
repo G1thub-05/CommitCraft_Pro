@@ -1864,3 +1864,4 @@
 2024-10-12T06:36:58: docs(contrib): add contribution guidelines
 2024-10-12T07:56:17: perf(ui): lazy load images
 2024-10-12T15:58:42: feat(chat): implement real-time message delivery
+2024-10-12T19:13:52: docs(readme): add setup instructions
