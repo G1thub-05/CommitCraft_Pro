@@ -1867,3 +1867,4 @@
 2024-10-12T19:13:52: docs(readme): add setup instructions
 2024-10-13T06:38:31: refactor(auth): move auth logic to middleware
 2024-10-13T13:37:07: refactor(service): improve dependency injection
+2024-10-13T21:35:27: refactor(css): migrate to CSS variables
