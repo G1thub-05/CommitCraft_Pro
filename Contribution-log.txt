@@ -1870,3 +1870,4 @@
 2024-10-13T21:35:27: refactor(css): migrate to CSS variables
 2024-10-14T03:53:19: fix(ui): fix overflow issue on mobile
 2024-10-14T03:54:51: perf(ui): lazy load images
+2024-10-14T05:45:42: refactor(utils): remove unused helper functions
