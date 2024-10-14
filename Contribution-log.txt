@@ -1871,3 +1871,4 @@
 2024-10-14T03:53:19: fix(ui): fix overflow issue on mobile
 2024-10-14T03:54:51: perf(ui): lazy load images
 2024-10-14T05:45:42: refactor(utils): remove unused helper functions
+2024-10-14T06:08:47: feat(search): implement fuzzy search
