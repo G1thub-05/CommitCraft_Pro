@@ -1877,3 +1877,4 @@
 2024-10-14T12:39:04: refactor(code): replace hardcoded constants
 2024-10-14T13:45:48: feat(chat): implement real-time message delivery
 2024-10-14T14:49:03: feat(notifications): add push notification support
+2024-10-14T16:51:07: chore(build): remove legacy scripts
