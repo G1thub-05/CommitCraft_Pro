@@ -1883,3 +1883,4 @@
 2024-10-14T20:39:49: perf(api): cache responses for public routes
 2024-10-15T16:17:27: chore(git): update .gitignore
 2024-10-15T18:48:30: feat(auth): add user registration endpoint
+2024-10-15T21:39:29: feat(profile): allow users to upload avatar
