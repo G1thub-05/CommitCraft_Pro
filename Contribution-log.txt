@@ -1892,3 +1892,4 @@
 2024-10-17T07:26:33: feat(dashboard): add activity summary widget
 2024-10-17T09:56:03: polishing
 2024-10-17T12:12:36: ez patch
+2024-10-17T14:58:00: refactor(auth): move auth logic to middleware
