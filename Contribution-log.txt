@@ -1906,3 +1906,4 @@
 2024-10-22T02:48:59: docs(changelog): add release notes for v1.2.0
 2024-10-22T03:34:56: feat(profile): allow users to upload avatar
 2024-10-22T03:45:00: docs(architecture): add component diagram
+2024-10-22T04:44:41: feat(notifications): add push notification support
