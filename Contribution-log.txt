@@ -1903,3 +1903,4 @@
 2024-10-21T22:52:48: just committing
 2024-10-22T00:38:36: oops
 2024-10-22T02:42:51: fix(deps): update vulnerable library version
+2024-10-22T02:48:59: docs(changelog): add release notes for v1.2.0
