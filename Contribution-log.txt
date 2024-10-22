@@ -1913,3 +1913,4 @@
 2024-10-22T06:39:21: fix(cart): resolve state mismatch
 2024-10-22T08:14:24: perf(query): reduce database fetch operations
 2024-10-22T08:58:31: refactor(utils): remove unused helper functions
+2024-10-22T09:28:29: refactor(api): standardize error response format
