@@ -1938,3 +1938,4 @@
 2024-10-22T22:20:56: quick fix
 2024-10-22T22:24:08: feat(export): add CSV export for reports
 2024-10-22T22:35:28: more stuff
+2024-10-22T22:46:39: docs(style): fix typos in README
