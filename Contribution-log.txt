@@ -1945,3 +1945,4 @@
 2024-10-23T00:09:54: chore(deps-dev): update jest to latest
 2024-10-23T00:52:34: fix(logs): suppress sensitive data in console
 2024-10-23T01:54:43: chore(assets): remove unused icons
+2024-10-23T02:21:57: fix(api): fix incorrect status code on 404
