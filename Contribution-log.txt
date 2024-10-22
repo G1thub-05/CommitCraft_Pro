@@ -1916,3 +1916,4 @@
 2024-10-22T09:28:29: refactor(api): standardize error response format
 2024-10-22T09:35:36: chore(git): update .gitignore
 2024-10-22T09:56:31: feat(filter): add price range filter
+2024-10-22T10:00:37: perf(network): enable gzip compression
