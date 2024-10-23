@@ -1966,3 +1966,4 @@
 2024-10-23T13:00:56: fix(ui): fix overflow issue on mobile
 2024-10-23T13:21:59: perf(network): enable gzip compression
 2024-10-23T13:36:03: chore(git): update .gitignore
+2024-10-23T14:37:01: chore(git): update .gitignore
