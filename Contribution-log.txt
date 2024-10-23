@@ -1960,3 +1960,4 @@
 2024-10-23T08:38:25: perf(bundle): enable tree-shaking
 2024-10-23T09:26:12: fix(css): fix z-index conflict in header
 2024-10-23T10:37:57: ez patch
+2024-10-23T10:59:45: chore(husky): add commit-msg linting
