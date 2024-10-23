@@ -1964,3 +1964,4 @@
 2024-10-23T11:58:30: quick fix
 2024-10-23T12:47:49: feat(search): implement fuzzy search
 2024-10-23T13:00:56: fix(ui): fix overflow issue on mobile
+2024-10-23T13:21:59: perf(network): enable gzip compression
