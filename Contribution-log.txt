@@ -1986,3 +1986,4 @@
 2024-10-24T02:40:30: perf(query): reduce database fetch operations
 2024-10-24T02:54:28: just committing
 2024-10-24T03:53:22: chore(deps): bump dependencies
+2024-10-24T03:54:21: refactor(utils): remove unused helper functions
