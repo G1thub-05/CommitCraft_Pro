@@ -1962,3 +1962,4 @@
 2024-10-23T10:37:57: ez patch
 2024-10-23T10:59:45: chore(husky): add commit-msg linting
 2024-10-23T11:58:30: quick fix
+2024-10-23T12:47:49: feat(search): implement fuzzy search
