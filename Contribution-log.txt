@@ -1957,3 +1957,4 @@
 2024-10-23T05:49:17: feat(dashboard): add activity summary widget
 2024-10-23T06:08:19: refactor(css): migrate to CSS variables
 2024-10-23T07:54:40: perf(render): memoize expensive components
+2024-10-23T08:38:25: perf(bundle): enable tree-shaking
