@@ -1970,3 +1970,4 @@
 2024-10-23T14:51:55: wip
 2024-10-23T16:19:12: fix(css): fix z-index conflict in header
 2024-10-23T17:01:26: ez patch
+2024-10-23T17:23:45: refactor(css): migrate to CSS variables
