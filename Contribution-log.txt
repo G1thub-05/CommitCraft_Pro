@@ -2026,3 +2026,4 @@
 2024-10-24T18:54:33: refactor(auth): move auth logic to middleware
 2024-10-24T19:00:54: feat(notifications): add push notification support
 2024-10-24T20:14:28: ez patch
+2024-10-24T20:33:13: fix(ui): fix overflow issue on mobile
