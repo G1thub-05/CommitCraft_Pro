@@ -2015,3 +2015,4 @@
 2024-10-24T14:23:37: feat(filter): add price range filter
 2024-10-24T14:50:37: refactor(api): standardize error response format
 2024-10-24T15:08:40: refactor(nav): simplify routing logic
+2024-10-24T15:17:07: perf(network): enable gzip compression
