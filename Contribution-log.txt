@@ -2024,3 +2024,4 @@
 2024-10-24T16:56:44: chore(ci): update build pipeline configuration
 2024-10-24T18:47:05: wip
 2024-10-24T18:54:33: refactor(auth): move auth logic to middleware
+2024-10-24T19:00:54: feat(notifications): add push notification support
