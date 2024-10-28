@@ -2052,3 +2052,4 @@
 2024-10-27T23:24:49: docs(changelog): add release notes for v1.2.0
 2024-10-28T13:08:12: docs(api): document user endpoints
 2024-10-28T17:24:24: chore(deps): bump dependencies
+2024-10-28T21:45:30: refactor(css): migrate to CSS variables
