@@ -2063,3 +2063,4 @@
 2024-10-29T10:31:25: chore(config): update tailwind.config.js
 2024-10-29T11:15:24: docs(readme): add project badges
 2024-10-29T13:24:03: feat(ui): implement dark mode toggle
+2024-10-29T17:22:59: refactor(db): extract repository layer
