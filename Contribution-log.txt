@@ -2122,3 +2122,4 @@
 2024-10-30T23:21:52: fix(db): prevent duplicate user insertion
 2024-10-31T01:53:58: just committing
 2024-10-31T02:50:37: fix(db): prevent duplicate user insertion
+2024-10-31T02:53:27: fix(logs): suppress sensitive data in console
