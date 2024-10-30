@@ -2097,3 +2097,4 @@
 2024-10-30T08:44:52: docs(readme): add setup instructions
 2024-10-30T09:21:22: chore(husky): add commit-msg linting
 2024-10-30T09:55:49: oops
+2024-10-30T10:11:14: refactor(api): standardize error response format
