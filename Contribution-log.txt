@@ -2087,3 +2087,4 @@
 2024-10-30T06:08:03: fix(ui): fix overflow issue on mobile
 2024-10-30T06:14:02: typo
 2024-10-30T06:27:02: feat(settings): add password strength meter
+2024-10-30T06:30:44: feat(search): implement fuzzy search
