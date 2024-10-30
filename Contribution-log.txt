@@ -2104,3 +2104,4 @@
 2024-10-30T12:32:52: docs(api): document user endpoints
 2024-10-30T13:21:17: refactor(service): improve dependency injection
 2024-10-30T13:37:14: refactor(auth): move auth logic to middleware
+2024-10-30T13:40:38: perf(db): add index to email column
