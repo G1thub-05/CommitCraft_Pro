@@ -2092,3 +2092,4 @@
 2024-10-30T07:01:30: docs(style): fix typos in README
 2024-10-30T07:06:03: perf(render): memoize expensive components
 2024-10-30T07:20:39: fix(search): handle empty queries gracefully
+2024-10-30T07:53:55: refactor(api): standardize error response format
