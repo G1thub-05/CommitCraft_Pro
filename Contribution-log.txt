@@ -2149,3 +2149,4 @@
 2024-11-02T04:23:58: refactor(utils): remove unused helper functions
 2024-11-02T08:46:15: fix(db): prevent duplicate user insertion
 2024-11-02T13:32:45: typo
+2024-11-02T14:10:36: fix(api): fix incorrect status code on 404
