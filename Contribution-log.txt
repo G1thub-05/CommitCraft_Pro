@@ -2166,3 +2166,4 @@
 2024-11-03T04:28:18: wip
 2024-11-03T04:29:06: chore(deps): bump dependencies
 2024-11-03T04:34:03: fix(i18n): fix broken string interpolation
+2024-11-03T04:42:47: fix(route): fix redirect loop after login
