@@ -2186,3 +2186,4 @@
 2024-11-03T12:50:26: refactor(css): migrate to CSS variables
 2024-11-03T12:53:48: feat(api): add pagination to product list
 2024-11-03T12:57:20: perf(bundle): enable tree-shaking
+2024-11-03T13:08:40: fix(css): fix z-index conflict in header
