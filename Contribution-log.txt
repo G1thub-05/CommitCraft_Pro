@@ -2208,3 +2208,4 @@
 2024-11-03T23:21:12: feat(auth): add user registration endpoint
 2024-11-03T23:39:47: fix(api): correct calculation error in tax module
 2024-11-03T23:54:27: fix(search): handle empty queries gracefully
+2024-11-04T00:13:45: fix(route): fix redirect loop after login
