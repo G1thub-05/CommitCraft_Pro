@@ -2189,3 +2189,4 @@
 2024-11-03T13:08:40: fix(css): fix z-index conflict in header
 2024-11-03T13:49:43: feat(api): add support for OAuth2 login
 2024-11-03T13:55:10: fix(validation): allow special chars in username
+2024-11-03T14:13:46: feat(dashboard): add activity summary widget
