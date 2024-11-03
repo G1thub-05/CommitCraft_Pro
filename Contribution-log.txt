@@ -2197,3 +2197,4 @@
 2024-11-03T17:24:51: feat(api): add pagination to product list
 2024-11-03T17:46:23: refactor(service): improve dependency injection
 2024-11-03T18:04:23: refactor(model): optimize data structures
+2024-11-03T18:27:38: feat(profile): allow users to upload avatar
