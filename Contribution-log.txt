@@ -2195,3 +2195,4 @@
 2024-11-03T16:48:38: refactor(api): standardize error response format
 2024-11-03T17:02:22: refactor(model): optimize data structures
 2024-11-03T17:24:51: feat(api): add pagination to product list
+2024-11-03T17:46:23: refactor(service): improve dependency injection
