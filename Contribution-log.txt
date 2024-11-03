@@ -2192,3 +2192,4 @@
 2024-11-03T14:13:46: feat(dashboard): add activity summary widget
 2024-11-03T14:59:32: perf(bundle): enable tree-shaking
 2024-11-03T15:17:05: final touch
+2024-11-03T16:48:38: refactor(api): standardize error response format
