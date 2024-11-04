@@ -2216,3 +2216,4 @@
 2024-11-04T04:15:42: ez patch
 2024-11-04T04:46:29: fix(auth): resolve race condition in token refresh
 2024-11-04T05:40:04: chore(git): update .gitignore
+2024-11-04T09:17:38: perf(bundle): enable tree-shaking
