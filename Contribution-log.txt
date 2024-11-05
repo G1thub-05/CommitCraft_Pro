@@ -2227,3 +2227,4 @@
 2024-11-05T02:53:18: feat(map): integrate Google Maps API
 2024-11-05T03:23:09: docs(setup): clarify local environment variables
 2024-11-05T04:31:19: perf(ui): lazy load images
+2024-11-05T07:50:27: chore(config): update tailwind.config.js
