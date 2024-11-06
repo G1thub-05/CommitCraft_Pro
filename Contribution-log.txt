@@ -2239,3 +2239,4 @@
 2024-11-06T11:35:54: more stuff
 2024-11-06T12:40:55: refactor(service): improve dependency injection
 2024-11-06T14:30:09: refactor(auth): move auth logic to middleware
+2024-11-06T18:16:51: refactor(api): standardize error response format
