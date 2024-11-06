@@ -2250,3 +2250,4 @@
 2024-11-07T03:40:30: fix(cart): resolve state mismatch
 2024-11-07T03:52:01: refactor(utils): remove unused helper functions
 2024-11-07T04:00:13: final touch
+2024-11-07T04:06:59: docs(readme): add setup instructions
