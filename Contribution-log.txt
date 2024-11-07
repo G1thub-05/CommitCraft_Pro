@@ -2292,3 +2292,4 @@
 2024-11-07T18:50:51: minor tweaks
 2024-11-07T19:20:00: docs(readme): add project badges
 2024-11-07T19:21:40: fix(cart): resolve state mismatch
+2024-11-07T19:48:22: perf(db): add index to email column
