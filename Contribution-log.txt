@@ -2293,3 +2293,4 @@
 2024-11-07T19:20:00: docs(readme): add project badges
 2024-11-07T19:21:40: fix(cart): resolve state mismatch
 2024-11-07T19:48:22: perf(db): add index to email column
+2024-11-07T20:09:35: refactor(utils): remove unused helper functions
