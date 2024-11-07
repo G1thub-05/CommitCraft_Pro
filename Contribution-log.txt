@@ -2283,3 +2283,4 @@
 2024-11-07T16:34:20: perf(render): memoize expensive components
 2024-11-07T16:51:53: perf(deps): replace heavy library with lightweight
 2024-11-07T16:55:34: minor tweaks
+2024-11-07T16:58:14: fix(ui): fix overflow issue on mobile
