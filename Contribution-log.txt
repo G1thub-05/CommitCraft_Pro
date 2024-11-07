@@ -2287,3 +2287,4 @@
 2024-11-07T16:58:59: fix(ui): fix overflow issue on mobile
 2024-11-07T16:59:28: fix(route): fix redirect loop after login
 2024-11-07T17:20:28: typo
+2024-11-07T17:59:10: refactor(utils): remove unused helper functions
