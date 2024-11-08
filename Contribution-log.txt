@@ -2301,3 +2301,4 @@
 2024-11-07T23:38:00: docs(readme): add setup instructions
 2024-11-08T08:49:12: perf(db): add index to email column
 2024-11-08T12:12:37: fix(db): prevent duplicate user insertion
+2024-11-09T01:19:27: feat(auth): add user registration endpoint
