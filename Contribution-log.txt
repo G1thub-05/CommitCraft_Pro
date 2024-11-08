@@ -2304,3 +2304,4 @@
 2024-11-09T01:19:27: feat(auth): add user registration endpoint
 2024-11-09T01:33:27: perf(ui): lazy load images
 2024-11-09T01:46:01: feat(auth): add user registration endpoint
+2024-11-09T01:52:11: refactor(db): extract repository layer
