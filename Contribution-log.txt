@@ -2307,3 +2307,4 @@
 2024-11-09T01:52:11: refactor(db): extract repository layer
 2024-11-09T02:54:07: chore(husky): add commit-msg linting
 2024-11-09T03:36:13: just committing
+2024-11-09T04:58:50: chore(assets): remove unused icons
