@@ -2347,3 +2347,4 @@
 2024-11-09T16:29:43: feat(ui): implement dark mode toggle
 2024-11-09T16:53:36: minor tweaks
 2024-11-09T16:56:21: refactor(api): standardize error response format
+2024-11-09T17:51:37: refactor(service): improve dependency injection
