@@ -2343,3 +2343,4 @@
 2024-11-09T15:40:59: refactor(model): optimize data structures
 2024-11-09T15:58:10: refactor(api): standardize error response format
 2024-11-09T16:11:25: perf(deps): replace heavy library with lightweight
+2024-11-09T16:15:02: feat(profile): allow users to upload avatar
