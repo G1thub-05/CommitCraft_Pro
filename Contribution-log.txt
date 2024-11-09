@@ -2321,3 +2321,4 @@
 2024-11-09T10:14:25: quick fix
 2024-11-09T10:22:24: fix(deps): update vulnerable library version
 2024-11-09T10:37:54: feat(chat): implement real-time message delivery
+2024-11-09T10:57:13: docs(config): document environment configuration
