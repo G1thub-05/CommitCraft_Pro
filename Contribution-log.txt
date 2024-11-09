@@ -2351,3 +2351,4 @@
 2024-11-09T18:04:20: feat(email): integrate SendGrid
 2024-11-09T18:18:01: refactor(code): replace hardcoded constants
 2024-11-09T18:50:11: perf(network): enable gzip compression
+2024-11-09T18:51:27: feat(auth): add user registration endpoint
