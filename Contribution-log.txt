@@ -2330,3 +2330,4 @@
 2024-11-09T11:52:38: perf(ui): lazy load images
 2024-11-09T12:01:23: more stuff
 2024-11-09T12:19:02: feat(settings): add password strength meter
+2024-11-09T12:25:52: perf(bundle): enable tree-shaking
