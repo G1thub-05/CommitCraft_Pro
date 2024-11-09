@@ -2353,3 +2353,4 @@
 2024-11-09T18:50:11: perf(network): enable gzip compression
 2024-11-09T18:51:27: feat(auth): add user registration endpoint
 2024-11-09T19:50:24: docs(contrib): add contribution guidelines
+2024-11-09T20:13:50: feat(cart): add 'save for later' functionality
