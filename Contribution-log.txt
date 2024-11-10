@@ -2366,3 +2366,4 @@
 2024-11-10T10:27:32: fix(search): handle empty queries gracefully
 2024-11-10T12:02:58: minor tweaks
 2024-11-10T13:08:45: updates
+2024-11-10T16:03:18: docs(style): fix typos in README
