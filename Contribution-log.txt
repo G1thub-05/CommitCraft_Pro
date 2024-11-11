@@ -2384,3 +2384,4 @@
 2024-11-11T18:52:30: docs(config): document environment configuration
 2024-11-11T23:10:24: docs(setup): clarify local environment variables
 2024-11-11T23:46:18: feat(email): integrate SendGrid
+2024-11-12T04:04:24: refactor(service): improve dependency injection
