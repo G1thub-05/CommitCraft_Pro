@@ -2377,3 +2377,4 @@
 2024-11-11T05:44:50: refactor(ui): split large component into smaller ones
 2024-11-11T07:01:44: refactor(code): replace hardcoded constants
 2024-11-11T07:14:36: more stuff
+2024-11-11T07:18:00: fix(validation): allow special chars in username
