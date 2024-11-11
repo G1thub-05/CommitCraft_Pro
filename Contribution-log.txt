@@ -2375,3 +2375,4 @@
 2024-11-11T03:51:10: docs(config): document environment configuration
 2024-11-11T04:59:00: updates
 2024-11-11T05:44:50: refactor(ui): split large component into smaller ones
+2024-11-11T07:01:44: refactor(code): replace hardcoded constants
