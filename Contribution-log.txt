@@ -2383,3 +2383,4 @@
 2024-11-11T16:25:47: fix(api): fix incorrect status code on 404
 2024-11-11T18:52:30: docs(config): document environment configuration
 2024-11-11T23:10:24: docs(setup): clarify local environment variables
+2024-11-11T23:46:18: feat(email): integrate SendGrid
