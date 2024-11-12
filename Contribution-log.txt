@@ -2387,3 +2387,4 @@
 2024-11-12T04:04:24: refactor(service): improve dependency injection
 2024-11-12T05:54:47: fix(db): prevent duplicate user insertion
 2024-11-12T11:19:09: fix(api): fix incorrect status code on 404
+2024-11-12T11:23:33: refactor(nav): simplify routing logic
