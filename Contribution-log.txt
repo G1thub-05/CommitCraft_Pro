@@ -2385,3 +2385,4 @@
 2024-11-11T23:10:24: docs(setup): clarify local environment variables
 2024-11-11T23:46:18: feat(email): integrate SendGrid
 2024-11-12T04:04:24: refactor(service): improve dependency injection
+2024-11-12T05:54:47: fix(db): prevent duplicate user insertion
