@@ -2410,3 +2410,4 @@
 2024-11-17T01:03:35: docs(style): fix typos in README
 2024-11-17T01:04:52: perf(query): reduce database fetch operations
 2024-11-17T01:56:53: chore(deps): bump dependencies
+2024-11-17T02:39:27: fix(api): fix incorrect status code on 404
