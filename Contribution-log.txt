@@ -2436,3 +2436,4 @@
 2024-11-17T11:32:24: typo
 2024-11-17T11:46:21: more stuff
 2024-11-17T11:58:04: polishing
+2024-11-17T12:08:20: docs(style): fix typos in README
