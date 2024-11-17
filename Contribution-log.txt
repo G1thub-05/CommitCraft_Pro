@@ -2421,3 +2421,4 @@
 2024-11-17T05:09:11: feat(export): add CSV export for reports
 2024-11-17T05:10:23: feat(profile): allow users to upload avatar
 2024-11-17T05:31:41: cleanup
+2024-11-17T05:56:57: chore(husky): add commit-msg linting
