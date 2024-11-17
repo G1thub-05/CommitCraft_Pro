@@ -2440,3 +2440,4 @@
 2024-11-17T12:13:07: feat(profile): allow users to upload avatar
 2024-11-17T12:29:31: wip
 2024-11-17T13:14:52: docs(contrib): add contribution guidelines
+2024-11-17T13:14:53: fix(auth): resolve race condition in token refresh
