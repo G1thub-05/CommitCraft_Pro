@@ -2459,3 +2459,4 @@
 2024-11-17T21:46:15: chore(deps-dev): update jest to latest
 2024-11-17T22:11:31: perf(assets): compress static images
 2024-11-17T22:20:40: fix(perf): resolve memory leak in data stream
+2024-11-17T23:47:08: perf(api): cache responses for public routes
