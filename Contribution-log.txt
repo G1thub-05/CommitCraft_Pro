@@ -2477,3 +2477,4 @@
 2024-11-18T07:18:23: final touch
 2024-11-18T07:40:59: perf(api): cache responses for public routes
 2024-11-18T08:00:15: perf(code): optimize loops
+2024-11-18T08:16:14: feat(profile): allow users to upload avatar
