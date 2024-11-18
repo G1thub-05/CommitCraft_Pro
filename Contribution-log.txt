@@ -2472,3 +2472,4 @@
 2024-11-18T03:32:29: fix(i18n): fix broken string interpolation
 2024-11-18T03:46:44: chore(git): update .gitignore
 2024-11-18T04:21:35: docs(license): update copyright year
+2024-11-18T07:00:23: chore(assets): remove unused icons
