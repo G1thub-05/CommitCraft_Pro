@@ -2475,3 +2475,4 @@
 2024-11-18T07:00:23: chore(assets): remove unused icons
 2024-11-18T07:11:43: feat(search): implement fuzzy search
 2024-11-18T07:18:23: final touch
+2024-11-18T07:40:59: perf(api): cache responses for public routes
