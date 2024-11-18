@@ -2495,3 +2495,4 @@
 2024-11-18T22:15:22: fix(cart): resolve state mismatch
 2024-11-18T22:38:19: docs(architecture): add component diagram
 2024-11-18T23:37:06: feat(export): add CSV export for reports
+2024-11-18T23:44:57: docs(readme): add setup instructions
