@@ -2479,3 +2479,4 @@
 2024-11-18T08:00:15: perf(code): optimize loops
 2024-11-18T08:16:14: feat(profile): allow users to upload avatar
 2024-11-18T10:50:43: cleanup
+2024-11-18T12:50:11: refactor(nav): simplify routing logic
