@@ -2488,3 +2488,4 @@
 2024-11-18T17:06:55: fix(api): correct calculation error in tax module
 2024-11-18T17:23:24: oops
 2024-11-18T17:36:27: fix(search): handle empty queries gracefully
+2024-11-18T18:31:41: fix(forms): fix submit button disabled state
