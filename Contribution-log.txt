@@ -2513,3 +2513,4 @@
 2024-11-20T09:58:22: fix(cart): resolve state mismatch
 2024-11-20T12:09:56: perf(deps): replace heavy library with lightweight
 2024-11-20T13:39:52: docs(readme): add project badges
+2024-11-20T15:23:55: refactor(css): migrate to CSS variables
