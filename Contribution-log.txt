@@ -2518,3 +2518,4 @@
 2024-11-20T17:00:14: feat(search): implement fuzzy search
 2024-11-20T20:06:24: refactor(css): migrate to CSS variables
 2024-11-20T21:20:20: refactor(db): extract repository layer
+2024-11-20T21:43:59: minor tweaks
