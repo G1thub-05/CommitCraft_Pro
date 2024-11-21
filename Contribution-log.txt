@@ -2530,3 +2530,4 @@
 2024-11-21T20:12:00: perf(deps): replace heavy library with lightweight
 2024-11-21T20:24:07: perf(assets): compress static images
 2024-11-21T22:40:44: perf(bundle): enable tree-shaking
+2024-11-22T04:13:45: docs(setup): clarify local environment variables
