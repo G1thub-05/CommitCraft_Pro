@@ -2529,3 +2529,4 @@
 2024-11-21T18:39:02: feat(api): add support for OAuth2 login
 2024-11-21T20:12:00: perf(deps): replace heavy library with lightweight
 2024-11-21T20:24:07: perf(assets): compress static images
+2024-11-21T22:40:44: perf(bundle): enable tree-shaking
