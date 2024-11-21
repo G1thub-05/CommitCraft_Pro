@@ -2528,3 +2528,4 @@
 2024-11-21T17:11:30: perf(api): cache responses for public routes
 2024-11-21T18:39:02: feat(api): add support for OAuth2 login
 2024-11-21T20:12:00: perf(deps): replace heavy library with lightweight
+2024-11-21T20:24:07: perf(assets): compress static images
