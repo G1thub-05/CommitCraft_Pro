@@ -2521,3 +2521,4 @@
 2024-11-20T21:43:59: minor tweaks
 2024-11-20T21:46:03: refactor(nav): simplify routing logic
 2024-11-21T04:16:31: oops
+2024-11-21T06:50:49: chore(docker): update base image
