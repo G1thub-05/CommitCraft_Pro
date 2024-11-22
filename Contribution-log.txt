@@ -2540,3 +2540,4 @@
 2024-11-22T23:36:05: refactor(service): improve dependency injection
 2024-11-23T00:09:38: feat(api): add pagination to product list
 2024-11-23T00:45:46: final touch
+2024-11-23T01:35:47: docs(config): document environment configuration
