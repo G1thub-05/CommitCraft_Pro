@@ -2533,3 +2533,4 @@
 2024-11-22T04:13:45: docs(setup): clarify local environment variables
 2024-11-22T06:23:46: perf(bundle): enable tree-shaking
 2024-11-22T12:38:04: cleanup
+2024-11-22T17:00:04: docs(license): update copyright year
