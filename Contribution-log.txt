@@ -2544,3 +2544,4 @@
 2024-11-23T06:03:46: feat(auth): add user registration endpoint
 2024-11-23T09:17:35: refactor(model): optimize data structures
 2024-11-23T10:55:25: fix(css): fix z-index conflict in header
+2024-11-23T18:55:03: perf(bundle): enable tree-shaking
