@@ -2543,3 +2543,4 @@
 2024-11-23T01:35:47: docs(config): document environment configuration
 2024-11-23T06:03:46: feat(auth): add user registration endpoint
 2024-11-23T09:17:35: refactor(model): optimize data structures
+2024-11-23T10:55:25: fix(css): fix z-index conflict in header
