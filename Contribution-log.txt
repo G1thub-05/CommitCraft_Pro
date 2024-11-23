@@ -2546,3 +2546,4 @@
 2024-11-23T10:55:25: fix(css): fix z-index conflict in header
 2024-11-23T18:55:03: perf(bundle): enable tree-shaking
 2024-11-23T19:35:20: docs(license): update copyright year
+2024-11-23T20:06:52: refactor(ui): split large component into smaller ones
