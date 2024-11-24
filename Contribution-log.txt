@@ -2550,3 +2550,4 @@
 2024-11-23T21:02:50: chore(config): update tailwind.config.js
 2024-11-24T01:53:27: ez patch
 2024-11-24T05:22:18: chore(deps): bump dependencies
+2024-11-24T09:10:05: fix(db): prevent duplicate user insertion
