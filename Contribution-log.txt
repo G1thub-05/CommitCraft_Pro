@@ -2553,3 +2553,4 @@
 2024-11-24T09:10:05: fix(db): prevent duplicate user insertion
 2024-11-24T14:11:54: chore(husky): add commit-msg linting
 2024-11-24T14:19:12: refactor(api): standardize error response format
+2024-11-24T16:19:56: chore(build): remove legacy scripts
