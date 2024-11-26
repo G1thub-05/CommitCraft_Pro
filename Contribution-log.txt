@@ -2564,3 +2564,4 @@
 2024-11-26T08:13:20: minor tweaks
 2024-11-26T13:42:45: cleanup
 2024-11-26T15:20:00: chore(husky): add commit-msg linting
+2024-11-26T17:25:18: fix(i18n): fix broken string interpolation
