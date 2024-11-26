@@ -2567,3 +2567,4 @@
 2024-11-26T17:25:18: fix(i18n): fix broken string interpolation
 2024-11-26T18:19:12: perf(assets): compress static images
 2024-11-26T18:41:31: feat(api): add pagination to product list
+2024-11-26T19:19:02: chore(assets): remove unused icons
