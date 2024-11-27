@@ -2583,3 +2583,4 @@
 2024-11-28T02:41:19: docs(api): document user endpoints
 2024-11-28T03:19:14: fix(api): fix incorrect status code on 404
 2024-11-28T03:34:34: feat(settings): add password strength meter
+2024-11-28T03:40:50: fix(css): fix z-index conflict in header
