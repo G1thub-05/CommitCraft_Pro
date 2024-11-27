@@ -2572,3 +2572,4 @@
 2024-11-26T22:42:48: feat(profile): allow users to upload avatar
 2024-11-26T23:08:48: docs(readme): add setup instructions
 2024-11-27T10:53:34: docs(architecture): add component diagram
+2024-11-27T20:20:57: fix(css): fix z-index conflict in header
