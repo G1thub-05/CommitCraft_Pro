@@ -2604,3 +2604,4 @@
 2024-11-28T14:17:03: docs(readme): add setup instructions
 2024-11-28T14:57:31: perf(deps): replace heavy library with lightweight
 2024-11-28T15:31:34: chore(build): remove legacy scripts
+2024-11-28T15:50:16: refactor(service): improve dependency injection
