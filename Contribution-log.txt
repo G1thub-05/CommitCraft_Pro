@@ -2610,3 +2610,4 @@
 2024-11-28T16:59:09: docs(api): document user endpoints
 2024-11-28T17:31:45: refactor(css): migrate to CSS variables
 2024-11-28T17:50:22: perf(assets): compress static images
+2024-11-28T18:04:09: chore(build): remove legacy scripts
