@@ -2619,3 +2619,4 @@
 2024-11-28T20:14:04: feat(export): add CSV export for reports
 2024-11-28T20:27:17: feat(cart): add 'save for later' functionality
 2024-11-28T20:42:23: fix(ui): fix overflow issue on mobile
+2024-11-28T22:07:05: feat(dashboard): add activity summary widget
