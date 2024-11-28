@@ -2594,3 +2594,4 @@
 2024-11-28T09:30:04: chore(git): update .gitignore
 2024-11-28T09:31:30: docs(style): fix typos in README
 2024-11-28T09:59:37: oops
+2024-11-28T10:16:40: perf(db): add index to email column
