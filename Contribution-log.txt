@@ -2607,3 +2607,4 @@
 2024-11-28T15:50:16: refactor(service): improve dependency injection
 2024-11-28T16:07:21: fix(route): fix redirect loop after login
 2024-11-28T16:19:26: docs(contrib): add contribution guidelines
+2024-11-28T16:59:09: docs(api): document user endpoints
