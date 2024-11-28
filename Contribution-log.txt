@@ -2612,3 +2612,4 @@
 2024-11-28T17:50:22: perf(assets): compress static images
 2024-11-28T18:04:09: chore(build): remove legacy scripts
 2024-11-28T18:22:24: more stuff
+2024-11-28T18:42:00: refactor(auth): move auth logic to middleware
