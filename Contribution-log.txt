@@ -2591,3 +2591,4 @@
 2024-11-28T07:22:43: feat(api): add support for OAuth2 login
 2024-11-28T08:28:14: refactor(css): migrate to CSS variables
 2024-11-28T08:37:50: refactor(api): standardize error response format
+2024-11-28T09:30:04: chore(git): update .gitignore
