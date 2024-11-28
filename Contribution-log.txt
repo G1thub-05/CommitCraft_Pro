@@ -2600,3 +2600,4 @@
 2024-11-28T11:37:51: refactor(ui): split large component into smaller ones
 2024-11-28T12:27:24: feat(api): add pagination to product list
 2024-11-28T13:39:36: fix(route): fix redirect loop after login
+2024-11-28T13:45:35: feat(export): add CSV export for reports
