@@ -2632,3 +2632,4 @@
 2024-11-29T14:04:57: fix(logs): suppress sensitive data in console
 2024-11-29T16:33:59: bug hunting
 2024-11-29T20:39:08: minor tweaks
+2024-11-29T22:16:25: refactor(nav): simplify routing logic
