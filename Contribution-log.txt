@@ -2633,3 +2633,4 @@
 2024-11-29T16:33:59: bug hunting
 2024-11-29T20:39:08: minor tweaks
 2024-11-29T22:16:25: refactor(nav): simplify routing logic
+2024-11-29T23:00:13: docs(api): document user endpoints
