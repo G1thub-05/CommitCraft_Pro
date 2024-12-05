@@ -2640,3 +2640,4 @@
 2024-12-05T08:24:36: feat(auth): add user registration endpoint
 2024-12-05T10:07:51: fix(cart): resolve state mismatch
 2024-12-05T11:19:44: docs(readme): add setup instructions
+2024-12-05T11:40:52: docs(style): fix typos in README
