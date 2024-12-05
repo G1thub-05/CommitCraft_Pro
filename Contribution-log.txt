@@ -2647,3 +2647,4 @@
 2024-12-05T21:02:51: bug hunting
 2024-12-05T21:11:51: more stuff
 2024-12-05T21:46:57: chore(deps): bump dependencies
+2024-12-06T01:12:03: docs(changelog): add release notes for v1.2.0
