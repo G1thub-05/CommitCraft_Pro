@@ -2654,3 +2654,4 @@
 2024-12-06T16:35:35: fix(css): fix z-index conflict in header
 2024-12-06T18:01:21: feat(settings): add password strength meter
 2024-12-06T19:49:00: polishing
+2024-12-06T20:15:07: refactor(auth): move auth logic to middleware
