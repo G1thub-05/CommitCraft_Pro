@@ -2649,3 +2649,4 @@
 2024-12-05T21:46:57: chore(deps): bump dependencies
 2024-12-06T01:12:03: docs(changelog): add release notes for v1.2.0
 2024-12-06T02:35:12: refactor(ui): split large component into smaller ones
+2024-12-06T05:42:55: refactor(model): optimize data structures
