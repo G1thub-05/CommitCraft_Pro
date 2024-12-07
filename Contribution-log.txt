@@ -2687,3 +2687,4 @@
 2024-12-07T19:50:10: perf(db): add index to email column
 2024-12-07T22:10:35: perf(network): enable gzip compression
 2024-12-07T22:35:32: docs(api): document user endpoints
+2024-12-07T23:10:50: docs(api): document user endpoints
