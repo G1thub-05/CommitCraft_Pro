@@ -2691,3 +2691,4 @@
 2024-12-07T23:30:38: chore(husky): add commit-msg linting
 2024-12-08T00:50:19: fix(css): fix z-index conflict in header
 2024-12-08T01:47:02: feat(dashboard): add activity summary widget
+2024-12-08T02:39:27: refactor(api): standardize error response format
