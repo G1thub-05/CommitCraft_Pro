@@ -2713,3 +2713,4 @@
 2024-12-08T11:20:28: perf(code): optimize loops
 2024-12-08T11:35:22: feat(dashboard): add activity summary widget
 2024-12-08T12:06:26: chore(docker): update base image
+2024-12-08T12:35:14: docs(readme): add setup instructions
