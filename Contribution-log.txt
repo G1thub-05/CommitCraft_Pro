@@ -2718,3 +2718,4 @@
 2024-12-08T13:23:19: feat(email): integrate SendGrid
 2024-12-08T13:48:19: fix(deps): update vulnerable library version
 2024-12-08T14:13:35: perf(assets): compress static images
+2024-12-08T14:30:25: feat(search): implement fuzzy search
