@@ -2701,3 +2701,4 @@
 2024-12-08T07:55:29: feat(profile): allow users to upload avatar
 2024-12-08T08:00:58: fix(validation): allow special chars in username
 2024-12-08T08:04:52: ez patch
+2024-12-08T09:17:06: refactor(service): improve dependency injection
