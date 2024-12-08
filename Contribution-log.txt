@@ -2729,3 +2729,4 @@
 2024-12-08T22:05:46: fix(api): fix incorrect status code on 404
 2024-12-08T22:36:00: feat(email): integrate SendGrid
 2024-12-08T22:40:38: fix(forms): fix submit button disabled state
+2024-12-08T23:16:00: docs(api): document user endpoints
