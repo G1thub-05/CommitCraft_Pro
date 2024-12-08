@@ -2720,3 +2720,4 @@
 2024-12-08T14:13:35: perf(assets): compress static images
 2024-12-08T14:30:25: feat(search): implement fuzzy search
 2024-12-08T15:02:50: feat(cart): add 'save for later' functionality
+2024-12-08T15:30:43: refactor(db): extract repository layer
