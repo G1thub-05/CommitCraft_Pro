@@ -2739,3 +2739,4 @@
 2024-12-09T02:35:30: fix(api): fix incorrect status code on 404
 2024-12-09T02:54:30: feat(api): add pagination to product list
 2024-12-09T04:52:38: refactor(utils): remove unused helper functions
+2024-12-09T05:16:00: docs(readme): add project badges
