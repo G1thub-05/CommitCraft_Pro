@@ -2704,3 +2704,4 @@
 2024-12-08T09:17:06: refactor(service): improve dependency injection
 2024-12-08T09:31:04: perf(ui): lazy load images
 2024-12-08T09:48:05: refactor(service): improve dependency injection
+2024-12-08T09:56:20: feat(notifications): add push notification support
