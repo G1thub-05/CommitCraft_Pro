@@ -2705,3 +2705,4 @@
 2024-12-08T09:31:04: perf(ui): lazy load images
 2024-12-08T09:48:05: refactor(service): improve dependency injection
 2024-12-08T09:56:20: feat(notifications): add push notification support
+2024-12-08T10:02:44: refactor(db): extract repository layer
