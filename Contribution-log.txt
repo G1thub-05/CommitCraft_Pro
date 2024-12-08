@@ -2715,3 +2715,4 @@
 2024-12-08T12:06:26: chore(docker): update base image
 2024-12-08T12:35:14: docs(readme): add setup instructions
 2024-12-08T13:13:42: refactor(code): replace hardcoded constants
+2024-12-08T13:23:19: feat(email): integrate SendGrid
