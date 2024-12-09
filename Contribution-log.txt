@@ -2771,3 +2771,4 @@
 2024-12-10T02:05:20: refactor(code): replace hardcoded constants
 2024-12-10T02:32:24: fix(cart): resolve state mismatch
 2024-12-10T02:39:37: fix(api): correct calculation error in tax module
+2024-12-10T03:25:12: fix(validation): allow special chars in username
