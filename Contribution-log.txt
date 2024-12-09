@@ -2764,3 +2764,4 @@
 2024-12-09T19:51:57: fix(deps): update vulnerable library version
 2024-12-09T21:38:26: fix(i18n): fix broken string interpolation
 2024-12-09T22:08:59: refactor(nav): simplify routing logic
+2024-12-09T23:02:23: chore(build): remove legacy scripts
