@@ -2751,3 +2751,4 @@
 2024-12-09T13:34:27: fix(ui): fix overflow issue on mobile
 2024-12-09T16:12:54: feat(search): implement fuzzy search
 2024-12-09T16:21:38: bug hunting
+2024-12-09T16:58:00: feat(export): add CSV export for reports
