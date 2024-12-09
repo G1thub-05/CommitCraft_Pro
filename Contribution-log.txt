@@ -2767,3 +2767,4 @@
 2024-12-09T23:02:23: chore(build): remove legacy scripts
 2024-12-09T23:17:41: feat(api): add support for OAuth2 login
 2024-12-10T01:40:53: oops
+2024-12-10T01:51:30: fix(search): handle empty queries gracefully
