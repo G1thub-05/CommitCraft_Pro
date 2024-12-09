@@ -2745,3 +2745,4 @@
 2024-12-09T09:12:35: oops
 2024-12-09T09:36:44: feat(ui): implement dark mode toggle
 2024-12-09T11:18:59: fix(ui): fix overflow issue on mobile
+2024-12-09T13:10:57: docs(readme): add project badges
