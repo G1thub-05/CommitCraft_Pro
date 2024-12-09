@@ -2773,3 +2773,4 @@
 2024-12-10T02:39:37: fix(api): correct calculation error in tax module
 2024-12-10T03:25:12: fix(validation): allow special chars in username
 2024-12-10T03:29:10: fix(ui): fix overflow issue on mobile
+2024-12-10T04:05:26: docs(style): fix typos in README
