@@ -2760,3 +2760,4 @@
 2024-12-09T18:53:08: quick fix
 2024-12-09T18:57:39: perf(bundle): enable tree-shaking
 2024-12-09T19:04:19: chore(docker): update base image
+2024-12-09T19:42:25: fix(i18n): fix broken string interpolation
