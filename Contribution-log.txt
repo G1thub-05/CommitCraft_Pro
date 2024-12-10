@@ -2791,3 +2791,4 @@
 2024-12-10T11:19:04: chore(deps): bump dependencies
 2024-12-10T11:24:17: chore(docker): update base image
 2024-12-10T11:48:53: chore(build): remove legacy scripts
+2024-12-10T13:01:35: refactor(api): standardize error response format
