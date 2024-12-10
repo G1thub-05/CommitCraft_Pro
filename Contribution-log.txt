@@ -2776,3 +2776,4 @@
 2024-12-10T04:05:26: docs(style): fix typos in README
 2024-12-10T04:18:35: refactor(nav): simplify routing logic
 2024-12-10T04:28:16: fix(validation): allow special chars in username
+2024-12-10T05:33:45: refactor(service): improve dependency injection
