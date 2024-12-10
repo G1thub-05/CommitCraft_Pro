@@ -2784,3 +2784,4 @@
 2024-12-10T08:40:45: docs(changelog): add release notes for v1.2.0
 2024-12-10T09:02:02: feat(dashboard): add activity summary widget
 2024-12-10T09:06:44: refactor(db): extract repository layer
+2024-12-10T09:16:40: chore(git): update .gitignore
