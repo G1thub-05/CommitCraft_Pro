@@ -2813,3 +2813,4 @@
 2024-12-10T21:55:25: chore(config): update tailwind.config.js
 2024-12-10T22:28:42: feat(profile): allow users to upload avatar
 2024-12-10T22:54:20: docs(license): update copyright year
+2024-12-11T00:17:32: refactor(auth): move auth logic to middleware
