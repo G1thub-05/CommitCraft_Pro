@@ -2785,3 +2785,4 @@
 2024-12-10T09:02:02: feat(dashboard): add activity summary widget
 2024-12-10T09:06:44: refactor(db): extract repository layer
 2024-12-10T09:16:40: chore(git): update .gitignore
+2024-12-10T09:37:59: fix(search): handle empty queries gracefully
