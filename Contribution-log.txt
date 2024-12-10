@@ -2822,3 +2822,4 @@
 2024-12-11T03:14:40: feat(cart): add 'save for later' functionality
 2024-12-11T04:21:51: quick fix
 2024-12-11T05:06:16: chore(ci): update build pipeline configuration
+2024-12-11T05:10:55: chore(build): remove legacy scripts
