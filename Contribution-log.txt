@@ -2811,3 +2811,4 @@
 2024-12-10T21:17:30: just committing
 2024-12-10T21:52:15: refactor(service): improve dependency injection
 2024-12-10T21:55:25: chore(config): update tailwind.config.js
+2024-12-10T22:28:42: feat(profile): allow users to upload avatar
