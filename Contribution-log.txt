@@ -2846,3 +2846,4 @@
 2024-12-11T12:02:00: refactor(model): optimize data structures
 2024-12-11T12:36:43: typo
 2024-12-11T13:42:59: refactor(service): improve dependency injection
+2024-12-11T14:40:25: fix(validation): allow special chars in username
