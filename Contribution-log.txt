@@ -2839,3 +2839,4 @@
 2024-12-11T09:35:15: refactor(api): standardize error response format
 2024-12-11T09:48:23: typo
 2024-12-11T09:58:54: docs(changelog): add release notes for v1.2.0
+2024-12-11T10:33:39: fix(i18n): fix broken string interpolation
