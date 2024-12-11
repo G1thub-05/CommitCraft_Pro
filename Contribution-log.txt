@@ -2851,3 +2851,4 @@
 2024-12-11T15:52:55: quick fix
 2024-12-11T16:29:24: refactor(db): extract repository layer
 2024-12-11T17:01:11: ez patch
+2024-12-11T17:01:51: chore(husky): add commit-msg linting
