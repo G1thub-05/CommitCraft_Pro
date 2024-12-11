@@ -2836,3 +2836,4 @@
 2024-12-11T08:35:50: docs(changelog): add release notes for v1.2.0
 2024-12-11T08:55:29: docs(config): document environment configuration
 2024-12-11T09:05:32: feat(export): add CSV export for reports
+2024-12-11T09:35:15: refactor(api): standardize error response format
