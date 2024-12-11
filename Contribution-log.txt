@@ -2849,3 +2849,4 @@
 2024-12-11T14:40:25: fix(validation): allow special chars in username
 2024-12-11T15:19:03: fix(api): correct calculation error in tax module
 2024-12-11T15:52:55: quick fix
+2024-12-11T16:29:24: refactor(db): extract repository layer
