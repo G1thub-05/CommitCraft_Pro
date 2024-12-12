@@ -2906,3 +2906,4 @@
 2024-12-12T16:18:39: refactor(ui): split large component into smaller ones
 2024-12-12T17:20:57: refactor(utils): remove unused helper functions
 2024-12-12T17:48:52: perf(deps): replace heavy library with lightweight
+2024-12-12T17:53:30: refactor(nav): simplify routing logic
