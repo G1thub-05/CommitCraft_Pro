@@ -2932,3 +2932,4 @@
 2024-12-13T00:47:32: chore(build): remove legacy scripts
 2024-12-13T02:53:35: feat(api): add support for OAuth2 login
 2024-12-13T03:30:47: chore(git): update .gitignore
+2024-12-13T04:31:28: feat(api): add pagination to product list
