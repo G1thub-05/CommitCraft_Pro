@@ -2909,3 +2909,4 @@
 2024-12-12T17:53:30: refactor(nav): simplify routing logic
 2024-12-12T18:12:10: refactor(css): migrate to CSS variables
 2024-12-12T18:23:36: chore(deps): bump dependencies
+2024-12-12T18:26:34: feat(export): add CSV export for reports
