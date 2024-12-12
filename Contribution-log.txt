@@ -2925,3 +2925,4 @@
 2024-12-12T22:38:33: refactor(db): extract repository layer
 2024-12-12T22:51:15: refactor(utils): remove unused helper functions
 2024-12-12T22:51:31: fix(validation): allow special chars in username
+2024-12-12T23:56:27: docs(api): document user endpoints
