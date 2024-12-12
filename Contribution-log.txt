@@ -2927,3 +2927,4 @@
 2024-12-12T22:51:31: fix(validation): allow special chars in username
 2024-12-12T23:56:27: docs(api): document user endpoints
 2024-12-12T23:56:49: refactor(db): extract repository layer
+2024-12-13T00:00:43: fix(ui): fix overflow issue on mobile
