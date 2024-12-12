@@ -2918,3 +2918,4 @@
 2024-12-12T21:09:20: fix(ui): fix overflow issue on mobile
 2024-12-12T21:19:28: refactor(nav): simplify routing logic
 2024-12-12T21:52:08: perf(code): optimize loops
+2024-12-12T22:00:51: feat(cart): add 'save for later' functionality
