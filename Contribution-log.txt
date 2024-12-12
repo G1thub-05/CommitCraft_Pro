@@ -2907,3 +2907,4 @@
 2024-12-12T17:20:57: refactor(utils): remove unused helper functions
 2024-12-12T17:48:52: perf(deps): replace heavy library with lightweight
 2024-12-12T17:53:30: refactor(nav): simplify routing logic
+2024-12-12T18:12:10: refactor(css): migrate to CSS variables
