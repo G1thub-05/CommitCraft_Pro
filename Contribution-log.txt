@@ -2920,3 +2920,4 @@
 2024-12-12T21:52:08: perf(code): optimize loops
 2024-12-12T22:00:51: feat(cart): add 'save for later' functionality
 2024-12-12T22:06:33: feat(cart): add 'save for later' functionality
+2024-12-12T22:08:04: refactor(css): migrate to CSS variables
