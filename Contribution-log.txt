@@ -2915,3 +2915,4 @@
 2024-12-12T20:25:55: perf(assets): compress static images
 2024-12-12T20:26:30: fix(api): fix incorrect status code on 404
 2024-12-12T20:40:32: chore(ci): update build pipeline configuration
+2024-12-12T21:09:20: fix(ui): fix overflow issue on mobile
