@@ -2951,3 +2951,4 @@
 2024-12-13T18:15:46: updates
 2024-12-13T19:49:16: perf(network): enable gzip compression
 2024-12-13T19:50:40: refactor(nav): simplify routing logic
+2024-12-13T20:17:12: docs(readme): add setup instructions
