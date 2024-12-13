@@ -2939,3 +2939,4 @@
 2024-12-13T08:01:41: feat(dashboard): add activity summary widget
 2024-12-13T08:52:46: fix(validation): allow special chars in username
 2024-12-13T09:08:36: refactor(css): migrate to CSS variables
+2024-12-13T11:41:48: chore(husky): add commit-msg linting
