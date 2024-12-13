@@ -2947,3 +2947,4 @@
 2024-12-13T14:55:46: fix(cart): resolve state mismatch
 2024-12-13T16:13:48: refactor(db): extract repository layer
 2024-12-13T16:15:17: refactor(service): improve dependency injection
+2024-12-13T16:33:49: fix(validation): allow special chars in username
