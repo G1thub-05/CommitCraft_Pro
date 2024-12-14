@@ -2963,3 +2963,4 @@
 2024-12-14T19:03:28: fix(search): handle empty queries gracefully
 2024-12-14T22:50:12: fix(deps): update vulnerable library version
 2024-12-15T01:36:01: cleanup
+2024-12-15T02:01:07: feat(filter): add price range filter
