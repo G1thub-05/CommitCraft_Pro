@@ -2960,3 +2960,4 @@
 2024-12-14T03:54:46: fix(ui): fix overflow issue on mobile
 2024-12-14T11:06:13: updates
 2024-12-14T16:48:34: final touch
+2024-12-14T19:03:28: fix(search): handle empty queries gracefully
