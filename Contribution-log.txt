@@ -2973,3 +2973,4 @@
 2024-12-15T17:01:57: feat(map): integrate Google Maps API
 2024-12-15T18:34:52: minor tweaks
 2024-12-15T18:44:13: refactor(auth): move auth logic to middleware
+2024-12-15T23:14:06: refactor(auth): move auth logic to middleware
