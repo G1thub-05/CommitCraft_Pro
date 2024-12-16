@@ -2985,3 +2985,4 @@
 2024-12-17T00:03:09: fix(cart): resolve state mismatch
 2024-12-17T00:07:39: feat(api): add support for OAuth2 login
 2024-12-17T00:17:09: chore(docker): update base image
+2024-12-17T00:50:41: feat(ui): implement dark mode toggle
