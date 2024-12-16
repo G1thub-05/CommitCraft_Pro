@@ -2984,3 +2984,4 @@
 2024-12-16T20:36:42: docs(config): document environment configuration
 2024-12-17T00:03:09: fix(cart): resolve state mismatch
 2024-12-17T00:07:39: feat(api): add support for OAuth2 login
+2024-12-17T00:17:09: chore(docker): update base image
