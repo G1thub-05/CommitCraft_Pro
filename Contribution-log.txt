@@ -2981,3 +2981,4 @@
 2024-12-16T15:34:58: chore(deps): bump dependencies
 2024-12-16T18:15:40: chore(deps): bump dependencies
 2024-12-16T18:56:44: refactor(nav): simplify routing logic
+2024-12-16T20:36:42: docs(config): document environment configuration
