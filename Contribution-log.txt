@@ -3003,3 +3003,4 @@
 2024-12-17T08:51:25: docs(config): document environment configuration
 2024-12-17T08:53:49: more stuff
 2024-12-17T10:15:43: fix(api): correct calculation error in tax module
+2024-12-17T10:56:58: docs(changelog): add release notes for v1.2.0
