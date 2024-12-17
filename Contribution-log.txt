@@ -3008,3 +3008,4 @@
 2024-12-17T13:26:15: final touch
 2024-12-17T14:23:22: more stuff
 2024-12-17T14:43:23: chore(docker): update base image
+2024-12-17T17:23:07: refactor(api): standardize error response format
