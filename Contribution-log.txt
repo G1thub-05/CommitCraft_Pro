@@ -3026,3 +3026,4 @@
 2024-12-18T09:37:22: perf(db): add index to email column
 2024-12-18T10:54:00: docs(readme): add setup instructions
 2024-12-18T18:33:17: typo
+2024-12-18T21:01:16: refactor(service): improve dependency injection
