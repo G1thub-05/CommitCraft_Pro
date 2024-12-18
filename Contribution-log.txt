@@ -3024,3 +3024,4 @@
 2024-12-18T01:01:28: refactor(model): optimize data structures
 2024-12-18T01:02:57: more stuff
 2024-12-18T09:37:22: perf(db): add index to email column
+2024-12-18T10:54:00: docs(readme): add setup instructions
