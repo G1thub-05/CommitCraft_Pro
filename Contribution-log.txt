@@ -3073,3 +3073,4 @@
 2024-12-19T20:21:40: chore(assets): remove unused icons
 2024-12-19T21:18:20: fix(db): prevent duplicate user insertion
 2024-12-19T22:19:11: perf(render): memoize expensive components
+2024-12-19T22:29:21: feat(notifications): add push notification support
