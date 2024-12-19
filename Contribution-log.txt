@@ -3048,3 +3048,4 @@
 2024-12-19T06:14:44: docs(readme): add setup instructions
 2024-12-19T06:47:48: chore(husky): add commit-msg linting
 2024-12-19T07:29:57: wip
+2024-12-19T07:39:37: perf(ui): lazy load images
