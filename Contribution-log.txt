@@ -3065,3 +3065,4 @@
 2024-12-19T16:58:50: docs(changelog): add release notes for v1.2.0
 2024-12-19T17:53:42: feat(notifications): add push notification support
 2024-12-19T18:03:02: refactor(utils): remove unused helper functions
+2024-12-19T18:34:51: feat(map): integrate Google Maps API
