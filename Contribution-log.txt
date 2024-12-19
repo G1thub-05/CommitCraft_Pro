@@ -3078,3 +3078,4 @@
 2024-12-19T22:57:14: minor tweaks
 2024-12-19T23:10:26: feat(notifications): add push notification support
 2024-12-19T23:18:47: refactor(service): improve dependency injection
+2024-12-20T02:19:38: feat(settings): add password strength meter
