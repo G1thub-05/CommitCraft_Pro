@@ -3063,3 +3063,4 @@
 2024-12-19T16:43:31: fix(validation): allow special chars in username
 2024-12-19T16:43:39: fix(deps): update vulnerable library version
 2024-12-19T16:58:50: docs(changelog): add release notes for v1.2.0
+2024-12-19T17:53:42: feat(notifications): add push notification support
