@@ -3060,3 +3060,4 @@
 2024-12-19T13:06:31: cleanup
 2024-12-19T13:55:23: refactor(auth): move auth logic to middleware
 2024-12-19T15:13:58: fix(cart): resolve state mismatch
+2024-12-19T16:43:31: fix(validation): allow special chars in username
