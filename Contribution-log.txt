@@ -3058,3 +3058,4 @@
 2024-12-19T12:09:28: minor tweaks
 2024-12-19T13:03:01: feat(cart): add 'save for later' functionality
 2024-12-19T13:06:31: cleanup
+2024-12-19T13:55:23: refactor(auth): move auth logic to middleware
