@@ -3089,3 +3089,4 @@
 2024-12-21T02:27:21: polishing
 2024-12-21T02:43:38: refactor(css): migrate to CSS variables
 2024-12-21T02:46:31: fix(auth): resolve race condition in token refresh
+2024-12-21T04:31:56: perf(db): add index to email column
