@@ -3113,3 +3113,4 @@
 2024-12-21T19:21:25: feat(email): integrate SendGrid
 2024-12-21T19:26:28: refactor(utils): remove unused helper functions
 2024-12-21T19:44:22: feat(search): implement fuzzy search
+2024-12-21T20:13:57: feat(profile): allow users to upload avatar
