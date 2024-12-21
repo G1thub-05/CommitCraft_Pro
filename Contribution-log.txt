@@ -3116,3 +3116,4 @@
 2024-12-21T20:13:57: feat(profile): allow users to upload avatar
 2024-12-21T20:20:46: refactor(auth): move auth logic to middleware
 2024-12-21T20:34:09: refactor(utils): remove unused helper functions
+2024-12-21T21:31:19: refactor(utils): remove unused helper functions
