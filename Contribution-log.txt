@@ -3119,3 +3119,4 @@
 2024-12-21T21:31:19: refactor(utils): remove unused helper functions
 2024-12-21T21:47:21: fix(db): prevent duplicate user insertion
 2024-12-21T23:27:43: quick fix
+2024-12-21T23:40:00: chore(docker): update base image
