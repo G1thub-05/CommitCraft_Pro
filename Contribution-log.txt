@@ -3127,3 +3127,4 @@
 2024-12-22T06:57:54: refactor(service): improve dependency injection
 2024-12-22T09:08:46: chore(lint): fix pre-commit hook errors
 2024-12-22T10:12:18: final touch
+2024-12-22T10:31:45: docs(readme): add setup instructions
