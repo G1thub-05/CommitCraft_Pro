@@ -3138,3 +3138,4 @@
 2024-12-23T01:11:25: fix(auth): resolve race condition in token refresh
 2024-12-23T01:53:09: fix(deps): update vulnerable library version
 2024-12-23T02:30:04: refactor(ui): split large component into smaller ones
+2024-12-23T02:44:37: feat(export): add CSV export for reports
