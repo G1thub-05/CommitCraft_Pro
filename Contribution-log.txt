@@ -3140,3 +3140,4 @@
 2024-12-23T02:30:04: refactor(ui): split large component into smaller ones
 2024-12-23T02:44:37: feat(export): add CSV export for reports
 2024-12-23T03:23:29: feat(settings): add password strength meter
+2024-12-23T04:37:43: fix(validation): allow special chars in username
