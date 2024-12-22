@@ -3134,3 +3134,4 @@
 2024-12-22T14:10:54: fix(api): correct calculation error in tax module
 2024-12-22T16:52:28: refactor(service): improve dependency injection
 2024-12-22T19:45:45: cleanup
+2024-12-23T00:47:48: refactor(service): improve dependency injection
