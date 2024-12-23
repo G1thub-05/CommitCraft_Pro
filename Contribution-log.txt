@@ -3159,3 +3159,4 @@
 2024-12-23T20:04:40: perf(assets): compress static images
 2024-12-23T20:15:33: oops
 2024-12-23T20:24:57: feat(email): integrate SendGrid
+2024-12-23T21:16:04: feat(auth): add user registration endpoint
