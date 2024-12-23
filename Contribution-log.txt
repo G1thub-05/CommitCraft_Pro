@@ -3151,3 +3151,4 @@
 2024-12-23T14:42:10: docs(api): document user endpoints
 2024-12-23T15:41:59: docs(setup): clarify local environment variables
 2024-12-23T15:57:08: refactor(nav): simplify routing logic
+2024-12-23T16:31:41: perf(bundle): enable tree-shaking
