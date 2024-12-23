@@ -3163,3 +3163,4 @@
 2024-12-23T21:50:37: refactor(ui): split large component into smaller ones
 2024-12-23T21:51:47: docs(style): fix typos in README
 2024-12-23T22:31:03: docs(api): document user endpoints
+2024-12-23T23:36:18: perf(db): add index to email column
