@@ -3169,3 +3169,4 @@
 2024-12-26T00:50:02: quick fix
 2024-12-26T01:10:09: quick fix
 2024-12-26T01:51:34: feat(profile): allow users to upload avatar
+2024-12-26T03:19:18: refactor(service): improve dependency injection
