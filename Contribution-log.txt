@@ -3168,3 +3168,4 @@
 2024-12-26T00:24:11: oops
 2024-12-26T00:50:02: quick fix
 2024-12-26T01:10:09: quick fix
+2024-12-26T01:51:34: feat(profile): allow users to upload avatar
