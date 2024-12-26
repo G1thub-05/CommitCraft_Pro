@@ -3192,3 +3192,4 @@
 2024-12-26T13:05:04: docs(config): document environment configuration
 2024-12-26T13:09:41: perf(db): add index to email column
 2024-12-26T13:11:39: fix(db): prevent duplicate user insertion
+2024-12-26T13:17:39: minor tweaks
