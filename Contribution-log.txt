@@ -3179,3 +3179,4 @@
 2024-12-26T07:06:47: feat(ui): implement dark mode toggle
 2024-12-26T07:28:12: minor tweaks
 2024-12-26T08:33:55: chore(lint): fix pre-commit hook errors
+2024-12-26T09:08:29: chore(husky): add commit-msg linting
