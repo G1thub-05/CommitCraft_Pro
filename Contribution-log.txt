@@ -3175,3 +3175,4 @@
 2024-12-26T04:59:30: refactor(api): standardize error response format
 2024-12-26T05:20:27: more stuff
 2024-12-26T06:15:43: refactor(model): optimize data structures
+2024-12-26T06:52:23: perf(db): add index to email column
