@@ -3224,3 +3224,4 @@
 2024-12-27T02:53:10: feat(profile): allow users to upload avatar
 2024-12-27T03:12:52: feat(settings): add password strength meter
 2024-12-27T03:19:27: refactor(nav): simplify routing logic
+2024-12-27T04:04:27: refactor(auth): move auth logic to middleware
