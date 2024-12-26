@@ -3198,3 +3198,4 @@
 2024-12-26T15:12:07: final touch
 2024-12-26T15:39:45: feat(notifications): add push notification support
 2024-12-26T15:42:43: perf(network): enable gzip compression
+2024-12-26T17:02:17: chore(build): remove legacy scripts
