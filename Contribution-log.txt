@@ -3205,3 +3205,4 @@
 2024-12-26T17:44:10: fix(route): fix redirect loop after login
 2024-12-26T17:57:56: refactor(ui): split large component into smaller ones
 2024-12-26T17:58:52: refactor(ui): split large component into smaller ones
+2024-12-26T18:47:58: docs(readme): add setup instructions
