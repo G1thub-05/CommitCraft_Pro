@@ -3227,3 +3227,4 @@
 2024-12-27T04:04:27: refactor(auth): move auth logic to middleware
 2024-12-27T04:08:51: cleanup
 2024-12-27T04:23:55: chore(deps): bump dependencies
+2024-12-27T05:47:03: docs(api): document user endpoints
