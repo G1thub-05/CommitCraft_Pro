@@ -3234,3 +3234,4 @@
 2024-12-27T09:12:44: more stuff
 2024-12-27T10:57:56: chore(assets): remove unused icons
 2024-12-27T11:01:52: feat(notifications): add push notification support
+2024-12-27T11:27:35: fix(perf): resolve memory leak in data stream
