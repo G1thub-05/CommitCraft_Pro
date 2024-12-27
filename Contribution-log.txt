@@ -3230,3 +3230,4 @@
 2024-12-27T05:47:03: docs(api): document user endpoints
 2024-12-27T05:56:27: refactor(db): extract repository layer
 2024-12-27T08:22:29: final touch
+2024-12-27T08:56:21: chore(build): remove legacy scripts
