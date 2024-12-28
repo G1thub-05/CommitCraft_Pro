@@ -3251,3 +3251,4 @@
 2024-12-27T23:56:56: final touch
 2024-12-28T03:52:39: chore(docker): update base image
 2024-12-28T08:23:44: more stuff
+2024-12-28T10:32:06: docs(architecture): add component diagram
