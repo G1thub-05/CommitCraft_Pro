@@ -3254,3 +3254,4 @@
 2024-12-28T10:32:06: docs(architecture): add component diagram
 2024-12-28T18:38:58: updates
 2024-12-29T06:09:18: docs(setup): clarify local environment variables
+2024-12-29T09:35:44: chore(docker): update base image
