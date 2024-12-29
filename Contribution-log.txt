@@ -3257,3 +3257,4 @@
 2024-12-29T09:35:44: chore(docker): update base image
 2024-12-29T15:45:22: fix(i18n): fix broken string interpolation
 2024-12-29T16:43:03: feat(notifications): add push notification support
+2024-12-30T00:35:22: docs(api): document user endpoints
