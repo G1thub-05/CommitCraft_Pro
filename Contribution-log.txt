@@ -3256,3 +3256,4 @@
 2024-12-29T06:09:18: docs(setup): clarify local environment variables
 2024-12-29T09:35:44: chore(docker): update base image
 2024-12-29T15:45:22: fix(i18n): fix broken string interpolation
+2024-12-29T16:43:03: feat(notifications): add push notification support
