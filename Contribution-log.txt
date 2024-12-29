@@ -3258,3 +3258,4 @@
 2024-12-29T15:45:22: fix(i18n): fix broken string interpolation
 2024-12-29T16:43:03: feat(notifications): add push notification support
 2024-12-30T00:35:22: docs(api): document user endpoints
+2024-12-30T04:09:59: feat(api): add support for OAuth2 login
