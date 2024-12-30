@@ -3270,3 +3270,4 @@
 2024-12-30T11:59:35: perf(db): add index to email column
 2024-12-30T20:46:12: polishing
 2024-12-30T21:53:10: chore(ci): update build pipeline configuration
+2024-12-31T01:38:43: fix(css): fix z-index conflict in header
