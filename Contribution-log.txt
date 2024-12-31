@@ -3273,3 +3273,4 @@
 2024-12-31T01:38:43: fix(css): fix z-index conflict in header
 2024-12-31T05:23:57: ez patch
 2024-12-31T06:22:18: perf(render): memoize expensive components
+2024-12-31T09:36:15: fix(api): fix incorrect status code on 404
