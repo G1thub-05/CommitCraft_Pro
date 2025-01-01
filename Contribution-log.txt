@@ -3280,3 +3280,4 @@
 2024-12-31T19:48:52: refactor(nav): simplify routing logic
 2025-01-01T04:00:07: feat(search): implement fuzzy search
 2025-01-01T11:49:06: chore(assets): remove unused icons
+2025-01-01T12:58:13: chore(assets): remove unused icons
