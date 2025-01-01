@@ -3283,3 +3283,4 @@
 2025-01-01T12:58:13: chore(assets): remove unused icons
 2025-01-01T13:32:15: refactor(model): optimize data structures
 2025-01-01T13:56:29: feat(api): add pagination to product list
+2025-01-01T15:41:11: refactor(auth): move auth logic to middleware
