@@ -3290,3 +3290,4 @@
 2025-01-01T23:07:17: docs(architecture): add component diagram
 2025-01-02T00:08:26: docs(contrib): add contribution guidelines
 2025-01-02T00:52:05: perf(render): memoize expensive components
+2025-01-02T02:42:50: perf(assets): compress static images
