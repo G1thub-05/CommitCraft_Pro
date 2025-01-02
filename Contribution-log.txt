@@ -3301,3 +3301,4 @@
 2025-01-02T20:10:32: bug hunting
 2025-01-02T20:17:56: more stuff
 2025-01-02T20:21:22: fix(validation): allow special chars in username
+2025-01-02T22:03:21: fix(ui): fix overflow issue on mobile
