@@ -3297,3 +3297,4 @@
 2025-01-02T08:59:47: fix(deps): update vulnerable library version
 2025-01-02T11:50:29: minor tweaks
 2025-01-02T13:54:06: docs(setup): clarify local environment variables
+2025-01-02T15:10:52: feat(dashboard): add activity summary widget
