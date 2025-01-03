@@ -3304,3 +3304,4 @@
 2025-01-02T22:03:21: fix(ui): fix overflow issue on mobile
 2025-01-03T03:01:43: fix(forms): fix submit button disabled state
 2025-01-03T04:43:44: feat(filter): add price range filter
+2025-01-03T08:31:37: refactor(nav): simplify routing logic
