@@ -3307,3 +3307,4 @@
 2025-01-03T08:31:37: refactor(nav): simplify routing logic
 2025-01-03T14:36:34: perf(bundle): enable tree-shaking
 2025-01-03T15:21:14: perf(render): memoize expensive components
+2025-01-03T16:37:03: refactor(css): migrate to CSS variables
