@@ -3314,3 +3314,4 @@
 2025-01-04T02:52:22: fix(api): correct calculation error in tax module
 2025-01-04T06:45:56: fix(i18n): fix broken string interpolation
 2025-01-04T08:05:08: perf(db): add index to email column
+2025-01-04T08:56:05: docs(readme): add setup instructions
