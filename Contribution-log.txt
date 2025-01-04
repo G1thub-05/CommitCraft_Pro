@@ -3319,3 +3319,4 @@
 2025-01-04T11:56:19: chore(config): update tailwind.config.js
 2025-01-04T12:37:31: refactor(nav): simplify routing logic
 2025-01-04T15:39:58: chore(deps): bump dependencies
+2025-01-04T17:18:03: feat(profile): allow users to upload avatar
