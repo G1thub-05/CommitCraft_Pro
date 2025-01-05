@@ -3328,3 +3328,4 @@
 2025-01-05T01:03:34: fix(api): fix incorrect status code on 404
 2025-01-05T02:29:30: fix(i18n): fix broken string interpolation
 2025-01-05T06:50:09: updates
+2025-01-05T09:21:56: perf(query): reduce database fetch operations
