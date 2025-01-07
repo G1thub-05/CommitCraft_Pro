@@ -3351,3 +3351,4 @@
 2025-01-08T00:51:56: fix(search): handle empty queries gracefully
 2025-01-08T01:05:58: refactor(db): extract repository layer
 2025-01-08T01:17:56: docs(api): document user endpoints
+2025-01-08T01:38:42: fix(auth): resolve race condition in token refresh
