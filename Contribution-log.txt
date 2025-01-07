@@ -3349,3 +3349,4 @@
 2025-01-08T00:35:30: fix(cart): resolve state mismatch
 2025-01-08T00:44:27: refactor(nav): simplify routing logic
 2025-01-08T00:51:56: fix(search): handle empty queries gracefully
+2025-01-08T01:05:58: refactor(db): extract repository layer
