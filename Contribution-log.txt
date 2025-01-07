@@ -3356,3 +3356,4 @@
 2025-01-08T01:49:27: fix(db): prevent duplicate user insertion
 2025-01-08T02:15:08: fix(ui): fix overflow issue on mobile
 2025-01-08T03:15:09: fix(api): fix incorrect status code on 404
+2025-01-08T03:33:36: feat(profile): allow users to upload avatar
