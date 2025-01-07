@@ -3340,3 +3340,4 @@
 2025-01-07T05:01:25: minor tweaks
 2025-01-07T06:48:03: docs(readme): add project badges
 2025-01-07T06:55:57: cleanup
+2025-01-07T07:24:44: refactor(css): migrate to CSS variables
