@@ -3353,3 +3353,4 @@
 2025-01-08T01:17:56: docs(api): document user endpoints
 2025-01-08T01:38:42: fix(auth): resolve race condition in token refresh
 2025-01-08T01:46:00: chore(lint): fix pre-commit hook errors
+2025-01-08T01:49:27: fix(db): prevent duplicate user insertion
