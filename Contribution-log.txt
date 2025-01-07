@@ -3338,3 +3338,4 @@
 2025-01-07T00:41:43: docs(readme): add setup instructions
 2025-01-07T02:49:07: refactor(ui): split large component into smaller ones
 2025-01-07T05:01:25: minor tweaks
+2025-01-07T06:48:03: docs(readme): add project badges
