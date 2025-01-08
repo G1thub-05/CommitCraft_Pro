@@ -3380,3 +3380,4 @@
 2025-01-08T16:38:44: perf(deps): replace heavy library with lightweight
 2025-01-08T16:48:48: wip
 2025-01-08T17:09:25: docs(architecture): add component diagram
+2025-01-08T18:06:08: refactor(api): standardize error response format
