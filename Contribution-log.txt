@@ -3388,3 +3388,4 @@
 2025-01-08T21:19:50: fix(css): fix z-index conflict in header
 2025-01-08T21:28:51: ez patch
 2025-01-08T21:41:19: fix(api): fix incorrect status code on 404
+2025-01-08T21:53:05: feat(email): integrate SendGrid
