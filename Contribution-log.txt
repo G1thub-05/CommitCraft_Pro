@@ -3372,3 +3372,4 @@
 2025-01-08T11:11:34: refactor(model): optimize data structures
 2025-01-08T13:15:12: minor tweaks
 2025-01-08T13:51:55: oops
+2025-01-08T14:01:22: perf(network): enable gzip compression
