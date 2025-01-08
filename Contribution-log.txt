@@ -3385,3 +3385,4 @@
 2025-01-08T18:18:07: refactor(api): standardize error response format
 2025-01-08T19:42:00: perf(ui): lazy load images
 2025-01-08T20:28:12: fix(db): prevent duplicate user insertion
+2025-01-08T21:19:50: fix(css): fix z-index conflict in header
