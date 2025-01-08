@@ -3374,3 +3374,4 @@
 2025-01-08T13:51:55: oops
 2025-01-08T14:01:22: perf(network): enable gzip compression
 2025-01-08T14:14:43: perf(render): memoize expensive components
+2025-01-08T14:50:51: refactor(utils): remove unused helper functions
