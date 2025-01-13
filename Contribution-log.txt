@@ -3400,3 +3400,4 @@
 2025-01-13T09:02:28: docs(api): document user endpoints
 2025-01-13T10:40:42: fix(deps): update vulnerable library version
 2025-01-13T11:27:05: final touch
+2025-01-13T12:22:33: feat(email): integrate SendGrid
