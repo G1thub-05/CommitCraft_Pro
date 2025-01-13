@@ -3397,3 +3397,4 @@
 2025-01-08T23:48:29: refactor(nav): simplify routing logic
 2025-01-13T06:20:00: typo
 2025-01-13T07:52:23: chore(config): update tailwind.config.js
+2025-01-13T09:02:28: docs(api): document user endpoints
