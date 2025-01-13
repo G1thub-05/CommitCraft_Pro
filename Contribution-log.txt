@@ -3405,3 +3405,4 @@
 2025-01-13T16:02:06: fix(api): correct calculation error in tax module
 2025-01-13T18:45:30: chore(ci): update build pipeline configuration
 2025-01-13T23:12:24: fix(db): prevent duplicate user insertion
+2025-01-13T23:17:50: perf(deps): replace heavy library with lightweight
