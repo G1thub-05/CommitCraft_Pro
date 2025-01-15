@@ -3421,3 +3421,4 @@
 2025-01-15T16:36:46: refactor(auth): move auth logic to middleware
 2025-01-15T17:04:40: refactor(api): standardize error response format
 2025-01-15T21:48:27: docs(api): document user endpoints
+2025-01-16T01:14:24: feat(search): implement fuzzy search
