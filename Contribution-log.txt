@@ -3416,3 +3416,4 @@
 2025-01-15T06:21:30: refactor(db): extract repository layer
 2025-01-15T07:50:40: fix(css): fix z-index conflict in header
 2025-01-15T09:50:44: quick fix
+2025-01-15T12:02:22: docs(config): document environment configuration
