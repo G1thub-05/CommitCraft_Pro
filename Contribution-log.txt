@@ -3431,3 +3431,4 @@
 2025-01-16T09:55:17: ez patch
 2025-01-16T13:20:03: fix(route): fix redirect loop after login
 2025-01-16T14:08:59: minor tweaks
+2025-01-16T14:13:08: refactor(service): improve dependency injection
