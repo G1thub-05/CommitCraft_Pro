@@ -3435,3 +3435,4 @@
 2025-01-16T14:21:37: feat(dashboard): add activity summary widget
 2025-01-16T18:25:33: docs(readme): add setup instructions
 2025-01-16T22:31:28: more stuff
+2025-01-17T03:55:54: fix(ui): fix overflow issue on mobile
