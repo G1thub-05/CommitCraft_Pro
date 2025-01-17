@@ -3438,3 +3438,4 @@
 2025-01-17T03:55:54: fix(ui): fix overflow issue on mobile
 2025-01-17T04:05:05: refactor(nav): simplify routing logic
 2025-01-17T11:16:15: oops
+2025-01-17T13:06:39: refactor(utils): remove unused helper functions
