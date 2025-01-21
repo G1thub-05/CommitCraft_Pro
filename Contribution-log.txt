@@ -3475,3 +3475,4 @@
 2025-01-21T09:15:47: perf(render): memoize expensive components
 2025-01-21T09:29:11: minor tweaks
 2025-01-21T19:27:07: docs(contrib): add contribution guidelines
+2025-01-21T21:23:04: refactor(css): migrate to CSS variables
