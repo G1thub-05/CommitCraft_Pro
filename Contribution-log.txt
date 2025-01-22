@@ -3494,3 +3494,4 @@
 2025-01-23T03:24:18: fix(ui): fix overflow issue on mobile
 2025-01-23T03:31:57: docs(contrib): add contribution guidelines
 2025-01-23T04:49:35: refactor(api): standardize error response format
+2025-01-23T05:21:04: chore(docker): update base image
