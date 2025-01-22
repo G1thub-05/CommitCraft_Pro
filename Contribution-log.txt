@@ -3492,3 +3492,4 @@
 2025-01-23T01:52:21: refactor(code): replace hardcoded constants
 2025-01-23T02:16:25: typo
 2025-01-23T03:24:18: fix(ui): fix overflow issue on mobile
+2025-01-23T03:31:57: docs(contrib): add contribution guidelines
