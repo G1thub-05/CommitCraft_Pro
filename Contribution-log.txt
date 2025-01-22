@@ -3480,3 +3480,4 @@
 2025-01-22T00:26:53: polishing
 2025-01-22T02:12:34: docs(api): document user endpoints
 2025-01-22T07:42:48: final touch
+2025-01-22T10:29:27: refactor(api): standardize error response format
