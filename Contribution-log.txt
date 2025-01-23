@@ -3505,3 +3505,4 @@
 2025-01-23T10:23:37: fix(api): correct calculation error in tax module
 2025-01-23T11:33:21: chore(config): update tailwind.config.js
 2025-01-23T11:57:18: fix(css): fix z-index conflict in header
+2025-01-23T12:20:27: perf(bundle): enable tree-shaking
