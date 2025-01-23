@@ -3499,3 +3499,4 @@
 2025-01-23T06:28:17: feat(notifications): add push notification support
 2025-01-23T08:00:06: minor tweaks
 2025-01-23T09:10:04: feat(auth): add user registration endpoint
+2025-01-23T09:27:33: feat(notifications): add push notification support
