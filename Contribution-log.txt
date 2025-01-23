@@ -3496,3 +3496,4 @@
 2025-01-23T04:49:35: refactor(api): standardize error response format
 2025-01-23T05:21:04: chore(docker): update base image
 2025-01-23T06:14:43: chore(deps-dev): update jest to latest
+2025-01-23T06:28:17: feat(notifications): add push notification support
