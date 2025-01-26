@@ -3529,3 +3529,4 @@
 2025-01-27T01:54:58: refactor(utils): remove unused helper functions
 2025-01-27T02:20:47: fix(deps): update vulnerable library version
 2025-01-27T02:29:03: chore(build): remove legacy scripts
+2025-01-27T02:30:30: chore(husky): add commit-msg linting
