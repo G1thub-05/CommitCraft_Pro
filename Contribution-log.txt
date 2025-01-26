@@ -3535,3 +3535,4 @@
 2025-01-27T03:09:36: refactor(ui): split large component into smaller ones
 2025-01-27T03:18:39: chore(git): update .gitignore
 2025-01-27T04:07:20: feat(auth): add user registration endpoint
+2025-01-27T04:44:03: feat(notifications): add push notification support
