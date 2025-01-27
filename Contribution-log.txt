@@ -3582,3 +3582,4 @@
 2025-01-27T22:37:18: bug hunting
 2025-01-27T23:40:30: fix(validation): allow special chars in username
 2025-01-27T23:48:35: refactor(code): replace hardcoded constants
+2025-01-28T00:05:43: perf(api): cache responses for public routes
