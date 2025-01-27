@@ -3544,3 +3544,4 @@
 2025-01-27T06:55:00: perf(deps): replace heavy library with lightweight
 2025-01-27T07:10:02: fix(cart): resolve state mismatch
 2025-01-27T07:18:40: docs(readme): add setup instructions
+2025-01-27T07:45:56: fix(validation): allow special chars in username
