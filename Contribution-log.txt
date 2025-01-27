@@ -3580,3 +3580,4 @@
 2025-01-27T21:32:52: refactor(model): optimize data structures
 2025-01-27T22:25:12: refactor(api): standardize error response format
 2025-01-27T22:37:18: bug hunting
+2025-01-27T23:40:30: fix(validation): allow special chars in username
