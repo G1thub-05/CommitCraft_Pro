@@ -3578,3 +3578,4 @@
 2025-01-27T20:31:43: wip
 2025-01-27T21:18:52: refactor(utils): remove unused helper functions
 2025-01-27T21:32:52: refactor(model): optimize data structures
+2025-01-27T22:25:12: refactor(api): standardize error response format
