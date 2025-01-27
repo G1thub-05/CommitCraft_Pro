@@ -3547,3 +3547,4 @@
 2025-01-27T07:45:56: fix(validation): allow special chars in username
 2025-01-27T07:50:44: feat(export): add CSV export for reports
 2025-01-27T08:39:23: updates
+2025-01-27T08:54:42: fix(deps): update vulnerable library version
