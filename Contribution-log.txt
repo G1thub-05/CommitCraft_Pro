@@ -3576,3 +3576,4 @@
 2025-01-27T20:16:46: wip
 2025-01-27T20:20:26: typo
 2025-01-27T20:31:43: wip
+2025-01-27T21:18:52: refactor(utils): remove unused helper functions
