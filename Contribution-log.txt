@@ -3564,3 +3564,4 @@
 2025-01-27T16:13:58: wip
 2025-01-27T17:15:28: docs(license): update copyright year
 2025-01-27T17:32:58: refactor(db): extract repository layer
+2025-01-27T17:36:12: refactor(service): improve dependency injection
