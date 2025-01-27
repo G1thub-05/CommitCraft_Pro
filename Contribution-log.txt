@@ -3560,3 +3560,4 @@
 2025-01-27T13:19:53: refactor(code): replace hardcoded constants
 2025-01-27T14:30:45: docs(readme): add setup instructions
 2025-01-27T14:41:50: feat(settings): add password strength meter
+2025-01-27T15:35:07: docs(architecture): add component diagram
