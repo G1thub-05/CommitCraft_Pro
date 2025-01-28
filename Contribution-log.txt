@@ -3614,3 +3614,4 @@
 2025-01-28T18:51:59: quick fix
 2025-01-28T19:29:59: feat(filter): add price range filter
 2025-01-28T20:00:01: chore(deps): bump dependencies
+2025-01-28T20:42:35: fix(logs): suppress sensitive data in console
