@@ -3607,3 +3607,4 @@
 2025-01-28T15:41:11: ez patch
 2025-01-28T15:41:45: wip
 2025-01-28T15:44:27: fix(search): handle empty queries gracefully
+2025-01-28T15:47:49: feat(map): integrate Google Maps API
