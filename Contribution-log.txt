@@ -3617,3 +3617,4 @@
 2025-01-28T20:42:35: fix(logs): suppress sensitive data in console
 2025-01-28T20:42:51: more stuff
 2025-01-28T20:46:16: perf(query): reduce database fetch operations
+2025-01-28T21:08:52: fix(search): handle empty queries gracefully
