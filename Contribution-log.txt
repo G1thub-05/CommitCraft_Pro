@@ -3627,3 +3627,4 @@
 2025-01-29T15:38:52: quick fix
 2025-01-29T18:37:00: docs(api): document user endpoints
 2025-01-29T19:55:01: minor tweaks
+2025-01-29T21:23:06: ez patch
