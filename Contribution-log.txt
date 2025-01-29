@@ -3626,3 +3626,4 @@
 2025-01-29T11:56:09: refactor(auth): move auth logic to middleware
 2025-01-29T15:38:52: quick fix
 2025-01-29T18:37:00: docs(api): document user endpoints
+2025-01-29T19:55:01: minor tweaks
