@@ -3644,3 +3644,4 @@
 2025-01-31T15:55:24: refactor(nav): simplify routing logic
 2025-01-31T18:10:59: fix(deps): update vulnerable library version
 2025-01-31T19:05:27: chore(husky): add commit-msg linting
+2025-01-31T23:17:12: refactor(nav): simplify routing logic
