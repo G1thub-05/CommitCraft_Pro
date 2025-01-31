@@ -3641,3 +3641,4 @@
 2025-01-31T07:21:32: wip
 2025-01-31T08:09:37: chore(docker): update base image
 2025-01-31T08:41:55: fix(api): fix incorrect status code on 404
+2025-01-31T15:55:24: refactor(nav): simplify routing logic
