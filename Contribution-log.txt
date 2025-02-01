@@ -3650,3 +3650,4 @@
 2025-02-02T01:16:07: docs(license): update copyright year
 2025-02-02T02:54:17: fix(perf): resolve memory leak in data stream
 2025-02-02T03:53:42: fix(deps): update vulnerable library version
+2025-02-02T04:13:48: docs(config): document environment configuration
