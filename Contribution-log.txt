@@ -3681,3 +3681,4 @@
 2025-02-02T15:14:55: feat(email): integrate SendGrid
 2025-02-02T15:24:51: oops
 2025-02-02T15:47:26: fix(i18n): fix broken string interpolation
+2025-02-02T15:57:50: feat(notifications): add push notification support
