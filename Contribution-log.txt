@@ -3667,3 +3667,4 @@
 2025-02-02T10:00:57: docs(api): document user endpoints
 2025-02-02T10:34:24: just committing
 2025-02-02T11:12:09: wip
+2025-02-02T12:01:00: typo
