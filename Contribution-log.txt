@@ -3664,3 +3664,4 @@
 2025-02-02T08:12:59: docs(style): fix typos in README
 2025-02-02T08:43:11: chore(deps): bump dependencies
 2025-02-02T09:27:05: chore(git): update .gitignore
+2025-02-02T10:00:57: docs(api): document user endpoints
