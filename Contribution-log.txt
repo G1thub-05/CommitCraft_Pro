@@ -3699,3 +3699,4 @@
 2025-02-02T21:30:57: fix(i18n): fix broken string interpolation
 2025-02-02T21:43:17: fix(db): prevent duplicate user insertion
 2025-02-02T21:53:29: docs(config): document environment configuration
+2025-02-02T23:45:53: fix(css): fix z-index conflict in header
