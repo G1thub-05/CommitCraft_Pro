@@ -3720,3 +3720,4 @@
 2025-02-04T03:44:48: refactor(css): migrate to CSS variables
 2025-02-04T03:51:05: feat(settings): add password strength meter
 2025-02-04T04:03:55: refactor(api): standardize error response format
+2025-02-04T04:05:27: fix(api): fix incorrect status code on 404
