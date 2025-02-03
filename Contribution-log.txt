@@ -3712,3 +3712,4 @@
 2025-02-04T00:07:20: perf(code): optimize loops
 2025-02-04T00:23:23: docs(readme): add project badges
 2025-02-04T00:55:49: fix(db): prevent duplicate user insertion
+2025-02-04T01:49:08: perf(bundle): enable tree-shaking
