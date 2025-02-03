@@ -3702,3 +3702,4 @@
 2025-02-02T23:45:53: fix(css): fix z-index conflict in header
 2025-02-03T00:27:16: chore(config): update tailwind.config.js
 2025-02-03T03:04:31: feat(auth): add user registration endpoint
+2025-02-03T05:53:46: docs(readme): add setup instructions
