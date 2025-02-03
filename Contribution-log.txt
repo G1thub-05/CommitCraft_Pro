@@ -3708,3 +3708,4 @@
 2025-02-03T13:51:19: refactor(auth): move auth logic to middleware
 2025-02-03T13:57:19: feat(chat): implement real-time message delivery
 2025-02-03T19:29:39: cleanup
+2025-02-03T21:41:10: docs(readme): add setup instructions
