@@ -3736,3 +3736,4 @@
 2025-02-04T09:24:58: feat(export): add CSV export for reports
 2025-02-04T10:00:04: refactor(utils): remove unused helper functions
 2025-02-04T10:04:07: fix(ui): fix overflow issue on mobile
+2025-02-04T10:17:41: docs(contrib): add contribution guidelines
