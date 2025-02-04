@@ -3746,3 +3746,4 @@
 2025-02-04T12:16:20: feat(dashboard): add activity summary widget
 2025-02-04T12:29:32: just committing
 2025-02-04T13:07:33: refactor(service): improve dependency injection
+2025-02-04T13:13:52: feat(cart): add 'save for later' functionality
