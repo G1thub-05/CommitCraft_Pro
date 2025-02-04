@@ -3748,3 +3748,4 @@
 2025-02-04T13:07:33: refactor(service): improve dependency injection
 2025-02-04T13:13:52: feat(cart): add 'save for later' functionality
 2025-02-04T13:17:22: feat(map): integrate Google Maps API
+2025-02-04T13:55:18: perf(assets): compress static images
