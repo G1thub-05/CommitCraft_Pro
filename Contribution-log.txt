@@ -3751,3 +3751,4 @@
 2025-02-04T13:55:18: perf(assets): compress static images
 2025-02-04T14:06:52: more stuff
 2025-02-04T15:21:03: minor tweaks
+2025-02-04T16:56:59: feat(api): add pagination to product list
