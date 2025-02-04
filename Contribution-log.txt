@@ -3758,3 +3758,4 @@
 2025-02-04T18:24:50: fix(perf): resolve memory leak in data stream
 2025-02-04T18:28:11: chore(deps): bump dependencies
 2025-02-04T18:32:57: docs(changelog): add release notes for v1.2.0
+2025-02-04T20:31:12: quick fix
