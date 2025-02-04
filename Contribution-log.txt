@@ -3760,3 +3760,4 @@
 2025-02-04T18:32:57: docs(changelog): add release notes for v1.2.0
 2025-02-04T20:31:12: quick fix
 2025-02-04T21:39:13: just committing
+2025-02-04T22:09:52: fix(forms): fix submit button disabled state
