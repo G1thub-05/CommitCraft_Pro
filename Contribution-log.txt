@@ -3729,3 +3729,4 @@
 2025-02-04T06:30:45: chore(assets): remove unused icons
 2025-02-04T06:42:55: typo
 2025-02-04T06:53:49: oops
+2025-02-04T07:06:06: perf(db): add index to email column
