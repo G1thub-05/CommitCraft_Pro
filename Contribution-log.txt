@@ -3771,3 +3771,4 @@
 2025-02-05T16:53:31: perf(query): reduce database fetch operations
 2025-02-05T23:38:17: cleanup
 2025-02-07T00:24:48: docs(config): document environment configuration
+2025-02-07T01:00:49: refactor(api): standardize error response format
