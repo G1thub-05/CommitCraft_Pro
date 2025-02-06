@@ -3776,3 +3776,4 @@
 2025-02-07T01:08:44: bug hunting
 2025-02-07T02:45:50: docs(changelog): add release notes for v1.2.0
 2025-02-07T02:45:59: ez patch
+2025-02-07T02:55:06: fix(route): fix redirect loop after login
