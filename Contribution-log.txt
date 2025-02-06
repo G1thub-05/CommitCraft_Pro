@@ -3774,3 +3774,4 @@
 2025-02-07T01:00:49: refactor(api): standardize error response format
 2025-02-07T01:03:09: docs(style): fix typos in README
 2025-02-07T01:08:44: bug hunting
+2025-02-07T02:45:50: docs(changelog): add release notes for v1.2.0
