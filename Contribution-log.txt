@@ -3785,3 +3785,4 @@
 2025-02-07T05:47:30: docs(style): fix typos in README
 2025-02-07T06:47:59: fix(cart): resolve state mismatch
 2025-02-07T08:52:32: perf(assets): compress static images
+2025-02-07T09:18:30: docs(setup): clarify local environment variables
