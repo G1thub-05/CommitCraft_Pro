@@ -3787,3 +3787,4 @@
 2025-02-07T08:52:32: perf(assets): compress static images
 2025-02-07T09:18:30: docs(setup): clarify local environment variables
 2025-02-07T10:09:41: perf(assets): compress static images
+2025-02-07T11:28:01: perf(deps): replace heavy library with lightweight
