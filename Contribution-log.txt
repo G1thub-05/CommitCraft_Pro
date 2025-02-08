@@ -3810,3 +3810,4 @@
 2025-02-08T18:30:06: fix(validation): allow special chars in username
 2025-02-09T01:57:28: feat(map): integrate Google Maps API
 2025-02-09T02:42:19: chore(husky): add commit-msg linting
+2025-02-09T03:31:49: refactor(ui): split large component into smaller ones
