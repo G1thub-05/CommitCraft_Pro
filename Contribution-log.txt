@@ -3812,3 +3812,4 @@
 2025-02-09T02:42:19: chore(husky): add commit-msg linting
 2025-02-09T03:31:49: refactor(ui): split large component into smaller ones
 2025-02-09T05:44:50: fix(db): prevent duplicate user insertion
+2025-02-09T09:55:44: docs(readme): add setup instructions
