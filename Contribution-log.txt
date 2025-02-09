@@ -3829,3 +3829,4 @@
 2025-02-10T01:24:52: fix(css): fix z-index conflict in header
 2025-02-10T01:46:47: just committing
 2025-02-10T02:08:37: docs(setup): clarify local environment variables
+2025-02-10T03:15:29: refactor(nav): simplify routing logic
