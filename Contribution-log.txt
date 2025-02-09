@@ -3815,3 +3815,4 @@
 2025-02-09T09:55:44: docs(readme): add setup instructions
 2025-02-09T12:14:19: fix(i18n): fix broken string interpolation
 2025-02-09T13:59:16: wip
+2025-02-09T14:25:17: fix(api): fix incorrect status code on 404
