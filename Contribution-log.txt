@@ -3847,3 +3847,4 @@
 2025-02-10T10:51:29: chore(config): update tailwind.config.js
 2025-02-10T10:53:03: updates
 2025-02-10T11:54:34: refactor(api): standardize error response format
+2025-02-10T12:12:05: fix(i18n): fix broken string interpolation
