@@ -3862,3 +3862,4 @@
 2025-02-10T16:59:25: fix(validation): allow special chars in username
 2025-02-10T17:14:09: updates
 2025-02-10T17:20:26: refactor(auth): move auth logic to middleware
+2025-02-10T17:42:00: docs(config): document environment configuration
