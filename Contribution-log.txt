@@ -3877,3 +3877,4 @@
 2025-02-10T21:24:27: docs(api): document user endpoints
 2025-02-10T23:43:59: fix(api): fix incorrect status code on 404
 2025-02-11T00:13:19: cleanup
+2025-02-11T01:08:57: docs(architecture): add component diagram
