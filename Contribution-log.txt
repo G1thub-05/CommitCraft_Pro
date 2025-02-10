@@ -3864,3 +3864,4 @@
 2025-02-10T17:20:26: refactor(auth): move auth logic to middleware
 2025-02-10T17:42:00: docs(config): document environment configuration
 2025-02-10T17:44:21: refactor(db): extract repository layer
+2025-02-10T18:08:08: fix(ui): fix overflow issue on mobile
