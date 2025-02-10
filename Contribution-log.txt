@@ -3856,3 +3856,4 @@
 2025-02-10T13:26:16: refactor(api): standardize error response format
 2025-02-10T13:35:56: docs(contrib): add contribution guidelines
 2025-02-10T14:41:42: fix(logs): suppress sensitive data in console
+2025-02-10T14:54:55: refactor(auth): move auth logic to middleware
