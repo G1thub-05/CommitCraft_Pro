@@ -3854,3 +3854,4 @@
 2025-02-10T12:35:18: wip
 2025-02-10T12:48:36: feat(settings): add password strength meter
 2025-02-10T13:26:16: refactor(api): standardize error response format
+2025-02-10T13:35:56: docs(contrib): add contribution guidelines
