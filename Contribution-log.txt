@@ -3874,3 +3874,4 @@
 2025-02-10T20:25:40: refactor(css): migrate to CSS variables
 2025-02-10T20:26:38: refactor(utils): remove unused helper functions
 2025-02-10T21:02:50: perf(assets): compress static images
+2025-02-10T21:24:27: docs(api): document user endpoints
