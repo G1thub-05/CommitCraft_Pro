@@ -3859,3 +3859,4 @@
 2025-02-10T14:54:55: refactor(auth): move auth logic to middleware
 2025-02-10T16:05:17: refactor(code): replace hardcoded constants
 2025-02-10T16:13:34: cleanup
+2025-02-10T16:59:25: fix(validation): allow special chars in username
