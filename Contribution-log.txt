@@ -3883,3 +3883,4 @@
 2025-02-11T07:01:54: chore(ci): update build pipeline configuration
 2025-02-11T08:47:25: refactor(db): extract repository layer
 2025-02-11T11:28:06: wip
+2025-02-11T14:10:42: docs(readme): add project badges
