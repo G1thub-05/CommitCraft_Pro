@@ -3890,3 +3890,4 @@
 2025-02-11T22:56:38: refactor(ui): split large component into smaller ones
 2025-02-12T00:58:12: perf(ui): lazy load images
 2025-02-12T01:09:38: typo
+2025-02-12T02:07:45: docs(config): document environment configuration
