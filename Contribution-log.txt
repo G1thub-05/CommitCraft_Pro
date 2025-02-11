@@ -3892,3 +3892,4 @@
 2025-02-12T01:09:38: typo
 2025-02-12T02:07:45: docs(config): document environment configuration
 2025-02-12T02:46:25: perf(ui): lazy load images
+2025-02-12T03:10:07: perf(db): add index to email column
