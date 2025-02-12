@@ -3921,3 +3921,4 @@
 2025-02-12T19:01:31: chore(deps): bump dependencies
 2025-02-12T19:44:43: refactor(nav): simplify routing logic
 2025-02-12T21:11:33: just committing
+2025-02-12T23:13:29: docs(architecture): add component diagram
