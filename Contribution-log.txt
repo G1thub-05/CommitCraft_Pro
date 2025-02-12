@@ -3898,3 +3898,4 @@
 2025-02-12T06:02:03: cleanup
 2025-02-12T06:35:48: docs(style): fix typos in README
 2025-02-12T07:09:58: refactor(db): extract repository layer
+2025-02-12T08:14:39: chore(build): remove legacy scripts
