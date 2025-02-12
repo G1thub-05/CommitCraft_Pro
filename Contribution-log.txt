@@ -3919,3 +3919,4 @@
 2025-02-12T17:36:58: docs(config): document environment configuration
 2025-02-12T18:20:28: perf(deps): replace heavy library with lightweight
 2025-02-12T19:01:31: chore(deps): bump dependencies
+2025-02-12T19:44:43: refactor(nav): simplify routing logic
