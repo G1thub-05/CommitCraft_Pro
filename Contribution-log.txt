@@ -3916,3 +3916,4 @@
 2025-02-12T15:59:23: refactor(api): standardize error response format
 2025-02-12T16:02:33: chore(assets): remove unused icons
 2025-02-12T16:46:28: refactor(ui): split large component into smaller ones
+2025-02-12T17:36:58: docs(config): document environment configuration
