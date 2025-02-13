@@ -3924,3 +3924,4 @@
 2025-02-12T23:13:29: docs(architecture): add component diagram
 2025-02-13T02:05:21: feat(api): add support for OAuth2 login
 2025-02-13T03:28:50: docs(readme): add project badges
+2025-02-13T20:47:57: fix(validation): allow special chars in username
