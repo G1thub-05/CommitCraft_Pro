@@ -3926,3 +3926,4 @@
 2025-02-13T03:28:50: docs(readme): add project badges
 2025-02-13T20:47:57: fix(validation): allow special chars in username
 2025-02-13T23:45:47: perf(api): cache responses for public routes
+2025-02-14T01:07:25: refactor(api): standardize error response format
