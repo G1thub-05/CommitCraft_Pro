@@ -3930,3 +3930,4 @@
 2025-02-14T02:15:24: feat(auth): add user registration endpoint
 2025-02-14T05:47:42: refactor(code): replace hardcoded constants
 2025-02-14T09:32:04: feat(email): integrate SendGrid
+2025-02-14T10:03:55: feat(api): add support for OAuth2 login
