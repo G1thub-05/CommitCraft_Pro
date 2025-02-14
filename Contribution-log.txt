@@ -3938,3 +3938,4 @@
 2025-02-14T13:34:04: feat(search): implement fuzzy search
 2025-02-14T13:39:49: docs(setup): clarify local environment variables
 2025-02-14T15:20:15: polishing
+2025-02-14T15:22:19: fix(db): prevent duplicate user insertion
