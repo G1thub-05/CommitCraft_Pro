@@ -3928,3 +3928,4 @@
 2025-02-13T23:45:47: perf(api): cache responses for public routes
 2025-02-14T01:07:25: refactor(api): standardize error response format
 2025-02-14T02:15:24: feat(auth): add user registration endpoint
+2025-02-14T05:47:42: refactor(code): replace hardcoded constants
