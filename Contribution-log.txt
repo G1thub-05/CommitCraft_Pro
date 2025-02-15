@@ -3947,3 +3947,4 @@
 2025-02-15T12:05:02: chore(build): remove legacy scripts
 2025-02-15T12:44:54: minor tweaks
 2025-02-15T14:28:48: refactor(css): migrate to CSS variables
+2025-02-15T18:15:08: refactor(api): standardize error response format
