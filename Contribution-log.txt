@@ -3955,3 +3955,4 @@
 2025-02-17T16:39:29: fix(search): handle empty queries gracefully
 2025-02-17T21:24:46: perf(ui): lazy load images
 2025-02-18T00:33:48: feat(notifications): add push notification support
+2025-02-18T03:56:22: feat(api): add pagination to product list
