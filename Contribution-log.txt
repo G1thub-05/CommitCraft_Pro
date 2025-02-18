@@ -3958,3 +3958,4 @@
 2025-02-18T03:56:22: feat(api): add pagination to product list
 2025-02-18T06:55:57: feat(export): add CSV export for reports
 2025-02-18T09:35:11: feat(email): integrate SendGrid
+2025-02-18T11:21:51: fix(i18n): fix broken string interpolation
