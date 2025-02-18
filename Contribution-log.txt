@@ -3957,3 +3957,4 @@
 2025-02-18T00:33:48: feat(notifications): add push notification support
 2025-02-18T03:56:22: feat(api): add pagination to product list
 2025-02-18T06:55:57: feat(export): add CSV export for reports
+2025-02-18T09:35:11: feat(email): integrate SendGrid
