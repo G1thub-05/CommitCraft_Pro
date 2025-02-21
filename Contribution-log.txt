@@ -3973,3 +3973,4 @@
 2025-02-20T12:58:19: refactor(auth): move auth logic to middleware
 2025-02-21T00:08:02: docs(readme): add setup instructions
 2025-02-21T07:57:25: docs(readme): add project badges
+2025-02-21T10:16:27: fix(route): fix redirect loop after login
