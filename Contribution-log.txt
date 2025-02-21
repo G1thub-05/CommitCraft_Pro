@@ -3980,3 +3980,4 @@
 2025-02-21T18:22:27: refactor(nav): simplify routing logic
 2025-02-21T18:56:58: refactor(css): migrate to CSS variables
 2025-02-21T19:08:38: docs(license): update copyright year
+2025-02-21T21:42:08: fix(i18n): fix broken string interpolation
