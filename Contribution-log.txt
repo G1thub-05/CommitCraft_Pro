@@ -3989,3 +3989,4 @@
 2025-02-23T07:10:11: feat(cart): add 'save for later' functionality
 2025-02-23T07:46:16: refactor(model): optimize data structures
 2025-02-23T15:15:01: typo
+2025-02-23T17:22:45: refactor(db): extract repository layer
