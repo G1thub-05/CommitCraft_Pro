@@ -3992,3 +3992,4 @@
 2025-02-23T17:22:45: refactor(db): extract repository layer
 2025-02-23T18:21:29: final touch
 2025-02-23T19:13:59: final touch
+2025-02-23T21:41:47: docs(contrib): add contribution guidelines
