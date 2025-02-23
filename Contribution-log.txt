@@ -3996,3 +3996,4 @@
 2025-02-23T22:27:36: refactor(db): extract repository layer
 2025-02-24T00:58:33: chore(assets): remove unused icons
 2025-02-24T02:15:33: typo
+2025-02-24T03:05:26: docs(contrib): add contribution guidelines
