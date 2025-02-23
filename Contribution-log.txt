@@ -3986,3 +3986,4 @@
 2025-02-23T03:59:14: fix(cart): resolve state mismatch
 2025-02-23T05:46:59: typo
 2025-02-23T06:59:53: fix(css): fix z-index conflict in header
+2025-02-23T07:10:11: feat(cart): add 'save for later' functionality
