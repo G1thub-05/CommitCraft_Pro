@@ -4010,3 +4010,4 @@
 2025-02-24T17:35:21: perf(deps): replace heavy library with lightweight
 2025-02-24T21:49:35: feat(ui): implement dark mode toggle
 2025-02-25T01:24:28: typo
+2025-02-25T03:22:45: perf(assets): compress static images
