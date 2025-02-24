@@ -4011,3 +4011,4 @@
 2025-02-24T21:49:35: feat(ui): implement dark mode toggle
 2025-02-25T01:24:28: typo
 2025-02-25T03:22:45: perf(assets): compress static images
+2025-02-25T04:17:21: refactor(code): replace hardcoded constants
