@@ -4019,3 +4019,4 @@
 2025-02-25T16:55:01: feat(export): add CSV export for reports
 2025-02-25T17:11:11: perf(render): memoize expensive components
 2025-02-25T20:37:18: refactor(service): improve dependency injection
+2025-02-25T21:39:52: fix(ui): fix overflow issue on mobile
