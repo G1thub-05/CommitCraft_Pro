@@ -4025,3 +4025,4 @@
 2025-02-26T03:07:18: feat(api): add pagination to product list
 2025-02-26T06:51:39: feat(api): add support for OAuth2 login
 2025-02-26T08:33:52: fix(search): handle empty queries gracefully
+2025-02-26T09:18:52: refactor(service): improve dependency injection
