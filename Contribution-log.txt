@@ -4036,3 +4036,4 @@
 2025-02-27T02:47:53: feat(api): add pagination to product list
 2025-02-27T04:05:44: feat(notifications): add push notification support
 2025-02-27T04:27:51: fix(cart): resolve state mismatch
+2025-02-27T04:36:56: feat(cart): add 'save for later' functionality
