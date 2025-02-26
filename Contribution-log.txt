@@ -4027,3 +4027,4 @@
 2025-02-26T08:33:52: fix(search): handle empty queries gracefully
 2025-02-26T09:18:52: refactor(service): improve dependency injection
 2025-02-26T15:00:28: fix(api): correct calculation error in tax module
+2025-02-26T16:02:55: docs(setup): clarify local environment variables
