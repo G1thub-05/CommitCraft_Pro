@@ -4023,3 +4023,4 @@
 2025-02-25T23:55:27: perf(db): add index to email column
 2025-02-26T01:37:47: feat(profile): allow users to upload avatar
 2025-02-26T03:07:18: feat(api): add pagination to product list
+2025-02-26T06:51:39: feat(api): add support for OAuth2 login
