@@ -4045,3 +4045,4 @@
 2025-02-27T09:31:01: fix(cart): resolve state mismatch
 2025-02-27T09:33:37: docs(license): update copyright year
 2025-02-27T09:39:21: docs(readme): add setup instructions
+2025-02-27T10:22:29: feat(email): integrate SendGrid
