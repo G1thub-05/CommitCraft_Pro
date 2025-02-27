@@ -4058,3 +4058,4 @@
 2025-02-27T17:56:32: fix(deps): update vulnerable library version
 2025-02-27T17:56:58: perf(assets): compress static images
 2025-02-27T18:22:16: perf(ui): lazy load images
+2025-02-27T18:27:10: fix(forms): fix submit button disabled state
