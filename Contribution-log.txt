@@ -4063,3 +4063,4 @@
 2025-02-27T20:55:12: docs(api): document user endpoints
 2025-02-27T21:02:14: more stuff
 2025-02-27T21:02:24: perf(render): memoize expensive components
+2025-02-27T23:06:10: refactor(code): replace hardcoded constants
