@@ -4049,3 +4049,4 @@
 2025-02-27T11:12:08: fix(i18n): fix broken string interpolation
 2025-02-27T11:12:20: feat(notifications): add push notification support
 2025-02-27T12:15:42: perf(db): add index to email column
+2025-02-27T14:01:39: docs(config): document environment configuration
