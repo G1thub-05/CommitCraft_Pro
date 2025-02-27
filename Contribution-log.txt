@@ -4057,3 +4057,4 @@
 2025-02-27T15:09:02: docs(style): fix typos in README
 2025-02-27T17:56:32: fix(deps): update vulnerable library version
 2025-02-27T17:56:58: perf(assets): compress static images
+2025-02-27T18:22:16: perf(ui): lazy load images
