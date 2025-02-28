@@ -4069,3 +4069,4 @@
 2025-02-28T05:35:33: fix(search): handle empty queries gracefully
 2025-02-28T07:13:55: docs(style): fix typos in README
 2025-02-28T09:25:36: more stuff
+2025-02-28T11:42:46: feat(api): add support for OAuth2 login
