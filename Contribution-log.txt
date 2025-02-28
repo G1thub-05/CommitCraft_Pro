@@ -4085,3 +4085,4 @@
 2025-03-01T03:37:35: fix(auth): resolve race condition in token refresh
 2025-03-01T04:03:33: feat(dashboard): add activity summary widget
 2025-03-01T04:35:14: docs(changelog): add release notes for v1.2.0
+2025-03-01T04:47:57: docs(api): document user endpoints
