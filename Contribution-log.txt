@@ -4088,3 +4088,4 @@
 2025-03-01T04:47:57: docs(api): document user endpoints
 2025-03-01T06:27:00: feat(email): integrate SendGrid
 2025-03-01T06:35:56: docs(contrib): add contribution guidelines
+2025-03-01T06:48:30: refactor(ui): split large component into smaller ones
