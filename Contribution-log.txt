@@ -4111,3 +4111,4 @@
 2025-03-01T18:44:09: perf(api): cache responses for public routes
 2025-03-01T18:50:38: fix(search): handle empty queries gracefully
 2025-03-01T19:45:27: refactor(service): improve dependency injection
+2025-03-01T21:34:08: perf(api): cache responses for public routes
