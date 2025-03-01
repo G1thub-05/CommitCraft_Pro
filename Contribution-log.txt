@@ -4122,3 +4122,4 @@
 2025-03-02T02:17:46: perf(bundle): enable tree-shaking
 2025-03-02T02:24:15: refactor(nav): simplify routing logic
 2025-03-02T03:57:34: docs(architecture): add component diagram
+2025-03-02T04:16:05: perf(api): cache responses for public routes
