@@ -4120,3 +4120,4 @@
 2025-03-01T23:57:39: refactor(service): improve dependency injection
 2025-03-02T01:26:39: fix(ui): fix overflow issue on mobile
 2025-03-02T02:17:46: perf(bundle): enable tree-shaking
+2025-03-02T02:24:15: refactor(nav): simplify routing logic
