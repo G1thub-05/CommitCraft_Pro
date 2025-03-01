@@ -4118,3 +4118,4 @@
 2025-03-01T23:09:23: docs(readme): add setup instructions
 2025-03-01T23:54:31: quick fix
 2025-03-01T23:57:39: refactor(service): improve dependency injection
+2025-03-02T01:26:39: fix(ui): fix overflow issue on mobile
