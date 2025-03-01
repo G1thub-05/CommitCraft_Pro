@@ -4109,3 +4109,4 @@
 2025-03-01T16:16:20: docs(style): fix typos in README
 2025-03-01T16:26:26: feat(cart): add 'save for later' functionality
 2025-03-01T18:44:09: perf(api): cache responses for public routes
+2025-03-01T18:50:38: fix(search): handle empty queries gracefully
