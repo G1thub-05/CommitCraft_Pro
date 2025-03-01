@@ -4098,3 +4098,4 @@
 2025-03-01T09:01:09: feat(api): add pagination to product list
 2025-03-01T10:14:06: quick fix
 2025-03-01T10:21:34: refactor(api): standardize error response format
+2025-03-01T10:37:04: fix(db): prevent duplicate user insertion
