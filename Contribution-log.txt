@@ -4126,3 +4126,4 @@
 2025-03-02T04:46:28: perf(db): add index to email column
 2025-03-02T10:11:04: ez patch
 2025-03-02T14:59:51: final touch
+2025-03-02T23:25:00: feat(filter): add price range filter
