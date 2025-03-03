@@ -4129,3 +4129,4 @@
 2025-03-02T23:25:00: feat(filter): add price range filter
 2025-03-03T03:06:11: feat(api): add pagination to product list
 2025-03-03T04:29:26: chore(build): remove legacy scripts
+2025-03-03T15:07:35: docs(config): document environment configuration
