@@ -4135,3 +4135,4 @@
 2025-03-04T06:30:22: fix(deps): update vulnerable library version
 2025-03-04T06:34:09: fix(validation): allow special chars in username
 2025-03-04T13:53:46: wip
+2025-03-04T15:07:15: fix(i18n): fix broken string interpolation
