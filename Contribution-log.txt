@@ -4133,3 +4133,4 @@
 2025-03-04T01:15:51: docs(setup): clarify local environment variables
 2025-03-04T01:47:47: updates
 2025-03-04T06:30:22: fix(deps): update vulnerable library version
+2025-03-04T06:34:09: fix(validation): allow special chars in username
