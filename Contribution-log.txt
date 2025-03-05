@@ -4147,3 +4147,4 @@
 2025-03-05T12:39:24: docs(changelog): add release notes for v1.2.0
 2025-03-05T13:17:08: docs(architecture): add component diagram
 2025-03-05T16:56:40: chore(git): update .gitignore
+2025-03-05T19:04:34: polishing
