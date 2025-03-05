@@ -4145,3 +4145,4 @@
 2025-03-05T08:09:27: docs(readme): add setup instructions
 2025-03-05T11:52:12: just committing
 2025-03-05T12:39:24: docs(changelog): add release notes for v1.2.0
+2025-03-05T13:17:08: docs(architecture): add component diagram
