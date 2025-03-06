@@ -4159,3 +4159,4 @@
 2025-03-06T12:32:47: perf(assets): compress static images
 2025-03-06T12:35:59: feat(export): add CSV export for reports
 2025-03-06T12:36:42: wip
+2025-03-06T15:35:31: chore(git): update .gitignore
