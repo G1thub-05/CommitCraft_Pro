@@ -4163,3 +4163,4 @@
 2025-03-06T16:14:16: quick fix
 2025-03-06T20:31:22: polishing
 2025-03-06T23:21:41: chore(lint): fix pre-commit hook errors
+2025-03-06T23:57:28: fix(ui): fix overflow issue on mobile
