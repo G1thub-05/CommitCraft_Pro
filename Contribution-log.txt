@@ -4204,3 +4204,4 @@
 2025-03-07T16:55:31: docs(changelog): add release notes for v1.2.0
 2025-03-07T17:47:15: feat(settings): add password strength meter
 2025-03-07T17:56:51: refactor(api): standardize error response format
+2025-03-07T18:05:55: perf(bundle): enable tree-shaking
