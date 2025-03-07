@@ -4192,3 +4192,4 @@
 2025-03-07T09:25:52: perf(query): reduce database fetch operations
 2025-03-07T10:38:26: feat(dashboard): add activity summary widget
 2025-03-07T12:23:22: refactor(utils): remove unused helper functions
+2025-03-07T12:29:59: fix(api): fix incorrect status code on 404
