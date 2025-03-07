@@ -4219,3 +4219,4 @@
 2025-03-07T22:40:18: docs(contrib): add contribution guidelines
 2025-03-07T22:55:16: refactor(auth): move auth logic to middleware
 2025-03-07T23:01:00: refactor(nav): simplify routing logic
+2025-03-07T23:01:47: perf(db): add index to email column
