@@ -4201,3 +4201,4 @@
 2025-03-07T15:07:31: typo
 2025-03-07T16:32:05: more stuff
 2025-03-07T16:36:00: minor tweaks
+2025-03-07T16:55:31: docs(changelog): add release notes for v1.2.0
