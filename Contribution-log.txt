@@ -4216,3 +4216,4 @@
 2025-03-07T21:17:59: docs(changelog): add release notes for v1.2.0
 2025-03-07T21:30:34: final touch
 2025-03-07T22:26:17: docs(readme): add project badges
+2025-03-07T22:40:18: docs(contrib): add contribution guidelines
