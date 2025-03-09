@@ -4229,3 +4229,4 @@
 2025-03-09T09:27:02: ez patch
 2025-03-09T13:34:52: docs(config): document environment configuration
 2025-03-09T13:54:12: perf(assets): compress static images
+2025-03-09T14:24:40: fix(ui): fix overflow issue on mobile
