@@ -4239,3 +4239,4 @@
 2025-03-11T05:04:45: just committing
 2025-03-11T05:30:23: refactor(auth): move auth logic to middleware
 2025-03-11T11:22:01: fix(ui): fix overflow issue on mobile
+2025-03-11T20:00:50: refactor(api): standardize error response format
