@@ -4250,3 +4250,4 @@
 2025-03-12T10:06:47: refactor(api): standardize error response format
 2025-03-12T10:58:52: feat(notifications): add push notification support
 2025-03-12T11:29:04: chore(build): remove legacy scripts
+2025-03-12T12:49:24: minor tweaks
