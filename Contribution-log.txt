@@ -4254,3 +4254,4 @@
 2025-03-12T17:41:33: more stuff
 2025-03-12T18:41:29: perf(deps): replace heavy library with lightweight
 2025-03-12T21:56:42: polishing
+2025-03-12T23:48:46: refactor(service): improve dependency injection
