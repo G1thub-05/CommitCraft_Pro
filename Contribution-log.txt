@@ -4248,3 +4248,4 @@
 2025-03-12T07:29:03: chore(lint): fix pre-commit hook errors
 2025-03-12T07:32:56: feat(filter): add price range filter
 2025-03-12T10:06:47: refactor(api): standardize error response format
+2025-03-12T10:58:52: feat(notifications): add push notification support
