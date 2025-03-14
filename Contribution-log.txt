@@ -4261,3 +4261,4 @@
 2025-03-14T02:19:19: chore(docker): update base image
 2025-03-14T03:23:45: chore(husky): add commit-msg linting
 2025-03-14T04:12:07: chore(docker): update base image
+2025-03-14T05:38:21: docs(changelog): add release notes for v1.2.0
