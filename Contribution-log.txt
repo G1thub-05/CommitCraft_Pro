@@ -4263,3 +4263,4 @@
 2025-03-14T04:12:07: chore(docker): update base image
 2025-03-14T05:38:21: docs(changelog): add release notes for v1.2.0
 2025-03-14T06:06:56: perf(ui): lazy load images
+2025-03-14T08:16:24: refactor(css): migrate to CSS variables
