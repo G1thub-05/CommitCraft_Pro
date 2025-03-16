@@ -4268,3 +4268,4 @@
 2025-03-14T19:05:46: fix(css): fix z-index conflict in header
 2025-03-16T07:31:22: updates
 2025-03-16T20:37:41: perf(render): memoize expensive components
+2025-03-17T03:41:49: perf(assets): compress static images
