@@ -4274,3 +4274,4 @@
 2025-03-17T06:43:34: fix(db): prevent duplicate user insertion
 2025-03-17T07:11:15: ez patch
 2025-03-17T07:14:49: quick fix
+2025-03-17T07:38:59: refactor(utils): remove unused helper functions
