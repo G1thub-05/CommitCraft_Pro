@@ -4310,3 +4310,4 @@
 2025-03-21T00:37:20: minor tweaks
 2025-03-21T15:11:05: feat(cart): add 'save for later' functionality
 2025-03-21T20:49:39: refactor(model): optimize data structures
+2025-03-22T11:10:47: refactor(code): replace hardcoded constants
