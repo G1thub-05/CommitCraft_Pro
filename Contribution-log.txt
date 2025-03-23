@@ -4328,3 +4328,4 @@
 2025-03-24T03:53:41: fix(perf): resolve memory leak in data stream
 2025-03-24T04:44:58: perf(api): cache responses for public routes
 2025-03-24T05:15:11: refactor(utils): remove unused helper functions
+2025-03-24T05:21:55: perf(db): add index to email column
