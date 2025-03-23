@@ -4323,3 +4323,4 @@
 2025-03-24T02:06:56: polishing
 2025-03-24T02:13:57: perf(query): reduce database fetch operations
 2025-03-24T02:54:09: feat(settings): add password strength meter
+2025-03-24T02:55:37: feat(api): add support for OAuth2 login
