@@ -4349,3 +4349,4 @@
 2025-03-24T17:23:12: refactor(auth): move auth logic to middleware
 2025-03-24T17:27:38: docs(changelog): add release notes for v1.2.0
 2025-03-24T17:35:10: fix(i18n): fix broken string interpolation
+2025-03-24T17:48:51: fix(validation): allow special chars in username
