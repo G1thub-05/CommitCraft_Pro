@@ -4332,3 +4332,4 @@
 2025-03-24T06:08:26: perf(bundle): enable tree-shaking
 2025-03-24T06:12:01: feat(settings): add password strength meter
 2025-03-24T06:32:04: perf(render): memoize expensive components
+2025-03-24T07:00:50: feat(filter): add price range filter
