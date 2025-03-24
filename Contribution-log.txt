@@ -4367,3 +4367,4 @@
 2025-03-24T20:43:31: perf(db): add index to email column
 2025-03-24T20:59:02: docs(api): document user endpoints
 2025-03-24T21:49:49: minor tweaks
+2025-03-24T22:34:40: refactor(ui): split large component into smaller ones
