@@ -4344,3 +4344,4 @@
 2025-03-24T15:38:49: fix(i18n): fix broken string interpolation
 2025-03-24T16:14:49: refactor(utils): remove unused helper functions
 2025-03-24T16:27:30: perf(db): add index to email column
+2025-03-24T16:30:17: fix(route): fix redirect loop after login
