@@ -4366,3 +4366,4 @@
 2025-03-24T20:33:10: feat(dashboard): add activity summary widget
 2025-03-24T20:43:31: perf(db): add index to email column
 2025-03-24T20:59:02: docs(api): document user endpoints
+2025-03-24T21:49:49: minor tweaks
