@@ -4354,3 +4354,4 @@
 2025-03-24T18:32:10: fix(db): prevent duplicate user insertion
 2025-03-24T18:44:37: chore(husky): add commit-msg linting
 2025-03-24T18:50:11: perf(assets): compress static images
+2025-03-24T18:53:52: fix(ui): fix overflow issue on mobile
