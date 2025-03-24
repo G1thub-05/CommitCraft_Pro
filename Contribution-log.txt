@@ -4372,3 +4372,4 @@
 2025-03-24T22:49:26: fix(i18n): fix broken string interpolation
 2025-03-24T22:53:58: feat(cart): add 'save for later' functionality
 2025-03-24T23:19:27: minor tweaks
+2025-03-24T23:37:51: docs(license): update copyright year
