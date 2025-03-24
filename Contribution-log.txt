@@ -4362,3 +4362,4 @@
 2025-03-24T19:32:11: feat(ui): implement dark mode toggle
 2025-03-24T19:38:50: feat(cart): add 'save for later' functionality
 2025-03-24T20:06:42: refactor(ui): split large component into smaller ones
+2025-03-24T20:17:40: feat(email): integrate SendGrid
