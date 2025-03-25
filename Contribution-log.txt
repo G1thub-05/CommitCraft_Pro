@@ -4377,3 +4377,4 @@
 2025-03-25T12:50:56: chore(assets): remove unused icons
 2025-03-25T15:41:59: fix(route): fix redirect loop after login
 2025-03-25T17:26:28: refactor(model): optimize data structures
+2025-03-25T19:31:38: fix(css): fix z-index conflict in header
