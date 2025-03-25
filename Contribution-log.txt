@@ -4373,3 +4373,4 @@
 2025-03-24T22:53:58: feat(cart): add 'save for later' functionality
 2025-03-24T23:19:27: minor tweaks
 2025-03-24T23:37:51: docs(license): update copyright year
+2025-03-25T11:18:55: refactor(auth): move auth logic to middleware
