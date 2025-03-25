@@ -4374,3 +4374,4 @@
 2025-03-24T23:19:27: minor tweaks
 2025-03-24T23:37:51: docs(license): update copyright year
 2025-03-25T11:18:55: refactor(auth): move auth logic to middleware
+2025-03-25T12:50:56: chore(assets): remove unused icons
