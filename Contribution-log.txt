@@ -4385,3 +4385,4 @@
 2025-03-29T04:34:55: feat(filter): add price range filter
 2025-03-29T05:40:46: oops
 2025-03-29T14:29:28: fix(api): fix incorrect status code on 404
+2025-03-29T15:54:18: refactor(utils): remove unused helper functions
