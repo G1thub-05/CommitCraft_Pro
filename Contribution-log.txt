@@ -4388,3 +4388,4 @@
 2025-03-29T15:54:18: refactor(utils): remove unused helper functions
 2025-03-29T16:43:30: docs(style): fix typos in README
 2025-03-29T18:43:16: docs(contrib): add contribution guidelines
+2025-03-29T18:50:41: perf(ui): lazy load images
