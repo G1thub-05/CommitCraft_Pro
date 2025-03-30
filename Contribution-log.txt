@@ -4392,3 +4392,4 @@
 2025-03-31T00:08:03: refactor(ui): split large component into smaller ones
 2025-03-31T00:52:59: feat(notifications): add push notification support
 2025-03-31T01:13:59: perf(assets): compress static images
+2025-03-31T02:44:30: refactor(service): improve dependency injection
