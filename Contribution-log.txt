@@ -4405,3 +4405,4 @@
 2025-03-31T15:48:48: refactor(css): migrate to CSS variables
 2025-03-31T15:56:17: ez patch
 2025-03-31T17:07:56: perf(assets): compress static images
+2025-03-31T17:18:12: fix(db): prevent duplicate user insertion
