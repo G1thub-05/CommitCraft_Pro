@@ -4412,3 +4412,4 @@
 2025-03-31T19:17:14: cleanup
 2025-03-31T19:43:10: fix(logs): suppress sensitive data in console
 2025-03-31T20:39:24: wip
+2025-03-31T21:01:59: docs(config): document environment configuration
