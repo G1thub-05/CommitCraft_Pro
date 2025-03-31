@@ -4402,3 +4402,4 @@
 2025-03-31T13:50:16: chore(lint): fix pre-commit hook errors
 2025-03-31T15:05:43: quick fix
 2025-03-31T15:10:17: docs(api): document user endpoints
+2025-03-31T15:48:48: refactor(css): migrate to CSS variables
