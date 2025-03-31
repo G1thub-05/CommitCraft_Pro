@@ -4408,3 +4408,4 @@
 2025-03-31T17:18:12: fix(db): prevent duplicate user insertion
 2025-03-31T17:21:25: minor tweaks
 2025-03-31T18:30:08: refactor(db): extract repository layer
+2025-03-31T18:54:46: refactor(css): migrate to CSS variables
