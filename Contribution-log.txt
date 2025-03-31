@@ -4398,3 +4398,4 @@
 2025-03-31T06:05:49: perf(assets): compress static images
 2025-03-31T06:56:08: bug hunting
 2025-03-31T09:05:38: refactor(ui): split large component into smaller ones
+2025-03-31T09:14:53: docs(readme): add project badges
