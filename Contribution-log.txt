@@ -4401,3 +4401,4 @@
 2025-03-31T09:14:53: docs(readme): add project badges
 2025-03-31T13:50:16: chore(lint): fix pre-commit hook errors
 2025-03-31T15:05:43: quick fix
+2025-03-31T15:10:17: docs(api): document user endpoints
