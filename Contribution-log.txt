@@ -4417,3 +4417,4 @@
 2025-03-31T21:30:05: docs(style): fix typos in README
 2025-03-31T23:00:25: chore(git): update .gitignore
 2025-03-31T23:06:14: feat(email): integrate SendGrid
+2025-03-31T23:35:45: docs(readme): add project badges
