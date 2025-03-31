@@ -4415,3 +4415,4 @@
 2025-03-31T21:01:59: docs(config): document environment configuration
 2025-03-31T21:19:42: perf(assets): compress static images
 2025-03-31T21:30:05: docs(style): fix typos in README
+2025-03-31T23:00:25: chore(git): update .gitignore
