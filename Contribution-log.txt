@@ -4395,3 +4395,4 @@
 2025-03-31T02:44:30: refactor(service): improve dependency injection
 2025-03-31T04:00:11: chore(deps-dev): update jest to latest
 2025-03-31T04:04:14: feat(auth): add user registration endpoint
+2025-03-31T06:05:49: perf(assets): compress static images
