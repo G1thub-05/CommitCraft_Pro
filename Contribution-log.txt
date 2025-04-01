@@ -4435,3 +4435,4 @@
 2025-04-01T22:07:48: refactor(db): extract repository layer
 2025-04-02T00:54:23: feat(export): add CSV export for reports
 2025-04-02T01:53:22: fix(db): prevent duplicate user insertion
+2025-04-02T05:27:34: feat(map): integrate Google Maps API
