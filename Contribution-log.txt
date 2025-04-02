@@ -4439,3 +4439,4 @@
 2025-04-02T09:51:22: docs(readme): add setup instructions
 2025-04-02T12:29:51: chore(git): update .gitignore
 2025-04-02T13:49:45: feat(ui): implement dark mode toggle
+2025-04-02T17:37:22: docs(readme): add project badges
