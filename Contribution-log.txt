@@ -4450,3 +4450,4 @@
 2025-04-04T22:49:04: refactor(model): optimize data structures
 2025-04-05T01:08:58: minor tweaks
 2025-04-05T01:45:34: fix(i18n): fix broken string interpolation
+2025-04-05T03:00:45: feat(cart): add 'save for later' functionality
