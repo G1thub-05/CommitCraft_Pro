@@ -4452,3 +4452,4 @@
 2025-04-05T01:45:34: fix(i18n): fix broken string interpolation
 2025-04-05T03:00:45: feat(cart): add 'save for later' functionality
 2025-04-05T03:04:18: quick fix
+2025-04-05T04:25:35: refactor(service): improve dependency injection
