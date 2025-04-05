@@ -4476,3 +4476,4 @@
 2025-04-05T20:04:10: feat(export): add CSV export for reports
 2025-04-05T20:17:06: docs(readme): add project badges
 2025-04-05T20:17:31: feat(search): implement fuzzy search
+2025-04-05T20:46:16: ez patch
