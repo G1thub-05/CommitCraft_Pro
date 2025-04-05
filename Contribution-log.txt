@@ -4463,3 +4463,4 @@
 2025-04-05T11:47:27: refactor(api): standardize error response format
 2025-04-05T11:50:35: refactor(service): improve dependency injection
 2025-04-05T12:14:26: chore(docker): update base image
+2025-04-05T14:27:52: docs(readme): add project badges
