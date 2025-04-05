@@ -4462,3 +4462,4 @@
 2025-04-05T10:35:19: perf(assets): compress static images
 2025-04-05T11:47:27: refactor(api): standardize error response format
 2025-04-05T11:50:35: refactor(service): improve dependency injection
+2025-04-05T12:14:26: chore(docker): update base image
