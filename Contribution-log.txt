@@ -4490,3 +4490,4 @@
 2025-04-07T03:34:03: cleanup
 2025-04-07T04:28:46: feat(api): add support for OAuth2 login
 2025-04-07T05:13:07: feat(profile): allow users to upload avatar
+2025-04-07T05:27:24: perf(deps): replace heavy library with lightweight
