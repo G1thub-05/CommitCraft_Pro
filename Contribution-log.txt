@@ -4499,3 +4499,4 @@
 2025-04-07T07:09:23: fix(forms): fix submit button disabled state
 2025-04-07T07:33:52: perf(assets): compress static images
 2025-04-07T07:44:37: fix(route): fix redirect loop after login
+2025-04-07T07:52:49: refactor(auth): move auth logic to middleware
