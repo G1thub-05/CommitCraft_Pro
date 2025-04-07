@@ -4513,3 +4513,4 @@
 2025-04-07T15:54:40: chore(ci): update build pipeline configuration
 2025-04-07T16:03:03: feat(cart): add 'save for later' functionality
 2025-04-07T16:07:37: wip
+2025-04-07T16:13:16: feat(filter): add price range filter
