@@ -4538,3 +4538,4 @@
 2025-04-07T23:28:32: refactor(css): migrate to CSS variables
 2025-04-07T23:31:06: fix(deps): update vulnerable library version
 2025-04-07T23:47:00: refactor(service): improve dependency injection
+2025-04-08T00:42:18: refactor(ui): split large component into smaller ones
