@@ -4516,3 +4516,4 @@
 2025-04-07T16:13:16: feat(filter): add price range filter
 2025-04-07T16:41:37: oops
 2025-04-07T16:43:46: docs(contrib): add contribution guidelines
+2025-04-07T16:49:59: feat(search): implement fuzzy search
