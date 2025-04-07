@@ -4529,3 +4529,4 @@
 2025-04-07T20:38:43: perf(network): enable gzip compression
 2025-04-07T20:40:42: perf(bundle): enable tree-shaking
 2025-04-07T20:54:33: docs(api): document user endpoints
+2025-04-07T21:06:43: fix(logs): suppress sensitive data in console
