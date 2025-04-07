@@ -4518,3 +4518,4 @@
 2025-04-07T16:43:46: docs(contrib): add contribution guidelines
 2025-04-07T16:49:59: feat(search): implement fuzzy search
 2025-04-07T17:13:53: chore(build): remove legacy scripts
+2025-04-07T18:08:13: feat(api): add support for OAuth2 login
