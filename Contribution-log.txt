@@ -4548,3 +4548,4 @@
 2025-04-08T02:40:01: polishing
 2025-04-08T03:15:20: docs(setup): clarify local environment variables
 2025-04-08T03:29:29: refactor(nav): simplify routing logic
+2025-04-08T03:29:35: refactor(auth): move auth logic to middleware
