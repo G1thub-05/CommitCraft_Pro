@@ -4535,3 +4535,4 @@
 2025-04-07T21:54:22: fix(css): fix z-index conflict in header
 2025-04-07T21:57:54: docs(api): document user endpoints
 2025-04-07T23:19:13: minor tweaks
+2025-04-07T23:28:32: refactor(css): migrate to CSS variables
