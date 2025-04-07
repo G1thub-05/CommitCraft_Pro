@@ -4532,3 +4532,4 @@
 2025-04-07T21:06:43: fix(logs): suppress sensitive data in console
 2025-04-07T21:08:00: feat(settings): add password strength meter
 2025-04-07T21:27:23: refactor(css): migrate to CSS variables
+2025-04-07T21:54:22: fix(css): fix z-index conflict in header
