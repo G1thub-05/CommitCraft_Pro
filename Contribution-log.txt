@@ -4525,3 +4525,4 @@
 2025-04-07T19:21:37: fix(css): fix z-index conflict in header
 2025-04-07T19:25:55: refactor(nav): simplify routing logic
 2025-04-07T20:35:22: fix(css): fix z-index conflict in header
+2025-04-07T20:36:56: fix(forms): fix submit button disabled state
