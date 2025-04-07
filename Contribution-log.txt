@@ -4527,3 +4527,4 @@
 2025-04-07T20:35:22: fix(css): fix z-index conflict in header
 2025-04-07T20:36:56: fix(forms): fix submit button disabled state
 2025-04-07T20:38:43: perf(network): enable gzip compression
+2025-04-07T20:40:42: perf(bundle): enable tree-shaking
