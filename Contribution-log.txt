@@ -4515,3 +4515,4 @@
 2025-04-07T16:07:37: wip
 2025-04-07T16:13:16: feat(filter): add price range filter
 2025-04-07T16:41:37: oops
+2025-04-07T16:43:46: docs(contrib): add contribution guidelines
