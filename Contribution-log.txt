@@ -4594,3 +4594,4 @@
 2025-04-08T22:41:06: perf(assets): compress static images
 2025-04-08T22:43:32: feat(search): implement fuzzy search
 2025-04-08T22:54:03: ez patch
+2025-04-08T23:09:05: refactor(utils): remove unused helper functions
