@@ -4584,3 +4584,4 @@
 2025-04-08T20:36:06: fix(db): prevent duplicate user insertion
 2025-04-08T20:47:27: bug hunting
 2025-04-08T20:52:03: refactor(api): standardize error response format
+2025-04-08T20:55:10: fix(auth): resolve race condition in token refresh
