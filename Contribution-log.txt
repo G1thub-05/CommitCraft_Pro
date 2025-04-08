@@ -4554,3 +4554,4 @@
 2025-04-08T06:15:00: feat(auth): add user registration endpoint
 2025-04-08T06:32:37: refactor(api): standardize error response format
 2025-04-08T06:40:16: refactor(css): migrate to CSS variables
+2025-04-08T07:08:58: refactor(nav): simplify routing logic
