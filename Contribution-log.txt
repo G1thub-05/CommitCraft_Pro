@@ -4563,3 +4563,4 @@
 2025-04-08T09:26:01: fix(ui): fix overflow issue on mobile
 2025-04-08T09:54:57: just committing
 2025-04-08T09:59:43: refactor(nav): simplify routing logic
+2025-04-08T10:16:20: chore(build): remove legacy scripts
