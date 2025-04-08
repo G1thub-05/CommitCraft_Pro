@@ -4550,3 +4550,4 @@
 2025-04-08T03:29:29: refactor(nav): simplify routing logic
 2025-04-08T03:29:35: refactor(auth): move auth logic to middleware
 2025-04-08T03:46:52: oops
+2025-04-08T06:05:54: fix(ui): fix overflow issue on mobile
