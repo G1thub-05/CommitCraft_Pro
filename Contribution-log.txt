@@ -4560,3 +4560,4 @@
 2025-04-08T08:17:45: refactor(css): migrate to CSS variables
 2025-04-08T08:38:22: chore(deps): bump dependencies
 2025-04-08T08:55:27: refactor(utils): remove unused helper functions
+2025-04-08T09:26:01: fix(ui): fix overflow issue on mobile
