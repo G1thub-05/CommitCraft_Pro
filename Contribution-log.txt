@@ -4581,3 +4581,4 @@
 2025-04-08T19:55:39: perf(deps): replace heavy library with lightweight
 2025-04-08T20:07:09: refactor(code): replace hardcoded constants
 2025-04-08T20:15:46: perf(network): enable gzip compression
+2025-04-08T20:36:06: fix(db): prevent duplicate user insertion
