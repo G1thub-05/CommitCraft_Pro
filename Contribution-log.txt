@@ -4597,3 +4597,4 @@
 2025-04-08T23:09:05: refactor(utils): remove unused helper functions
 2025-04-08T23:23:57: chore(deps): bump dependencies
 2025-04-08T23:59:41: refactor(db): extract repository layer
+2025-04-09T03:45:47: refactor(nav): simplify routing logic
