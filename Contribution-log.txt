@@ -4557,3 +4557,4 @@
 2025-04-08T07:08:58: refactor(nav): simplify routing logic
 2025-04-08T07:09:28: fix(api): fix incorrect status code on 404
 2025-04-08T07:09:32: more stuff
+2025-04-08T08:17:45: refactor(css): migrate to CSS variables
