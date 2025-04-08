@@ -4576,3 +4576,4 @@
 2025-04-08T16:35:44: chore(build): remove legacy scripts
 2025-04-08T17:11:37: feat(api): add support for OAuth2 login
 2025-04-08T17:40:57: refactor(model): optimize data structures
+2025-04-08T18:20:47: docs(contrib): add contribution guidelines
