@@ -4592,3 +4592,4 @@
 2025-04-08T21:41:38: final touch
 2025-04-08T22:02:12: fix(i18n): fix broken string interpolation
 2025-04-08T22:41:06: perf(assets): compress static images
+2025-04-08T22:43:32: feat(search): implement fuzzy search
