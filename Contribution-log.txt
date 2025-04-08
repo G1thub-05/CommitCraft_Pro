@@ -4573,3 +4573,4 @@
 2025-04-08T15:45:58: refactor(nav): simplify routing logic
 2025-04-08T16:06:16: just committing
 2025-04-08T16:27:22: feat(dashboard): add activity summary widget
+2025-04-08T16:35:44: chore(build): remove legacy scripts
