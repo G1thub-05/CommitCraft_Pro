@@ -4565,3 +4565,4 @@
 2025-04-08T09:59:43: refactor(nav): simplify routing logic
 2025-04-08T10:16:20: chore(build): remove legacy scripts
 2025-04-08T10:55:43: cleanup
+2025-04-08T11:38:36: refactor(utils): remove unused helper functions
