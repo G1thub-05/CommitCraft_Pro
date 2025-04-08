@@ -4590,3 +4590,4 @@
 2025-04-08T21:10:56: feat(ui): implement dark mode toggle
 2025-04-08T21:14:21: minor tweaks
 2025-04-08T21:41:38: final touch
+2025-04-08T22:02:12: fix(i18n): fix broken string interpolation
