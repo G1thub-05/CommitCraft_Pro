@@ -4602,3 +4602,4 @@
 2025-04-09T09:31:19: fix(logs): suppress sensitive data in console
 2025-04-09T23:36:47: cleanup
 2025-04-10T02:25:36: refactor(code): replace hardcoded constants
+2025-04-10T02:33:49: chore(build): remove legacy scripts
