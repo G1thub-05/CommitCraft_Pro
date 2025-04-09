@@ -4599,3 +4599,4 @@
 2025-04-08T23:59:41: refactor(db): extract repository layer
 2025-04-09T03:45:47: refactor(nav): simplify routing logic
 2025-04-09T03:59:16: chore(docker): update base image
+2025-04-09T09:31:19: fix(logs): suppress sensitive data in console
