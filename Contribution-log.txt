@@ -4625,3 +4625,4 @@
 2025-04-10T16:31:45: chore(docker): update base image
 2025-04-10T16:34:22: oops
 2025-04-10T17:11:10: perf(db): add index to email column
+2025-04-10T19:06:36: refactor(model): optimize data structures
