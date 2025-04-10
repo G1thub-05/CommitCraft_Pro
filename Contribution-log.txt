@@ -4617,3 +4617,4 @@
 2025-04-10T11:14:44: fix(ui): fix overflow issue on mobile
 2025-04-10T11:58:12: refactor(utils): remove unused helper functions
 2025-04-10T13:35:13: fix(auth): resolve race condition in token refresh
+2025-04-10T13:58:04: docs(config): document environment configuration
