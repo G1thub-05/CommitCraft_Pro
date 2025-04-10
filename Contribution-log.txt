@@ -4634,3 +4634,4 @@
 2025-04-10T23:42:05: fix(route): fix redirect loop after login
 2025-04-11T00:09:35: feat(profile): allow users to upload avatar
 2025-04-11T01:12:22: refactor(utils): remove unused helper functions
+2025-04-11T01:29:30: refactor(service): improve dependency injection
