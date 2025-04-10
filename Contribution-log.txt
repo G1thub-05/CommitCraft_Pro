@@ -4624,3 +4624,4 @@
 2025-04-10T15:19:23: fix(forms): fix submit button disabled state
 2025-04-10T16:31:45: chore(docker): update base image
 2025-04-10T16:34:22: oops
+2025-04-10T17:11:10: perf(db): add index to email column
