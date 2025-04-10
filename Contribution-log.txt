@@ -4615,3 +4615,4 @@
 2025-04-10T10:57:54: fix(db): prevent duplicate user insertion
 2025-04-10T11:03:44: bug hunting
 2025-04-10T11:14:44: fix(ui): fix overflow issue on mobile
+2025-04-10T11:58:12: refactor(utils): remove unused helper functions
