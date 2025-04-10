@@ -4620,3 +4620,4 @@
 2025-04-10T13:58:04: docs(config): document environment configuration
 2025-04-10T15:07:33: fix(auth): resolve race condition in token refresh
 2025-04-10T15:08:55: fix(i18n): fix broken string interpolation
+2025-04-10T15:12:11: docs(readme): add setup instructions
