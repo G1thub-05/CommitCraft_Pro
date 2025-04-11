@@ -4639,3 +4639,4 @@
 2025-04-11T04:55:38: oops
 2025-04-11T04:56:58: chore(deps): bump dependencies
 2025-04-11T05:08:36: fix(search): handle empty queries gracefully
+2025-04-11T05:35:25: docs(changelog): add release notes for v1.2.0
