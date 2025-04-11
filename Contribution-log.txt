@@ -4651,3 +4651,4 @@
 2025-04-11T09:53:02: refactor(css): migrate to CSS variables
 2025-04-11T09:58:27: chore(husky): add commit-msg linting
 2025-04-11T10:47:00: docs(config): document environment configuration
+2025-04-11T11:52:10: chore(config): update tailwind.config.js
