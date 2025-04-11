@@ -4670,3 +4670,4 @@
 2025-04-11T20:21:15: bug hunting
 2025-04-11T20:35:24: fix(route): fix redirect loop after login
 2025-04-11T20:53:53: fix(css): fix z-index conflict in header
+2025-04-11T21:37:22: feat(auth): add user registration endpoint
