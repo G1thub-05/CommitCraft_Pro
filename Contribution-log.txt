@@ -4663,3 +4663,4 @@
 2025-04-11T16:55:36: feat(profile): allow users to upload avatar
 2025-04-11T18:04:31: refactor(auth): move auth logic to middleware
 2025-04-11T18:16:06: just committing
+2025-04-11T18:34:34: polishing
