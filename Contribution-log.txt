@@ -4652,3 +4652,4 @@
 2025-04-11T09:58:27: chore(husky): add commit-msg linting
 2025-04-11T10:47:00: docs(config): document environment configuration
 2025-04-11T11:52:10: chore(config): update tailwind.config.js
+2025-04-11T12:13:12: refactor(ui): split large component into smaller ones
