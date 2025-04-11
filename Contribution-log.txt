@@ -4653,3 +4653,4 @@
 2025-04-11T10:47:00: docs(config): document environment configuration
 2025-04-11T11:52:10: chore(config): update tailwind.config.js
 2025-04-11T12:13:12: refactor(ui): split large component into smaller ones
+2025-04-11T12:24:37: refactor(auth): move auth logic to middleware
