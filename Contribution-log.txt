@@ -4661,3 +4661,4 @@
 2025-04-11T16:21:44: chore(lint): fix pre-commit hook errors
 2025-04-11T16:54:41: quick fix
 2025-04-11T16:55:36: feat(profile): allow users to upload avatar
+2025-04-11T18:04:31: refactor(auth): move auth logic to middleware
