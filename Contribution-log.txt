@@ -4664,3 +4664,4 @@
 2025-04-11T18:04:31: refactor(auth): move auth logic to middleware
 2025-04-11T18:16:06: just committing
 2025-04-11T18:34:34: polishing
+2025-04-11T18:51:23: chore(assets): remove unused icons
