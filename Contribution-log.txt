@@ -4723,3 +4723,4 @@
 2025-04-13T22:12:13: feat(api): add pagination to product list
 2025-04-13T22:24:06: perf(api): cache responses for public routes
 2025-04-13T23:00:51: perf(db): add index to email column
+2025-04-13T23:03:36: refactor(api): standardize error response format
