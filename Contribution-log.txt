@@ -4702,3 +4702,4 @@
 2025-04-13T10:24:34: fix(validation): allow special chars in username
 2025-04-13T10:29:52: more stuff
 2025-04-13T10:31:09: ez patch
+2025-04-13T10:58:20: fix(api): fix incorrect status code on 404
