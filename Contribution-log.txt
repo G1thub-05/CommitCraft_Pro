@@ -4699,3 +4699,4 @@
 2025-04-13T08:38:58: perf(code): optimize loops
 2025-04-13T08:57:33: chore(docker): update base image
 2025-04-13T10:18:36: oops
+2025-04-13T10:24:34: fix(validation): allow special chars in username
