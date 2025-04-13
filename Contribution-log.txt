@@ -4711,3 +4711,4 @@
 2025-04-13T15:03:11: feat(export): add CSV export for reports
 2025-04-13T17:05:54: chore(deps-dev): update jest to latest
 2025-04-13T17:30:53: chore(deps-dev): update jest to latest
+2025-04-13T17:45:24: refactor(model): optimize data structures
