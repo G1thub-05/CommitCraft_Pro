@@ -4733,3 +4733,4 @@
 2025-04-14T08:05:47: chore(build): remove legacy scripts
 2025-04-14T09:25:07: fix(search): handle empty queries gracefully
 2025-04-14T09:48:14: chore(deps-dev): update jest to latest
+2025-04-14T13:12:31: refactor(css): migrate to CSS variables
