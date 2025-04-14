@@ -4738,3 +4738,4 @@
 2025-04-14T13:42:49: fix(api): correct calculation error in tax module
 2025-04-14T20:48:52: fix(cart): resolve state mismatch
 2025-04-14T21:13:59: refactor(api): standardize error response format
+2025-04-14T21:46:07: perf(db): add index to email column
