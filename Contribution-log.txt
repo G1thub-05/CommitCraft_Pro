@@ -4740,3 +4740,4 @@
 2025-04-14T21:13:59: refactor(api): standardize error response format
 2025-04-14T21:46:07: perf(db): add index to email column
 2025-04-14T21:51:23: oops
+2025-04-15T06:13:44: refactor(nav): simplify routing logic
