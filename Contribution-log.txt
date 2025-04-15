@@ -4745,3 +4745,4 @@
 2025-04-16T02:42:49: refactor(nav): simplify routing logic
 2025-04-16T03:29:39: quick fix
 2025-04-16T04:02:31: just committing
+2025-04-16T04:05:53: refactor(auth): move auth logic to middleware
