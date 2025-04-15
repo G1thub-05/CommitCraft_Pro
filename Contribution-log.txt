@@ -4741,3 +4741,4 @@
 2025-04-14T21:46:07: perf(db): add index to email column
 2025-04-14T21:51:23: oops
 2025-04-15T06:13:44: refactor(nav): simplify routing logic
+2025-04-15T06:27:01: fix(forms): fix submit button disabled state
