@@ -4748,3 +4748,4 @@
 2025-04-16T04:05:53: refactor(auth): move auth logic to middleware
 2025-04-16T05:25:31: minor tweaks
 2025-04-16T05:33:05: perf(db): add index to email column
+2025-04-16T06:37:32: feat(email): integrate SendGrid
