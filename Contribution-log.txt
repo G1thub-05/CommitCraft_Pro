@@ -4756,3 +4756,4 @@
 2025-04-16T17:27:56: oops
 2025-04-16T21:15:11: chore(config): update tailwind.config.js
 2025-04-16T22:00:30: refactor(nav): simplify routing logic
+2025-04-16T22:31:23: docs(architecture): add component diagram
