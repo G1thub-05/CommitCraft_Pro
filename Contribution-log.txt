@@ -4750,3 +4750,4 @@
 2025-04-16T05:33:05: perf(db): add index to email column
 2025-04-16T06:37:32: feat(email): integrate SendGrid
 2025-04-16T07:13:08: chore(deps): bump dependencies
+2025-04-16T10:48:45: docs(architecture): add component diagram
