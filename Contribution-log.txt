@@ -4763,3 +4763,4 @@
 2025-04-17T11:26:01: fix(api): fix incorrect status code on 404
 2025-04-17T11:47:46: refactor(db): extract repository layer
 2025-04-17T17:47:02: docs(contrib): add contribution guidelines
+2025-04-17T17:47:18: refactor(utils): remove unused helper functions
