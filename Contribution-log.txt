@@ -4761,3 +4761,4 @@
 2025-04-17T06:27:11: perf(api): cache responses for public routes
 2025-04-17T07:00:51: perf(render): memoize expensive components
 2025-04-17T11:26:01: fix(api): fix incorrect status code on 404
+2025-04-17T11:47:46: refactor(db): extract repository layer
