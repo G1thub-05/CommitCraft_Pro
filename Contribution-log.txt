@@ -4777,3 +4777,4 @@
 2025-04-18T16:38:31: feat(profile): allow users to upload avatar
 2025-04-18T16:51:32: refactor(service): improve dependency injection
 2025-04-18T18:09:27: cleanup
+2025-04-19T00:55:17: docs(contrib): add contribution guidelines
