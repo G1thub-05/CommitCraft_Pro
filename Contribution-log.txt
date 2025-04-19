@@ -4780,3 +4780,4 @@
 2025-04-19T00:55:17: docs(contrib): add contribution guidelines
 2025-04-19T07:18:36: fix(api): fix incorrect status code on 404
 2025-04-19T11:31:01: chore(build): remove legacy scripts
+2025-04-19T14:45:06: perf(bundle): enable tree-shaking
