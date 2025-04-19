@@ -4781,3 +4781,4 @@
 2025-04-19T07:18:36: fix(api): fix incorrect status code on 404
 2025-04-19T11:31:01: chore(build): remove legacy scripts
 2025-04-19T14:45:06: perf(bundle): enable tree-shaking
+2025-04-19T15:11:43: fix(i18n): fix broken string interpolation
