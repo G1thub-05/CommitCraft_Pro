@@ -4783,3 +4783,4 @@
 2025-04-19T14:45:06: perf(bundle): enable tree-shaking
 2025-04-19T15:11:43: fix(i18n): fix broken string interpolation
 2025-04-19T15:54:37: feat(ui): implement dark mode toggle
+2025-04-19T18:57:42: refactor(service): improve dependency injection
