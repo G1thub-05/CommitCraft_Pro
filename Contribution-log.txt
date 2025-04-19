@@ -4778,3 +4778,4 @@
 2025-04-18T16:51:32: refactor(service): improve dependency injection
 2025-04-18T18:09:27: cleanup
 2025-04-19T00:55:17: docs(contrib): add contribution guidelines
+2025-04-19T07:18:36: fix(api): fix incorrect status code on 404
