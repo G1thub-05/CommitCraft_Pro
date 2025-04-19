@@ -4785,3 +4785,4 @@
 2025-04-19T15:54:37: feat(ui): implement dark mode toggle
 2025-04-19T18:57:42: refactor(service): improve dependency injection
 2025-04-19T19:30:13: chore(ci): update build pipeline configuration
+2025-04-19T19:42:45: docs(config): document environment configuration
