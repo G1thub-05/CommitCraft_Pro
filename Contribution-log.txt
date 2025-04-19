@@ -4782,3 +4782,4 @@
 2025-04-19T11:31:01: chore(build): remove legacy scripts
 2025-04-19T14:45:06: perf(bundle): enable tree-shaking
 2025-04-19T15:11:43: fix(i18n): fix broken string interpolation
+2025-04-19T15:54:37: feat(ui): implement dark mode toggle
