@@ -4795,3 +4795,4 @@
 2025-04-20T18:01:21: chore(lint): fix pre-commit hook errors
 2025-04-20T18:18:13: perf(assets): compress static images
 2025-04-20T19:36:37: refactor(db): extract repository layer
+2025-04-20T20:54:55: docs(api): document user endpoints
