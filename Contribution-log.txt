@@ -4794,3 +4794,4 @@
 2025-04-20T16:09:16: feat(api): add pagination to product list
 2025-04-20T18:01:21: chore(lint): fix pre-commit hook errors
 2025-04-20T18:18:13: perf(assets): compress static images
+2025-04-20T19:36:37: refactor(db): extract repository layer
