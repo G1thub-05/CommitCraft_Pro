@@ -4825,3 +4825,4 @@
 2025-04-21T20:39:23: refactor(nav): simplify routing logic
 2025-04-21T20:54:15: docs(setup): clarify local environment variables
 2025-04-21T22:13:09: refactor(ui): split large component into smaller ones
+2025-04-21T22:57:31: fix(ui): fix overflow issue on mobile
