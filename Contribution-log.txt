@@ -4805,3 +4805,4 @@
 2025-04-21T03:50:33: feat(export): add CSV export for reports
 2025-04-21T04:11:05: wip
 2025-04-21T05:44:00: feat(email): integrate SendGrid
+2025-04-21T05:49:53: perf(api): cache responses for public routes
