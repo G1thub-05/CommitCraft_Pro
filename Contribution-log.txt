@@ -4819,3 +4819,4 @@
 2025-04-21T11:28:02: perf(render): memoize expensive components
 2025-04-21T14:11:57: fix(db): prevent duplicate user insertion
 2025-04-21T14:58:26: updates
+2025-04-21T16:24:29: fix(validation): allow special chars in username
