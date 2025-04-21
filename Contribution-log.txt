@@ -4823,3 +4823,4 @@
 2025-04-21T17:57:37: fix(cart): resolve state mismatch
 2025-04-21T20:33:18: chore(docker): update base image
 2025-04-21T20:39:23: refactor(nav): simplify routing logic
+2025-04-21T20:54:15: docs(setup): clarify local environment variables
