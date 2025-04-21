@@ -4824,3 +4824,4 @@
 2025-04-21T20:33:18: chore(docker): update base image
 2025-04-21T20:39:23: refactor(nav): simplify routing logic
 2025-04-21T20:54:15: docs(setup): clarify local environment variables
+2025-04-21T22:13:09: refactor(ui): split large component into smaller ones
