@@ -4830,3 +4830,4 @@
 2025-04-22T05:00:33: refactor(service): improve dependency injection
 2025-04-22T06:01:49: fix(route): fix redirect loop after login
 2025-04-22T07:19:02: polishing
+2025-04-22T09:10:22: refactor(nav): simplify routing logic
