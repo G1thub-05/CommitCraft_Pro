@@ -4848,3 +4848,4 @@
 2025-04-24T08:00:59: chore(deps): bump dependencies
 2025-04-24T09:47:24: fix(cart): resolve state mismatch
 2025-04-24T11:15:52: fix(logs): suppress sensitive data in console
+2025-04-24T14:25:16: refactor(code): replace hardcoded constants
