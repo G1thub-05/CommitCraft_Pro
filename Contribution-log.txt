@@ -4860,3 +4860,4 @@
 2025-04-25T15:12:37: cleanup
 2025-04-25T15:45:33: perf(ui): lazy load images
 2025-04-25T15:52:05: feat(api): add support for OAuth2 login
+2025-04-25T16:08:32: perf(network): enable gzip compression
