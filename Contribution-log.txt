@@ -4854,3 +4854,4 @@
 2025-04-25T03:07:32: perf(ui): lazy load images
 2025-04-25T04:58:01: feat(export): add CSV export for reports
 2025-04-25T06:10:20: cleanup
+2025-04-25T08:46:27: refactor(api): standardize error response format
