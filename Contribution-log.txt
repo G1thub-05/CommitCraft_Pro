@@ -4858,3 +4858,4 @@
 2025-04-25T11:06:09: just committing
 2025-04-25T12:42:55: refactor(api): standardize error response format
 2025-04-25T15:12:37: cleanup
+2025-04-25T15:45:33: perf(ui): lazy load images
