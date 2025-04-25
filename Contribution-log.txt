@@ -4862,3 +4862,4 @@
 2025-04-25T15:52:05: feat(api): add support for OAuth2 login
 2025-04-25T16:08:32: perf(network): enable gzip compression
 2025-04-25T16:54:08: feat(api): add support for OAuth2 login
+2025-04-25T17:48:51: refactor(service): improve dependency injection
