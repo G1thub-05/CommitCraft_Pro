@@ -4879,3 +4879,4 @@
 2025-04-27T17:11:13: docs(license): update copyright year
 2025-04-27T22:44:09: chore(git): update .gitignore
 2025-04-28T01:53:42: docs(changelog): add release notes for v1.2.0
+2025-04-28T02:29:38: docs(contrib): add contribution guidelines
