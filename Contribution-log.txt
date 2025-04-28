@@ -4885,3 +4885,4 @@
 2025-04-28T06:32:20: perf(ui): lazy load images
 2025-04-28T07:51:04: final touch
 2025-04-28T08:46:28: refactor(service): improve dependency injection
+2025-04-28T14:55:05: refactor(css): migrate to CSS variables
