@@ -4900,3 +4900,4 @@
 2025-04-29T05:11:42: minor tweaks
 2025-04-29T05:59:54: feat(api): add pagination to product list
 2025-04-29T06:40:41: feat(dashboard): add activity summary widget
+2025-04-29T07:12:48: docs(setup): clarify local environment variables
