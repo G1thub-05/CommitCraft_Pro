@@ -4914,3 +4914,4 @@
 2025-04-29T12:30:02: refactor(auth): move auth logic to middleware
 2025-04-29T12:37:51: feat(filter): add price range filter
 2025-04-29T13:16:06: fix(api): fix incorrect status code on 404
+2025-04-29T13:23:22: feat(notifications): add push notification support
