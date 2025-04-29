@@ -4910,3 +4910,4 @@
 2025-04-29T09:23:38: ez patch
 2025-04-29T09:47:21: perf(network): enable gzip compression
 2025-04-29T10:10:52: fix(validation): allow special chars in username
+2025-04-29T10:51:05: feat(auth): add user registration endpoint
