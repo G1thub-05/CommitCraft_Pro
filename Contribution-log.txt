@@ -4902,3 +4902,4 @@
 2025-04-29T06:40:41: feat(dashboard): add activity summary widget
 2025-04-29T07:12:48: docs(setup): clarify local environment variables
 2025-04-29T07:30:48: fix(validation): allow special chars in username
+2025-04-29T07:46:23: perf(render): memoize expensive components
