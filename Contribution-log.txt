@@ -4905,3 +4905,4 @@
 2025-04-29T07:46:23: perf(render): memoize expensive components
 2025-04-29T07:47:49: more stuff
 2025-04-29T08:05:44: docs(license): update copyright year
+2025-04-29T08:16:37: chore(husky): add commit-msg linting
