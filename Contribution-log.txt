@@ -4937,3 +4937,4 @@
 2025-04-30T11:24:10: fix(i18n): fix broken string interpolation
 2025-04-30T12:55:27: docs(license): update copyright year
 2025-04-30T16:20:35: polishing
+2025-04-30T18:10:07: feat(profile): allow users to upload avatar
