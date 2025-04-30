@@ -4938,3 +4938,4 @@
 2025-04-30T12:55:27: docs(license): update copyright year
 2025-04-30T16:20:35: polishing
 2025-04-30T18:10:07: feat(profile): allow users to upload avatar
+2025-04-30T21:36:29: feat(email): integrate SendGrid
