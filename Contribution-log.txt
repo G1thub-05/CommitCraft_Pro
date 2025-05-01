@@ -4941,3 +4941,4 @@
 2025-04-30T21:36:29: feat(email): integrate SendGrid
 2025-05-01T06:59:50: perf(query): reduce database fetch operations
 2025-05-01T17:30:56: chore(assets): remove unused icons
+2025-05-01T20:29:32: docs(setup): clarify local environment variables
