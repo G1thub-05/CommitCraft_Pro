@@ -4948,3 +4948,4 @@
 2025-05-02T16:15:47: chore(lint): fix pre-commit hook errors
 2025-05-02T22:44:59: just committing
 2025-05-03T00:09:55: refactor(nav): simplify routing logic
+2025-05-03T00:53:15: refactor(db): extract repository layer
