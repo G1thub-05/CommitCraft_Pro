@@ -4967,3 +4967,4 @@
 2025-05-03T08:53:12: fix(deps): update vulnerable library version
 2025-05-03T08:56:15: perf(deps): replace heavy library with lightweight
 2025-05-03T09:25:09: chore(lint): fix pre-commit hook errors
+2025-05-03T09:49:58: fix(ui): fix overflow issue on mobile
