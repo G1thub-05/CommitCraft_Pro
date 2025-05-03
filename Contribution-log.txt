@@ -4990,3 +4990,4 @@
 2025-05-03T22:45:18: feat(profile): allow users to upload avatar
 2025-05-03T22:48:03: chore(git): update .gitignore
 2025-05-03T22:54:38: refactor(service): improve dependency injection
+2025-05-03T22:56:34: refactor(nav): simplify routing logic
