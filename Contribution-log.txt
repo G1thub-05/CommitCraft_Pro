@@ -4985,3 +4985,4 @@
 2025-05-03T18:46:18: refactor(css): migrate to CSS variables
 2025-05-03T19:08:25: feat(filter): add price range filter
 2025-05-03T20:17:50: docs(style): fix typos in README
+2025-05-03T20:51:52: perf(render): memoize expensive components
