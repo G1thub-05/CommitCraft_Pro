@@ -4977,3 +4977,4 @@
 2025-05-03T14:00:39: wip
 2025-05-03T14:04:47: feat(ui): implement dark mode toggle
 2025-05-03T15:40:20: refactor(nav): simplify routing logic
+2025-05-03T15:46:04: perf(db): add index to email column
