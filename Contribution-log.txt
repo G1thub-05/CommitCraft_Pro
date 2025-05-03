@@ -4962,3 +4962,4 @@
 2025-05-03T06:51:01: chore(deps): bump dependencies
 2025-05-03T06:57:26: fix(forms): fix submit button disabled state
 2025-05-03T07:02:55: docs(license): update copyright year
+2025-05-03T07:36:22: perf(bundle): enable tree-shaking
