@@ -4984,3 +4984,4 @@
 2025-05-03T17:58:16: final touch
 2025-05-03T18:46:18: refactor(css): migrate to CSS variables
 2025-05-03T19:08:25: feat(filter): add price range filter
+2025-05-03T20:17:50: docs(style): fix typos in README
