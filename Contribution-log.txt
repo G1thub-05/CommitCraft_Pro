@@ -4972,3 +4972,4 @@
 2025-05-03T10:10:47: docs(readme): add setup instructions
 2025-05-03T10:15:09: perf(db): add index to email column
 2025-05-03T12:52:17: bug hunting
+2025-05-03T13:05:29: feat(search): implement fuzzy search
