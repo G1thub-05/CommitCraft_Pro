@@ -4993,3 +4993,4 @@
 2025-05-03T22:56:34: refactor(nav): simplify routing logic
 2025-05-03T23:42:19: perf(ui): lazy load images
 2025-05-03T23:54:24: fix(auth): resolve race condition in token refresh
+2025-05-06T00:32:47: refactor(code): replace hardcoded constants
