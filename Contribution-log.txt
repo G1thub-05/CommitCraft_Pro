@@ -4996,3 +4996,4 @@
 2025-05-06T00:32:47: refactor(code): replace hardcoded constants
 2025-05-06T01:13:28: docs(license): update copyright year
 2025-05-06T02:17:24: chore(assets): remove unused icons
+2025-05-06T03:18:56: docs(architecture): add component diagram
