@@ -5016,3 +5016,4 @@
 2025-05-06T17:20:00: docs(changelog): add release notes for v1.2.0
 2025-05-06T17:22:45: docs(readme): add setup instructions
 2025-05-06T17:29:52: refactor(utils): remove unused helper functions
+2025-05-06T17:58:16: fix(auth): resolve race condition in token refresh
