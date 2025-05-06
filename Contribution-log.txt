@@ -5011,3 +5011,4 @@
 2025-05-06T14:33:30: fix(auth): resolve race condition in token refresh
 2025-05-06T14:37:22: fix(css): fix z-index conflict in header
 2025-05-06T15:03:46: fix(css): fix z-index conflict in header
+2025-05-06T15:12:40: fix(validation): allow special chars in username
