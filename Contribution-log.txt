@@ -5024,3 +5024,4 @@
 2025-05-06T21:02:03: refactor(auth): move auth logic to middleware
 2025-05-06T21:27:47: chore(deps-dev): update jest to latest
 2025-05-06T21:55:52: typo
+2025-05-06T22:29:33: docs(changelog): add release notes for v1.2.0
