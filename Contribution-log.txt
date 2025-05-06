@@ -5006,3 +5006,4 @@
 2025-05-06T12:00:35: perf(code): optimize loops
 2025-05-06T12:18:39: feat(email): integrate SendGrid
 2025-05-06T12:28:58: feat(dashboard): add activity summary widget
+2025-05-06T13:01:12: docs(changelog): add release notes for v1.2.0
