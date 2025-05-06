@@ -5008,3 +5008,4 @@
 2025-05-06T12:28:58: feat(dashboard): add activity summary widget
 2025-05-06T13:01:12: docs(changelog): add release notes for v1.2.0
 2025-05-06T14:13:46: docs(setup): clarify local environment variables
+2025-05-06T14:33:30: fix(auth): resolve race condition in token refresh
