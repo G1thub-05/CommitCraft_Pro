@@ -5028,3 +5028,4 @@
 2025-05-06T22:34:25: fix(ui): fix overflow issue on mobile
 2025-05-06T23:50:16: chore(git): update .gitignore
 2025-05-07T02:05:53: perf(bundle): enable tree-shaking
+2025-05-07T02:59:48: refactor(nav): simplify routing logic
