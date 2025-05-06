@@ -5000,3 +5000,4 @@
 2025-05-06T03:34:05: docs(config): document environment configuration
 2025-05-06T03:34:38: chore(ci): update build pipeline configuration
 2025-05-06T05:42:36: ez patch
+2025-05-06T05:45:59: docs(architecture): add component diagram
