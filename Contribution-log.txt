@@ -5026,3 +5026,4 @@
 2025-05-06T21:55:52: typo
 2025-05-06T22:29:33: docs(changelog): add release notes for v1.2.0
 2025-05-06T22:34:25: fix(ui): fix overflow issue on mobile
+2025-05-06T23:50:16: chore(git): update .gitignore
