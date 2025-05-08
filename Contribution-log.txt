@@ -5031,3 +5031,4 @@
 2025-05-07T02:59:48: refactor(nav): simplify routing logic
 2025-05-07T18:14:06: chore(ci): update build pipeline configuration
 2025-05-08T01:47:30: docs(readme): add setup instructions
+2025-05-08T06:16:32: fix(db): prevent duplicate user insertion
