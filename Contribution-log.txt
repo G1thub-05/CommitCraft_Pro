@@ -5035,3 +5035,4 @@
 2025-05-08T08:58:09: docs(changelog): add release notes for v1.2.0
 2025-05-08T13:36:17: updates
 2025-05-08T20:10:28: feat(ui): implement dark mode toggle
+2025-05-09T00:58:14: refactor(css): migrate to CSS variables
