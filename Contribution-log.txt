@@ -5053,3 +5053,4 @@
 2025-05-12T06:29:30: refactor(nav): simplify routing logic
 2025-05-12T07:18:27: fix(css): fix z-index conflict in header
 2025-05-12T13:25:49: docs(readme): add project badges
+2025-05-12T15:47:36: refactor(utils): remove unused helper functions
