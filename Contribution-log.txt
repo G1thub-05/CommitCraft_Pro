@@ -5050,3 +5050,4 @@
 2025-05-11T20:06:57: chore(docker): update base image
 2025-05-12T00:32:21: docs(readme): add project badges
 2025-05-12T00:49:17: feat(notifications): add push notification support
+2025-05-12T06:29:30: refactor(nav): simplify routing logic
