@@ -5066,3 +5066,4 @@
 2025-05-13T06:41:19: refactor(css): migrate to CSS variables
 2025-05-13T09:12:23: refactor(utils): remove unused helper functions
 2025-05-13T09:55:48: docs(style): fix typos in README
+2025-05-13T17:04:00: perf(bundle): enable tree-shaking
