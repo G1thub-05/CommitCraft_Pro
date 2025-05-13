@@ -5064,3 +5064,4 @@
 2025-05-13T06:08:20: chore(deps-dev): update jest to latest
 2025-05-13T06:31:02: oops
 2025-05-13T06:41:19: refactor(css): migrate to CSS variables
+2025-05-13T09:12:23: refactor(utils): remove unused helper functions
