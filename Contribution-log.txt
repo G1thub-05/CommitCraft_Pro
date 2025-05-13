@@ -5074,3 +5074,4 @@
 2025-05-14T01:59:05: fix(db): prevent duplicate user insertion
 2025-05-14T02:18:05: perf(code): optimize loops
 2025-05-14T02:19:32: feat(auth): add user registration endpoint
+2025-05-14T02:56:02: chore(build): remove legacy scripts
