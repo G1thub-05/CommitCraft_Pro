@@ -5120,3 +5120,4 @@
 2025-05-14T21:17:50: docs(readme): add project badges
 2025-05-14T21:28:31: docs(setup): clarify local environment variables
 2025-05-14T21:36:06: chore(lint): fix pre-commit hook errors
+2025-05-14T21:57:28: perf(deps): replace heavy library with lightweight
