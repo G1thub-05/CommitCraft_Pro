@@ -5108,3 +5108,4 @@
 2025-05-14T17:07:34: docs(license): update copyright year
 2025-05-14T17:11:07: fix(route): fix redirect loop after login
 2025-05-14T17:46:14: fix(css): fix z-index conflict in header
+2025-05-14T17:58:24: refactor(css): migrate to CSS variables
