@@ -5113,3 +5113,4 @@
 2025-05-14T18:33:01: feat(filter): add price range filter
 2025-05-14T19:09:38: feat(map): integrate Google Maps API
 2025-05-14T19:52:30: refactor(ui): split large component into smaller ones
+2025-05-14T20:24:17: fix(search): handle empty queries gracefully
