@@ -5096,3 +5096,4 @@
 2025-05-14T12:49:00: minor tweaks
 2025-05-14T13:03:55: fix(forms): fix submit button disabled state
 2025-05-14T14:07:39: chore(ci): update build pipeline configuration
+2025-05-14T14:14:43: feat(api): add pagination to product list
