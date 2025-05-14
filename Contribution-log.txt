@@ -5088,3 +5088,4 @@
 2025-05-14T09:20:56: ez patch
 2025-05-14T09:33:58: perf(bundle): enable tree-shaking
 2025-05-14T09:40:13: chore(ci): update build pipeline configuration
+2025-05-14T09:42:40: chore(build): remove legacy scripts
