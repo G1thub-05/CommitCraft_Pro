@@ -5086,3 +5086,4 @@
 2025-05-14T08:45:45: more stuff
 2025-05-14T08:55:30: bug hunting
 2025-05-14T09:20:56: ez patch
+2025-05-14T09:33:58: perf(bundle): enable tree-shaking
