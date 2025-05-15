@@ -5131,3 +5131,4 @@
 2025-05-15T10:32:46: fix(route): fix redirect loop after login
 2025-05-15T17:16:01: refactor(css): migrate to CSS variables
 2025-05-15T19:02:20: cleanup
+2025-05-15T19:16:18: chore(config): update tailwind.config.js
