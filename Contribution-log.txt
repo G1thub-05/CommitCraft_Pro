@@ -5140,3 +5140,4 @@
 2025-05-16T05:55:48: refactor(service): improve dependency injection
 2025-05-16T09:54:37: feat(cart): add 'save for later' functionality
 2025-05-16T12:28:24: feat(export): add CSV export for reports
+2025-05-16T13:05:00: perf(db): add index to email column
