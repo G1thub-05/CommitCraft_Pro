@@ -5150,3 +5150,4 @@
 2025-05-18T00:15:26: chore(ci): update build pipeline configuration
 2025-05-18T00:52:20: perf(deps): replace heavy library with lightweight
 2025-05-18T01:41:10: fix(api): correct calculation error in tax module
+2025-05-18T01:45:50: chore(husky): add commit-msg linting
