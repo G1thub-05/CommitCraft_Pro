@@ -5160,3 +5160,4 @@
 2025-05-18T05:58:57: refactor(utils): remove unused helper functions
 2025-05-18T06:09:54: perf(assets): compress static images
 2025-05-18T07:46:47: typo
+2025-05-18T08:11:59: chore(build): remove legacy scripts
