@@ -5173,3 +5173,4 @@
 2025-05-18T12:01:38: fix(i18n): fix broken string interpolation
 2025-05-18T12:50:49: just committing
 2025-05-18T13:07:35: typo
+2025-05-18T13:22:57: refactor(css): migrate to CSS variables
