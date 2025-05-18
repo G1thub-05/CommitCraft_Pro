@@ -5188,3 +5188,4 @@
 2025-05-18T19:25:46: final touch
 2025-05-18T20:34:03: perf(db): add index to email column
 2025-05-18T21:07:13: fix(css): fix z-index conflict in header
+2025-05-18T21:45:01: fix(db): prevent duplicate user insertion
