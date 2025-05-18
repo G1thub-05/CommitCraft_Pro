@@ -5158,3 +5158,4 @@
 2025-05-18T05:36:51: refactor(db): extract repository layer
 2025-05-18T05:44:56: docs(setup): clarify local environment variables
 2025-05-18T05:58:57: refactor(utils): remove unused helper functions
+2025-05-18T06:09:54: perf(assets): compress static images
