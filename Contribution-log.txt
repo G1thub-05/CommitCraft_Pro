@@ -5178,3 +5178,4 @@
 2025-05-18T14:59:07: refactor(model): optimize data structures
 2025-05-18T15:32:43: just committing
 2025-05-18T16:02:43: feat(search): implement fuzzy search
+2025-05-18T16:24:38: fix(ui): fix overflow issue on mobile
