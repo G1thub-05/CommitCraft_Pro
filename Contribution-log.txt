@@ -5193,3 +5193,4 @@
 2025-05-18T22:36:46: ez patch
 2025-05-18T23:07:09: chore(lint): fix pre-commit hook errors
 2025-05-18T23:18:36: chore(assets): remove unused icons
+2025-05-18T23:40:55: fix(search): handle empty queries gracefully
