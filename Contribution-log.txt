@@ -5170,3 +5170,4 @@
 2025-05-18T10:36:46: fix(cart): resolve state mismatch
 2025-05-18T10:56:43: feat(api): add pagination to product list
 2025-05-18T11:48:26: chore(git): update .gitignore
+2025-05-18T12:01:38: fix(i18n): fix broken string interpolation
