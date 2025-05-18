@@ -5156,3 +5156,4 @@
 2025-05-18T03:09:42: feat(settings): add password strength meter
 2025-05-18T05:11:11: quick fix
 2025-05-18T05:36:51: refactor(db): extract repository layer
+2025-05-18T05:44:56: docs(setup): clarify local environment variables
