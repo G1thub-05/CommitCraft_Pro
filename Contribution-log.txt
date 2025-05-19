@@ -5198,3 +5198,4 @@
 2025-05-19T07:55:10: perf(api): cache responses for public routes
 2025-05-19T10:50:11: feat(email): integrate SendGrid
 2025-05-19T13:36:34: perf(api): cache responses for public routes
+2025-05-20T02:02:45: fix(api): fix incorrect status code on 404
