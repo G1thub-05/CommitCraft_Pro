@@ -5195,3 +5195,4 @@
 2025-05-18T23:18:36: chore(assets): remove unused icons
 2025-05-18T23:40:55: fix(search): handle empty queries gracefully
 2025-05-19T06:44:16: refactor(service): improve dependency injection
+2025-05-19T07:55:10: perf(api): cache responses for public routes
