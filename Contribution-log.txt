@@ -5203,3 +5203,4 @@
 2025-05-21T02:31:29: minor tweaks
 2025-05-21T03:20:00: typo
 2025-05-21T03:58:41: docs(contrib): add contribution guidelines
+2025-05-21T04:49:21: docs(architecture): add component diagram
