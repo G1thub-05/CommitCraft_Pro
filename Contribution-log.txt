@@ -5218,3 +5218,4 @@
 2025-05-22T00:36:18: perf(bundle): enable tree-shaking
 2025-05-22T00:54:02: perf(network): enable gzip compression
 2025-05-22T01:31:26: cleanup
+2025-05-22T02:30:16: fix(api): fix incorrect status code on 404
