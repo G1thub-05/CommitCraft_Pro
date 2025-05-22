@@ -5233,3 +5233,4 @@
 2025-05-22T07:47:29: feat(cart): add 'save for later' functionality
 2025-05-22T08:00:10: feat(ui): implement dark mode toggle
 2025-05-22T08:21:11: docs(readme): add setup instructions
+2025-05-22T08:41:03: perf(api): cache responses for public routes
