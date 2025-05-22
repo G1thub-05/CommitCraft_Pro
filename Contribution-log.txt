@@ -5251,3 +5251,4 @@
 2025-05-22T23:33:33: wip
 2025-05-23T02:31:07: refactor(code): replace hardcoded constants
 2025-05-23T03:48:21: refactor(ui): split large component into smaller ones
+2025-05-23T04:43:43: docs(changelog): add release notes for v1.2.0
