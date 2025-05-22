@@ -5245,3 +5245,4 @@
 2025-05-22T19:42:27: ez patch
 2025-05-22T19:47:45: more stuff
 2025-05-22T20:13:17: bug hunting
+2025-05-22T21:46:53: refactor(nav): simplify routing logic
