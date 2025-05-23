@@ -5265,3 +5265,4 @@
 2025-05-24T01:17:01: fix(deps): update vulnerable library version
 2025-05-24T01:33:22: chore(build): remove legacy scripts
 2025-05-24T01:41:48: feat(api): add pagination to product list
+2025-05-24T01:46:16: feat(api): add support for OAuth2 login
