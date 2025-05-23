@@ -5268,3 +5268,4 @@
 2025-05-24T01:46:16: feat(api): add support for OAuth2 login
 2025-05-24T01:48:33: feat(auth): add user registration endpoint
 2025-05-24T01:54:14: typo
+2025-05-24T02:09:36: feat(notifications): add push notification support
