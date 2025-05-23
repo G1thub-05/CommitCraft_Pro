@@ -5254,3 +5254,4 @@
 2025-05-23T04:43:43: docs(changelog): add release notes for v1.2.0
 2025-05-23T05:40:54: refactor(service): improve dependency injection
 2025-05-23T08:10:44: docs(contrib): add contribution guidelines
+2025-05-23T11:37:34: minor tweaks
