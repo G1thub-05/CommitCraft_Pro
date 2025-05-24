@@ -5305,3 +5305,4 @@
 2025-05-24T17:17:16: perf(db): add index to email column
 2025-05-24T17:18:21: perf(api): cache responses for public routes
 2025-05-24T17:45:17: docs(license): update copyright year
+2025-05-24T18:44:09: docs(readme): add project badges
