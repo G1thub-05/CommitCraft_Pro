@@ -5311,3 +5311,4 @@
 2025-05-24T20:22:56: fix(route): fix redirect loop after login
 2025-05-24T21:23:49: wip
 2025-05-24T22:33:36: refactor(db): extract repository layer
+2025-05-24T23:10:09: feat(api): add support for OAuth2 login
