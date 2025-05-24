@@ -5294,3 +5294,4 @@
 2025-05-24T13:21:48: refactor(model): optimize data structures
 2025-05-24T13:28:01: typo
 2025-05-24T14:02:29: refactor(db): extract repository layer
+2025-05-24T14:15:56: docs(setup): clarify local environment variables
