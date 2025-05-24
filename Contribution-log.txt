@@ -5316,3 +5316,4 @@
 2025-05-24T23:25:54: minor tweaks
 2025-05-25T00:59:57: feat(filter): add price range filter
 2025-05-25T01:49:31: typo
+2025-05-25T01:54:44: docs(readme): add project badges
