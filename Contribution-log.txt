@@ -5300,3 +5300,4 @@
 2025-05-24T16:11:39: refactor(auth): move auth logic to middleware
 2025-05-24T16:14:25: wip
 2025-05-24T16:24:21: perf(bundle): enable tree-shaking
+2025-05-24T16:26:47: refactor(code): replace hardcoded constants
