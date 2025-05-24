@@ -5303,3 +5303,4 @@
 2025-05-24T16:26:47: refactor(code): replace hardcoded constants
 2025-05-24T16:45:29: wip
 2025-05-24T17:17:16: perf(db): add index to email column
+2025-05-24T17:18:21: perf(api): cache responses for public routes
