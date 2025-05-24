@@ -5281,3 +5281,4 @@
 2025-05-24T07:18:01: docs(license): update copyright year
 2025-05-24T07:31:14: more stuff
 2025-05-24T07:58:56: docs(setup): clarify local environment variables
+2025-05-24T08:31:08: fix(css): fix z-index conflict in header
