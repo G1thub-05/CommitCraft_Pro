@@ -5302,3 +5302,4 @@
 2025-05-24T16:24:21: perf(bundle): enable tree-shaking
 2025-05-24T16:26:47: refactor(code): replace hardcoded constants
 2025-05-24T16:45:29: wip
+2025-05-24T17:17:16: perf(db): add index to email column
