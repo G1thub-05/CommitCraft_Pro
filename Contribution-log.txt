@@ -5314,3 +5314,4 @@
 2025-05-24T23:10:09: feat(api): add support for OAuth2 login
 2025-05-24T23:19:07: perf(deps): replace heavy library with lightweight
 2025-05-24T23:25:54: minor tweaks
+2025-05-25T00:59:57: feat(filter): add price range filter
