@@ -5289,3 +5289,4 @@
 2025-05-24T11:19:54: refactor(api): standardize error response format
 2025-05-24T11:21:57: refactor(ui): split large component into smaller ones
 2025-05-24T12:12:54: chore(build): remove legacy scripts
+2025-05-24T12:18:23: fix(ui): fix overflow issue on mobile
