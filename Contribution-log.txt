@@ -5325,3 +5325,4 @@
 2025-05-25T17:36:35: feat(cart): add 'save for later' functionality
 2025-05-25T18:26:02: bug hunting
 2025-05-26T00:23:37: refactor(nav): simplify routing logic
+2025-05-26T03:47:05: refactor(css): migrate to CSS variables
