@@ -5322,3 +5322,4 @@
 2025-05-25T16:12:38: fix(forms): fix submit button disabled state
 2025-05-25T16:27:42: bug hunting
 2025-05-25T17:33:48: chore(config): update tailwind.config.js
+2025-05-25T17:36:35: feat(cart): add 'save for later' functionality
