@@ -5320,3 +5320,4 @@
 2025-05-25T08:32:14: wip
 2025-05-25T14:02:29: fix(db): prevent duplicate user insertion
 2025-05-25T16:12:38: fix(forms): fix submit button disabled state
+2025-05-25T16:27:42: bug hunting
