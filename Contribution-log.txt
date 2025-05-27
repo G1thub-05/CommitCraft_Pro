@@ -5374,3 +5374,4 @@
 2025-05-27T18:25:37: chore(git): update .gitignore
 2025-05-27T18:50:46: polishing
 2025-05-27T19:06:54: docs(style): fix typos in README
+2025-05-27T19:26:17: perf(api): cache responses for public routes
