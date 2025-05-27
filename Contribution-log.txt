@@ -5376,3 +5376,4 @@
 2025-05-27T19:06:54: docs(style): fix typos in README
 2025-05-27T19:26:17: perf(api): cache responses for public routes
 2025-05-27T19:45:43: perf(bundle): enable tree-shaking
+2025-05-27T19:47:25: docs(readme): add setup instructions
