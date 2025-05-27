@@ -5354,3 +5354,4 @@
 2025-05-27T08:51:12: refactor(code): replace hardcoded constants
 2025-05-27T09:43:20: chore(ci): update build pipeline configuration
 2025-05-27T09:54:02: docs(setup): clarify local environment variables
+2025-05-27T10:27:42: perf(db): add index to email column
