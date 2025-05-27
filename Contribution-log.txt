@@ -5360,3 +5360,4 @@
 2025-05-27T12:03:28: fix(api): fix incorrect status code on 404
 2025-05-27T12:30:13: perf(api): cache responses for public routes
 2025-05-27T13:04:44: chore(ci): update build pipeline configuration
+2025-05-27T13:15:03: chore(config): update tailwind.config.js
