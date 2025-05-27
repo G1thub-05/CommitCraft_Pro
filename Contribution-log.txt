@@ -5378,3 +5378,4 @@
 2025-05-27T19:45:43: perf(bundle): enable tree-shaking
 2025-05-27T19:47:25: docs(readme): add setup instructions
 2025-05-27T19:48:23: refactor(code): replace hardcoded constants
+2025-05-27T19:53:22: refactor(service): improve dependency injection
