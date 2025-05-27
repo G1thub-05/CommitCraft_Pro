@@ -5381,3 +5381,4 @@
 2025-05-27T19:53:22: refactor(service): improve dependency injection
 2025-05-27T19:55:04: feat(api): add support for OAuth2 login
 2025-05-27T20:15:44: chore(build): remove legacy scripts
+2025-05-27T20:36:04: refactor(code): replace hardcoded constants
