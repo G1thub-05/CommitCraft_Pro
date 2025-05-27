@@ -5383,3 +5383,4 @@
 2025-05-27T20:15:44: chore(build): remove legacy scripts
 2025-05-27T20:36:04: refactor(code): replace hardcoded constants
 2025-05-27T20:44:49: feat(auth): add user registration endpoint
+2025-05-27T21:41:08: chore(build): remove legacy scripts
