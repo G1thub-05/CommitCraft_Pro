@@ -5347,3 +5347,4 @@
 2025-05-27T04:51:28: fix(css): fix z-index conflict in header
 2025-05-27T05:25:34: perf(render): memoize expensive components
 2025-05-27T06:41:53: perf(network): enable gzip compression
+2025-05-27T07:20:20: feat(filter): add price range filter
