@@ -5358,3 +5358,4 @@
 2025-05-27T10:42:12: cleanup
 2025-05-27T11:39:49: feat(chat): implement real-time message delivery
 2025-05-27T12:03:28: fix(api): fix incorrect status code on 404
+2025-05-27T12:30:13: perf(api): cache responses for public routes
