@@ -5386,3 +5386,4 @@
 2025-05-27T21:41:08: chore(build): remove legacy scripts
 2025-05-27T23:03:05: feat(ui): implement dark mode toggle
 2025-05-27T23:07:15: final touch
+2025-05-27T23:28:03: perf(api): cache responses for public routes
