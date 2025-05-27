@@ -5380,3 +5380,4 @@
 2025-05-27T19:48:23: refactor(code): replace hardcoded constants
 2025-05-27T19:53:22: refactor(service): improve dependency injection
 2025-05-27T19:55:04: feat(api): add support for OAuth2 login
+2025-05-27T20:15:44: chore(build): remove legacy scripts
