@@ -5371,3 +5371,4 @@
 2025-05-27T17:00:45: fix(auth): resolve race condition in token refresh
 2025-05-27T17:14:42: more stuff
 2025-05-27T17:28:14: fix(logs): suppress sensitive data in console
+2025-05-27T18:25:37: chore(git): update .gitignore
