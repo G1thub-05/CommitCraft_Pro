@@ -5352,3 +5352,4 @@
 2025-05-27T08:27:46: more stuff
 2025-05-27T08:41:06: fix(api): correct calculation error in tax module
 2025-05-27T08:51:12: refactor(code): replace hardcoded constants
+2025-05-27T09:43:20: chore(ci): update build pipeline configuration
