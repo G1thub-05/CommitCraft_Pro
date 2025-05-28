@@ -5410,3 +5410,4 @@
 2025-05-29T04:34:15: fix(route): fix redirect loop after login
 2025-05-29T04:54:10: just committing
 2025-05-29T04:54:55: refactor(db): extract repository layer
+2025-05-29T05:01:11: refactor(auth): move auth logic to middleware
