@@ -5397,3 +5397,4 @@
 2025-05-28T19:25:17: perf(deps): replace heavy library with lightweight
 2025-05-28T19:48:39: polishing
 2025-05-28T20:19:49: refactor(db): extract repository layer
+2025-05-28T20:44:27: refactor(api): standardize error response format
