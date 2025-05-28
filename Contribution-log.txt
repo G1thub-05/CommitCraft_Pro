@@ -5399,3 +5399,4 @@
 2025-05-28T20:19:49: refactor(db): extract repository layer
 2025-05-28T20:44:27: refactor(api): standardize error response format
 2025-05-28T21:56:55: final touch
+2025-05-28T22:00:50: refactor(service): improve dependency injection
