@@ -5441,3 +5441,4 @@
 2025-05-29T18:06:20: fix(logs): suppress sensitive data in console
 2025-05-29T18:48:28: ez patch
 2025-05-29T19:49:15: perf(bundle): enable tree-shaking
+2025-05-29T20:46:10: perf(db): add index to email column
