@@ -5431,3 +5431,4 @@
 2025-05-29T14:00:29: polishing
 2025-05-29T14:01:21: refactor(api): standardize error response format
 2025-05-29T15:56:32: chore(ci): update build pipeline configuration
+2025-05-29T16:09:11: refactor(ui): split large component into smaller ones
