@@ -5448,3 +5448,4 @@
 2025-05-29T22:32:53: perf(ui): lazy load images
 2025-05-29T22:45:45: perf(db): add index to email column
 2025-05-29T22:55:11: perf(db): add index to email column
+2025-05-29T23:15:25: perf(network): enable gzip compression
