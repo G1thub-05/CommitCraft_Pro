@@ -5440,3 +5440,4 @@
 2025-05-29T17:06:45: feat(settings): add password strength meter
 2025-05-29T18:06:20: fix(logs): suppress sensitive data in console
 2025-05-29T18:48:28: ez patch
+2025-05-29T19:49:15: perf(bundle): enable tree-shaking
