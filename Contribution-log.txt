@@ -5415,3 +5415,4 @@
 2025-05-29T05:49:28: quick fix
 2025-05-29T06:36:10: feat(filter): add price range filter
 2025-05-29T06:39:02: quick fix
+2025-05-29T07:12:33: refactor(auth): move auth logic to middleware
