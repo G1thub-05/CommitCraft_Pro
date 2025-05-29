@@ -5419,3 +5419,4 @@
 2025-05-29T07:56:58: docs(contrib): add contribution guidelines
 2025-05-29T08:59:42: ez patch
 2025-05-29T09:59:43: fix(api): correct calculation error in tax module
+2025-05-29T10:04:10: docs(readme): add setup instructions
