@@ -5430,3 +5430,4 @@
 2025-05-29T13:39:48: docs(license): update copyright year
 2025-05-29T14:00:29: polishing
 2025-05-29T14:01:21: refactor(api): standardize error response format
+2025-05-29T15:56:32: chore(ci): update build pipeline configuration
