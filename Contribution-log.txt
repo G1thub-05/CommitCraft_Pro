@@ -5458,3 +5458,4 @@
 2025-05-31T03:38:49: refactor(model): optimize data structures
 2025-05-31T04:25:39: feat(api): add pagination to product list
 2025-05-31T04:31:50: docs(license): update copyright year
+2025-05-31T04:42:51: refactor(auth): move auth logic to middleware
