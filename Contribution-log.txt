@@ -5470,3 +5470,4 @@
 2025-05-31T08:26:07: fix(auth): resolve race condition in token refresh
 2025-05-31T08:35:24: feat(auth): add user registration endpoint
 2025-05-31T09:12:24: perf(code): optimize loops
+2025-05-31T09:30:17: feat(api): add support for OAuth2 login
