@@ -5498,3 +5498,4 @@
 2025-05-31T19:47:50: feat(email): integrate SendGrid
 2025-05-31T19:55:40: docs(config): document environment configuration
 2025-05-31T20:25:49: fix(search): handle empty queries gracefully
+2025-05-31T21:07:43: perf(bundle): enable tree-shaking
