@@ -5496,3 +5496,4 @@
 2025-05-31T19:40:23: fix(css): fix z-index conflict in header
 2025-05-31T19:47:21: cleanup
 2025-05-31T19:47:50: feat(email): integrate SendGrid
+2025-05-31T19:55:40: docs(config): document environment configuration
