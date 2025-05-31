@@ -5500,3 +5500,4 @@
 2025-05-31T20:25:49: fix(search): handle empty queries gracefully
 2025-05-31T21:07:43: perf(bundle): enable tree-shaking
 2025-05-31T21:12:30: refactor(api): standardize error response format
+2025-05-31T21:20:58: cleanup
