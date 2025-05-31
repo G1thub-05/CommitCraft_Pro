@@ -5491,3 +5491,4 @@
 2025-05-31T18:05:34: cleanup
 2025-05-31T18:14:59: feat(search): implement fuzzy search
 2025-05-31T19:00:56: fix(i18n): fix broken string interpolation
+2025-05-31T19:21:20: docs(readme): add project badges
