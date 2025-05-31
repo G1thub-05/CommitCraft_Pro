@@ -5507,3 +5507,4 @@
 2025-05-31T23:17:02: refactor(model): optimize data structures
 2025-05-31T23:23:17: feat(chat): implement real-time message delivery
 2025-05-31T23:44:11: ez patch
+2025-05-31T23:47:01: fix(validation): allow special chars in username
