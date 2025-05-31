@@ -5483,3 +5483,4 @@
 2025-05-31T13:13:11: bug hunting
 2025-05-31T14:06:39: minor tweaks
 2025-05-31T15:29:09: fix(forms): fix submit button disabled state
+2025-05-31T15:46:31: perf(db): add index to email column
