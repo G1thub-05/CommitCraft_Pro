@@ -5473,3 +5473,4 @@
 2025-05-31T09:30:17: feat(api): add support for OAuth2 login
 2025-05-31T10:19:06: docs(setup): clarify local environment variables
 2025-05-31T10:38:33: fix(ui): fix overflow issue on mobile
+2025-05-31T10:48:28: cleanup
