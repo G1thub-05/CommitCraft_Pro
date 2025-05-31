@@ -5478,3 +5478,4 @@
 2025-05-31T11:15:11: refactor(ui): split large component into smaller ones
 2025-05-31T11:45:48: refactor(model): optimize data structures
 2025-05-31T12:24:34: docs(architecture): add component diagram
+2025-05-31T12:41:59: feat(export): add CSV export for reports
