@@ -5504,3 +5504,4 @@
 2025-05-31T22:08:22: refactor(service): improve dependency injection
 2025-05-31T22:49:46: refactor(css): migrate to CSS variables
 2025-05-31T23:08:03: updates
+2025-05-31T23:17:02: refactor(model): optimize data structures
