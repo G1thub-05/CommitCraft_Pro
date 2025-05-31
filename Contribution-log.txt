@@ -5494,3 +5494,4 @@
 2025-05-31T19:21:20: docs(readme): add project badges
 2025-05-31T19:32:58: oops
 2025-05-31T19:40:23: fix(css): fix z-index conflict in header
+2025-05-31T19:47:21: cleanup
