@@ -5486,3 +5486,4 @@
 2025-05-31T15:46:31: perf(db): add index to email column
 2025-05-31T16:16:14: chore(config): update tailwind.config.js
 2025-05-31T16:19:45: docs(config): document environment configuration
+2025-05-31T17:56:54: just committing
