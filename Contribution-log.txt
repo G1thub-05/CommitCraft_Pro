@@ -5465,3 +5465,4 @@
 2025-05-31T06:46:21: chore(deps): bump dependencies
 2025-05-31T07:27:34: feat(api): add support for OAuth2 login
 2025-05-31T07:57:02: final touch
+2025-05-31T07:59:33: perf(api): cache responses for public routes
