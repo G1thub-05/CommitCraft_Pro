@@ -5501,3 +5501,4 @@
 2025-05-31T21:07:43: perf(bundle): enable tree-shaking
 2025-05-31T21:12:30: refactor(api): standardize error response format
 2025-05-31T21:20:58: cleanup
+2025-05-31T22:08:22: refactor(service): improve dependency injection
