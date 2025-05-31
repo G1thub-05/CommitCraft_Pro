@@ -5471,3 +5471,4 @@
 2025-05-31T08:35:24: feat(auth): add user registration endpoint
 2025-05-31T09:12:24: perf(code): optimize loops
 2025-05-31T09:30:17: feat(api): add support for OAuth2 login
+2025-05-31T10:19:06: docs(setup): clarify local environment variables
