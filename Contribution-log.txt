@@ -5511,3 +5511,4 @@
 2025-06-01T04:15:13: chore(config): update tailwind.config.js
 2025-06-01T08:00:41: docs(setup): clarify local environment variables
 2025-06-01T09:03:50: feat(filter): add price range filter
+2025-06-01T13:50:07: docs(contrib): add contribution guidelines
