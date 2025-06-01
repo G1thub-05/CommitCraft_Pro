@@ -5509,3 +5509,4 @@
 2025-05-31T23:44:11: ez patch
 2025-05-31T23:47:01: fix(validation): allow special chars in username
 2025-06-01T04:15:13: chore(config): update tailwind.config.js
+2025-06-01T08:00:41: docs(setup): clarify local environment variables
