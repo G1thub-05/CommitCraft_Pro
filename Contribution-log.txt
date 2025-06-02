@@ -5516,3 +5516,4 @@
 2025-06-02T00:45:28: fix(forms): fix submit button disabled state
 2025-06-02T07:08:56: fix(forms): fix submit button disabled state
 2025-06-02T10:47:12: quick fix
+2025-06-02T13:57:33: feat(search): implement fuzzy search
