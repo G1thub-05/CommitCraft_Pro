@@ -5524,3 +5524,4 @@
 2025-06-05T03:25:34: docs(style): fix typos in README
 2025-06-05T04:16:45: refactor(nav): simplify routing logic
 2025-06-05T04:53:07: perf(network): enable gzip compression
+2025-06-05T06:23:20: feat(notifications): add push notification support
