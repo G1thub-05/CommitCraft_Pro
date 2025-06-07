@@ -5541,3 +5541,4 @@
 2025-06-07T11:55:00: chore(assets): remove unused icons
 2025-06-07T14:31:49: refactor(api): standardize error response format
 2025-06-07T18:28:49: fix(api): fix incorrect status code on 404
+2025-06-07T22:20:02: refactor(ui): split large component into smaller ones
