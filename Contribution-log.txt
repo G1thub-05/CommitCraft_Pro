@@ -5535,3 +5535,4 @@
 2025-06-06T09:26:09: feat(dashboard): add activity summary widget
 2025-06-07T00:08:43: feat(map): integrate Google Maps API
 2025-06-07T05:50:44: minor tweaks
+2025-06-07T05:57:00: refactor(nav): simplify routing logic
