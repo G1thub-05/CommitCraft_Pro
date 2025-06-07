@@ -5547,3 +5547,4 @@
 2025-06-08T02:55:05: polishing
 2025-06-08T03:07:47: chore(git): update .gitignore
 2025-06-08T03:48:42: fix(search): handle empty queries gracefully
+2025-06-08T04:39:41: refactor(db): extract repository layer
