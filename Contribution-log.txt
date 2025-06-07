@@ -5538,3 +5538,4 @@
 2025-06-07T05:57:00: refactor(nav): simplify routing logic
 2025-06-07T06:40:53: polishing
 2025-06-07T10:56:59: perf(deps): replace heavy library with lightweight
+2025-06-07T11:55:00: chore(assets): remove unused icons
