@@ -5546,3 +5546,4 @@
 2025-06-08T02:20:33: docs(changelog): add release notes for v1.2.0
 2025-06-08T02:55:05: polishing
 2025-06-08T03:07:47: chore(git): update .gitignore
+2025-06-08T03:48:42: fix(search): handle empty queries gracefully
