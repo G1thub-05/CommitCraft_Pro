@@ -5549,3 +5549,4 @@
 2025-06-08T03:48:42: fix(search): handle empty queries gracefully
 2025-06-08T04:39:41: refactor(db): extract repository layer
 2025-06-08T04:53:49: docs(style): fix typos in README
+2025-06-08T05:10:42: fix(search): handle empty queries gracefully
