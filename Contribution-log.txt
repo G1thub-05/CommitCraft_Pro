@@ -5580,3 +5580,4 @@
 2025-06-08T20:24:09: oops
 2025-06-08T21:37:06: fix(logs): suppress sensitive data in console
 2025-06-08T22:20:24: feat(profile): allow users to upload avatar
+2025-06-08T22:21:05: fix(api): fix incorrect status code on 404
