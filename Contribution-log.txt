@@ -5575,3 +5575,4 @@
 2025-06-08T17:05:23: feat(dashboard): add activity summary widget
 2025-06-08T18:05:25: fix(auth): resolve race condition in token refresh
 2025-06-08T18:07:18: docs(readme): add setup instructions
+2025-06-08T19:24:44: refactor(css): migrate to CSS variables
