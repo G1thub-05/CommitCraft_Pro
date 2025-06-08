@@ -5569,3 +5569,4 @@
 2025-06-08T14:40:17: refactor(utils): remove unused helper functions
 2025-06-08T14:41:22: updates
 2025-06-08T15:33:52: fix(deps): update vulnerable library version
+2025-06-08T15:54:32: docs(setup): clarify local environment variables
