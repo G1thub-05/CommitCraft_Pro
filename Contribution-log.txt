@@ -5564,3 +5564,4 @@
 2025-06-08T09:21:55: fix(perf): resolve memory leak in data stream
 2025-06-08T09:41:35: fix(route): fix redirect loop after login
 2025-06-08T11:42:00: docs(architecture): add component diagram
+2025-06-08T12:02:39: feat(auth): add user registration endpoint
