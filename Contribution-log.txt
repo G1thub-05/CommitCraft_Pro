@@ -5583,3 +5583,4 @@
 2025-06-08T22:21:05: fix(api): fix incorrect status code on 404
 2025-06-08T22:37:28: refactor(nav): simplify routing logic
 2025-06-08T23:16:28: feat(dashboard): add activity summary widget
+2025-06-08T23:56:03: refactor(service): improve dependency injection
