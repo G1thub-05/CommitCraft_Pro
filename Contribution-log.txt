@@ -5588,3 +5588,4 @@
 2025-06-09T11:39:23: perf(deps): replace heavy library with lightweight
 2025-06-12T00:55:22: feat(cart): add 'save for later' functionality
 2025-06-12T01:44:32: refactor(code): replace hardcoded constants
+2025-06-12T02:16:48: fix(api): correct calculation error in tax module
