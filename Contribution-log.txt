@@ -5615,3 +5615,4 @@
 2025-06-12T12:54:56: fix(ui): fix overflow issue on mobile
 2025-06-12T13:00:48: fix(cart): resolve state mismatch
 2025-06-12T13:09:39: perf(render): memoize expensive components
+2025-06-12T13:09:54: feat(notifications): add push notification support
