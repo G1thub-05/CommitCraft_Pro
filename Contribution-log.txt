@@ -5621,3 +5621,4 @@
 2025-06-12T13:35:49: polishing
 2025-06-12T13:49:02: oops
 2025-06-12T14:14:24: docs(architecture): add component diagram
+2025-06-12T14:20:19: docs(api): document user endpoints
