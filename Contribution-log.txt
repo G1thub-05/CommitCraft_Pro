@@ -5647,3 +5647,4 @@
 2025-06-13T02:18:23: fix(i18n): fix broken string interpolation
 2025-06-13T02:41:16: perf(render): memoize expensive components
 2025-06-13T02:57:11: refactor(utils): remove unused helper functions
+2025-06-13T03:20:06: docs(readme): add project badges
