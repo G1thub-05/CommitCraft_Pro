@@ -5631,3 +5631,4 @@
 2025-06-12T18:58:50: typo
 2025-06-12T19:21:14: final touch
 2025-06-12T19:23:03: refactor(code): replace hardcoded constants
+2025-06-12T20:48:44: refactor(db): extract repository layer
