@@ -5613,3 +5613,4 @@
 2025-06-12T11:42:44: docs(api): document user endpoints
 2025-06-12T12:54:35: just committing
 2025-06-12T12:54:56: fix(ui): fix overflow issue on mobile
+2025-06-12T13:00:48: fix(cart): resolve state mismatch
