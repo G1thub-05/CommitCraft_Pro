@@ -5639,3 +5639,4 @@
 2025-06-12T23:00:04: fix(cart): resolve state mismatch
 2025-06-12T23:17:59: chore(assets): remove unused icons
 2025-06-12T23:24:05: chore(deps-dev): update jest to latest
+2025-06-12T23:54:52: docs(readme): add project badges
