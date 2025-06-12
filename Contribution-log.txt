@@ -5612,3 +5612,4 @@
 2025-06-12T11:37:03: refactor(utils): remove unused helper functions
 2025-06-12T11:42:44: docs(api): document user endpoints
 2025-06-12T12:54:35: just committing
+2025-06-12T12:54:56: fix(ui): fix overflow issue on mobile
