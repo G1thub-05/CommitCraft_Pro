@@ -5605,3 +5605,4 @@
 2025-06-12T09:05:24: chore(deps-dev): update jest to latest
 2025-06-12T09:23:34: minor tweaks
 2025-06-12T09:28:01: perf(bundle): enable tree-shaking
+2025-06-12T09:57:15: docs(license): update copyright year
