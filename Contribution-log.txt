@@ -5623,3 +5623,4 @@
 2025-06-12T14:14:24: docs(architecture): add component diagram
 2025-06-12T14:20:19: docs(api): document user endpoints
 2025-06-12T14:27:51: fix(css): fix z-index conflict in header
+2025-06-12T14:34:45: feat(map): integrate Google Maps API
