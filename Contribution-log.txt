@@ -5641,3 +5641,4 @@
 2025-06-12T23:24:05: chore(deps-dev): update jest to latest
 2025-06-12T23:54:52: docs(readme): add project badges
 2025-06-12T23:56:57: refactor(nav): simplify routing logic
+2025-06-13T00:27:16: feat(api): add support for OAuth2 login
