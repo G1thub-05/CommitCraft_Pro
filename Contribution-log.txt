@@ -5677,3 +5677,4 @@
 2025-06-13T16:05:02: refactor(nav): simplify routing logic
 2025-06-13T16:22:47: refactor(auth): move auth logic to middleware
 2025-06-13T17:13:25: perf(api): cache responses for public routes
+2025-06-13T17:23:49: refactor(service): improve dependency injection
