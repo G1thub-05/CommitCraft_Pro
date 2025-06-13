@@ -5671,3 +5671,4 @@
 2025-06-13T12:04:33: refactor(utils): remove unused helper functions
 2025-06-13T12:09:39: refactor(utils): remove unused helper functions
 2025-06-13T12:24:36: docs(readme): add setup instructions
+2025-06-13T12:39:57: refactor(ui): split large component into smaller ones
