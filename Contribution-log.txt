@@ -5664,3 +5664,4 @@
 2025-06-13T08:23:39: feat(cart): add 'save for later' functionality
 2025-06-13T08:45:06: perf(bundle): enable tree-shaking
 2025-06-13T09:48:51: refactor(model): optimize data structures
+2025-06-13T10:17:52: refactor(auth): move auth logic to middleware
