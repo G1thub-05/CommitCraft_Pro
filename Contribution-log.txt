@@ -5666,3 +5666,4 @@
 2025-06-13T09:48:51: refactor(model): optimize data structures
 2025-06-13T10:17:52: refactor(auth): move auth logic to middleware
 2025-06-13T10:20:51: updates
+2025-06-13T10:58:34: refactor(utils): remove unused helper functions
