@@ -5667,3 +5667,4 @@
 2025-06-13T10:17:52: refactor(auth): move auth logic to middleware
 2025-06-13T10:20:51: updates
 2025-06-13T10:58:34: refactor(utils): remove unused helper functions
+2025-06-13T11:35:47: docs(setup): clarify local environment variables
