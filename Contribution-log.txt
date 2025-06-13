@@ -5660,3 +5660,4 @@
 2025-06-13T07:23:35: perf(network): enable gzip compression
 2025-06-13T07:48:35: chore(lint): fix pre-commit hook errors
 2025-06-13T08:01:06: fix(deps): update vulnerable library version
+2025-06-13T08:03:29: docs(setup): clarify local environment variables
