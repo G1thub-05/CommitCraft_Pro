@@ -5662,3 +5662,4 @@
 2025-06-13T08:01:06: fix(deps): update vulnerable library version
 2025-06-13T08:03:29: docs(setup): clarify local environment variables
 2025-06-13T08:23:39: feat(cart): add 'save for later' functionality
+2025-06-13T08:45:06: perf(bundle): enable tree-shaking
