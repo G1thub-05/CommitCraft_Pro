@@ -5657,3 +5657,4 @@
 2025-06-13T05:17:19: docs(architecture): add component diagram
 2025-06-13T06:14:03: refactor(auth): move auth logic to middleware
 2025-06-13T07:12:33: refactor(service): improve dependency injection
+2025-06-13T07:23:35: perf(network): enable gzip compression
