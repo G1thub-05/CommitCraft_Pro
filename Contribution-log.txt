@@ -5688,3 +5688,4 @@
 2025-06-13T21:41:07: docs(architecture): add component diagram
 2025-06-13T22:50:28: chore(deps-dev): update jest to latest
 2025-06-14T05:38:11: polishing
+2025-06-14T09:53:20: refactor(auth): move auth logic to middleware
