@@ -5693,3 +5693,4 @@
 2025-06-15T04:33:35: wip
 2025-06-15T05:31:08: oops
 2025-06-15T07:22:36: feat(notifications): add push notification support
+2025-06-15T08:54:35: chore(assets): remove unused icons
