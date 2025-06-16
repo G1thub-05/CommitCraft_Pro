@@ -5714,3 +5714,4 @@
 2025-06-16T21:08:31: chore(git): update .gitignore
 2025-06-16T21:11:59: just committing
 2025-06-16T21:43:01: minor tweaks
+2025-06-16T23:46:11: feat(notifications): add push notification support
