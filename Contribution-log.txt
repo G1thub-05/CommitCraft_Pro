@@ -5709,3 +5709,4 @@
 2025-06-16T09:42:17: refactor(utils): remove unused helper functions
 2025-06-16T12:03:30: fix(css): fix z-index conflict in header
 2025-06-16T13:48:00: feat(chat): implement real-time message delivery
+2025-06-16T15:57:56: docs(setup): clarify local environment variables
