@@ -5749,3 +5749,4 @@
 2025-06-17T17:04:12: fix(api): fix incorrect status code on 404
 2025-06-17T17:35:33: refactor(nav): simplify routing logic
 2025-06-17T18:18:46: docs(setup): clarify local environment variables
+2025-06-17T18:33:53: refactor(service): improve dependency injection
