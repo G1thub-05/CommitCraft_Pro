@@ -5753,3 +5753,4 @@
 2025-06-17T18:47:50: fix(perf): resolve memory leak in data stream
 2025-06-17T18:51:33: docs(setup): clarify local environment variables
 2025-06-17T20:10:03: feat(map): integrate Google Maps API
+2025-06-17T21:09:47: docs(api): document user endpoints
