@@ -5732,3 +5732,4 @@
 2025-06-17T05:58:13: perf(api): cache responses for public routes
 2025-06-17T06:08:29: feat(notifications): add push notification support
 2025-06-17T08:19:12: fix(route): fix redirect loop after login
+2025-06-17T09:36:49: fix(perf): resolve memory leak in data stream
