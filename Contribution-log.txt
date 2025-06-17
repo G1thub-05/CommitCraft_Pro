@@ -5747,3 +5747,4 @@
 2025-06-17T15:36:28: feat(api): add support for OAuth2 login
 2025-06-17T16:06:38: perf(code): optimize loops
 2025-06-17T17:04:12: fix(api): fix incorrect status code on 404
+2025-06-17T17:35:33: refactor(nav): simplify routing logic
