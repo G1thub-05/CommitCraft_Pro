@@ -5739,3 +5739,4 @@
 2025-06-17T12:38:15: docs(style): fix typos in README
 2025-06-17T13:05:55: feat(filter): add price range filter
 2025-06-17T13:18:08: typo
+2025-06-17T13:36:15: refactor(css): migrate to CSS variables
