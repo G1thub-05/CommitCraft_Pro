@@ -5737,3 +5737,4 @@
 2025-06-17T12:04:05: wip
 2025-06-17T12:21:52: fix(css): fix z-index conflict in header
 2025-06-17T12:38:15: docs(style): fix typos in README
+2025-06-17T13:05:55: feat(filter): add price range filter
