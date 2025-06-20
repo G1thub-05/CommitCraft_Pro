@@ -5763,3 +5763,4 @@
 2025-06-20T00:49:08: perf(code): optimize loops
 2025-06-20T03:00:24: refactor(nav): simplify routing logic
 2025-06-20T06:51:00: feat(ui): implement dark mode toggle
+2025-06-20T08:25:34: chore(build): remove legacy scripts
