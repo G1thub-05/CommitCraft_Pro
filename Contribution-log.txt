@@ -5769,3 +5769,4 @@
 2025-06-20T17:00:01: feat(api): add support for OAuth2 login
 2025-06-20T18:18:44: final touch
 2025-06-20T20:20:51: typo
+2025-06-20T21:00:19: feat(api): add pagination to product list
