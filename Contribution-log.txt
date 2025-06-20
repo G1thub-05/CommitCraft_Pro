@@ -5766,3 +5766,4 @@
 2025-06-20T08:25:34: chore(build): remove legacy scripts
 2025-06-20T10:09:35: refactor(code): replace hardcoded constants
 2025-06-20T13:05:45: feat(export): add CSV export for reports
+2025-06-20T17:00:01: feat(api): add support for OAuth2 login
