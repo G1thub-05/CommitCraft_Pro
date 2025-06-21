@@ -5771,3 +5771,4 @@
 2025-06-20T20:20:51: typo
 2025-06-20T21:00:19: feat(api): add pagination to product list
 2025-06-20T23:42:56: fix(auth): resolve race condition in token refresh
+2025-06-21T12:07:42: chore(build): remove legacy scripts
