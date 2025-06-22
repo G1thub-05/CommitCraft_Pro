@@ -5786,3 +5786,4 @@
 2025-06-22T18:42:20: chore(build): remove legacy scripts
 2025-06-22T19:00:35: fix(search): handle empty queries gracefully
 2025-06-22T23:00:43: fix(db): prevent duplicate user insertion
+2025-06-23T04:42:44: refactor(code): replace hardcoded constants
