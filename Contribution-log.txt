@@ -5785,3 +5785,4 @@
 2025-06-22T18:22:33: perf(render): memoize expensive components
 2025-06-22T18:42:20: chore(build): remove legacy scripts
 2025-06-22T19:00:35: fix(search): handle empty queries gracefully
+2025-06-22T23:00:43: fix(db): prevent duplicate user insertion
