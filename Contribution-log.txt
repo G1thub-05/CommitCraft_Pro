@@ -5776,3 +5776,4 @@
 2025-06-22T00:11:01: chore(ci): update build pipeline configuration
 2025-06-22T01:50:01: fix(forms): fix submit button disabled state
 2025-06-22T03:34:53: fix(api): fix incorrect status code on 404
+2025-06-22T07:54:58: feat(cart): add 'save for later' functionality
