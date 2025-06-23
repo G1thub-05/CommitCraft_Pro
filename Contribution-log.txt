@@ -5796,3 +5796,4 @@
 2025-06-23T21:49:27: docs(readme): add project badges
 2025-06-23T22:42:52: chore(config): update tailwind.config.js
 2025-06-24T00:01:54: perf(deps): replace heavy library with lightweight
+2025-06-24T00:36:55: feat(cart): add 'save for later' functionality
