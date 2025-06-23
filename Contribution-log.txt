@@ -5805,3 +5805,4 @@
 2025-06-24T03:13:28: perf(deps): replace heavy library with lightweight
 2025-06-24T03:26:46: feat(ui): implement dark mode toggle
 2025-06-24T04:04:38: just committing
+2025-06-24T05:22:19: feat(export): add CSV export for reports
