@@ -5789,3 +5789,4 @@
 2025-06-23T04:42:44: refactor(code): replace hardcoded constants
 2025-06-23T05:55:53: refactor(code): replace hardcoded constants
 2025-06-23T09:26:26: feat(export): add CSV export for reports
+2025-06-23T12:28:19: fix(forms): fix submit button disabled state
