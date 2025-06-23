@@ -5797,3 +5797,4 @@
 2025-06-23T22:42:52: chore(config): update tailwind.config.js
 2025-06-24T00:01:54: perf(deps): replace heavy library with lightweight
 2025-06-24T00:36:55: feat(cart): add 'save for later' functionality
+2025-06-24T01:10:23: refactor(db): extract repository layer
