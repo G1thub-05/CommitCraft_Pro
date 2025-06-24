@@ -5833,3 +5833,4 @@
 2025-06-24T18:55:28: bug hunting
 2025-06-24T18:59:08: refactor(code): replace hardcoded constants
 2025-06-24T19:31:53: refactor(css): migrate to CSS variables
+2025-06-24T20:11:36: refactor(service): improve dependency injection
