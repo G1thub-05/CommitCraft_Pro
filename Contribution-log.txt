@@ -5813,3 +5813,4 @@
 2025-06-24T08:54:33: docs(readme): add setup instructions
 2025-06-24T09:04:47: feat(email): integrate SendGrid
 2025-06-24T09:07:26: minor tweaks
+2025-06-24T09:34:08: refactor(code): replace hardcoded constants
