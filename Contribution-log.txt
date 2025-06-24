@@ -5824,3 +5824,4 @@
 2025-06-24T14:04:53: docs(style): fix typos in README
 2025-06-24T14:10:16: refactor(code): replace hardcoded constants
 2025-06-24T15:53:25: feat(settings): add password strength meter
+2025-06-24T16:27:11: feat(email): integrate SendGrid
