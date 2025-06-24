@@ -5835,3 +5835,4 @@
 2025-06-24T19:31:53: refactor(css): migrate to CSS variables
 2025-06-24T20:11:36: refactor(service): improve dependency injection
 2025-06-24T22:11:32: feat(chat): implement real-time message delivery
+2025-06-24T22:18:39: refactor(api): standardize error response format
