@@ -5818,3 +5818,4 @@
 2025-06-24T09:40:09: refactor(css): migrate to CSS variables
 2025-06-24T09:48:47: refactor(nav): simplify routing logic
 2025-06-24T12:20:33: cleanup
+2025-06-24T13:13:11: refactor(nav): simplify routing logic
