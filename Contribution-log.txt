@@ -5811,3 +5811,4 @@
 2025-06-24T06:51:44: perf(api): cache responses for public routes
 2025-06-24T07:07:18: just committing
 2025-06-24T08:54:33: docs(readme): add setup instructions
+2025-06-24T09:04:47: feat(email): integrate SendGrid
