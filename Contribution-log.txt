@@ -5826,3 +5826,4 @@
 2025-06-24T15:53:25: feat(settings): add password strength meter
 2025-06-24T16:27:11: feat(email): integrate SendGrid
 2025-06-24T17:03:40: refactor(db): extract repository layer
+2025-06-24T17:07:59: chore(deps-dev): update jest to latest
