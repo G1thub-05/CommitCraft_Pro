@@ -5857,3 +5857,4 @@
 2025-06-26T09:06:52: fix(deps): update vulnerable library version
 2025-06-26T09:50:41: refactor(css): migrate to CSS variables
 2025-06-26T12:09:17: feat(cart): add 'save for later' functionality
+2025-06-26T15:42:34: refactor(api): standardize error response format
