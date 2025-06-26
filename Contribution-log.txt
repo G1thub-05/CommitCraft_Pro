@@ -5856,3 +5856,4 @@
 2025-06-26T08:51:37: chore(docker): update base image
 2025-06-26T09:06:52: fix(deps): update vulnerable library version
 2025-06-26T09:50:41: refactor(css): migrate to CSS variables
+2025-06-26T12:09:17: feat(cart): add 'save for later' functionality
