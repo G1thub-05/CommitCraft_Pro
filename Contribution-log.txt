@@ -5864,3 +5864,4 @@
 2025-06-26T19:08:27: fix(ui): fix overflow issue on mobile
 2025-06-26T20:42:06: oops
 2025-06-26T21:05:05: refactor(service): improve dependency injection
+2025-06-27T02:50:49: refactor(auth): move auth logic to middleware
