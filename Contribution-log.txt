@@ -5861,3 +5861,4 @@
 2025-06-26T16:57:55: cleanup
 2025-06-26T17:15:26: refactor(ui): split large component into smaller ones
 2025-06-26T18:03:25: refactor(nav): simplify routing logic
+2025-06-26T19:08:27: fix(ui): fix overflow issue on mobile
