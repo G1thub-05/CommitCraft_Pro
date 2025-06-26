@@ -5852,3 +5852,4 @@
 2025-06-25T16:05:39: refactor(utils): remove unused helper functions
 2025-06-26T02:01:08: docs(license): update copyright year
 2025-06-26T03:25:06: perf(ui): lazy load images
+2025-06-26T05:41:25: feat(cart): add 'save for later' functionality
