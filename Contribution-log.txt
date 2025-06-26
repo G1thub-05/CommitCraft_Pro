@@ -5863,3 +5863,4 @@
 2025-06-26T18:03:25: refactor(nav): simplify routing logic
 2025-06-26T19:08:27: fix(ui): fix overflow issue on mobile
 2025-06-26T20:42:06: oops
+2025-06-26T21:05:05: refactor(service): improve dependency injection
