@@ -5854,3 +5854,4 @@
 2025-06-26T03:25:06: perf(ui): lazy load images
 2025-06-26T05:41:25: feat(cart): add 'save for later' functionality
 2025-06-26T08:51:37: chore(docker): update base image
+2025-06-26T09:06:52: fix(deps): update vulnerable library version
