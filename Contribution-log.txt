@@ -5873,3 +5873,4 @@
 2025-06-27T14:18:30: fix(api): fix incorrect status code on 404
 2025-06-27T15:05:45: more stuff
 2025-06-27T15:52:09: docs(architecture): add component diagram
+2025-06-27T20:00:26: refactor(db): extract repository layer
