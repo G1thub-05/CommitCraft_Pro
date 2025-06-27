@@ -5869,3 +5869,4 @@
 2025-06-27T06:41:48: refactor(api): standardize error response format
 2025-06-27T07:07:48: feat(email): integrate SendGrid
 2025-06-27T11:22:43: wip
+2025-06-27T11:25:52: docs(setup): clarify local environment variables
