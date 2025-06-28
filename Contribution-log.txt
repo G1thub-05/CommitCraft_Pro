@@ -5908,3 +5908,4 @@
 2025-06-28T12:24:04: perf(db): add index to email column
 2025-06-28T12:58:49: ez patch
 2025-06-28T12:58:49: chore(build): remove legacy scripts
+2025-06-28T13:26:55: ez patch
