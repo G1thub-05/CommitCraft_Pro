@@ -5891,3 +5891,4 @@
 2025-06-28T04:28:39: docs(config): document environment configuration
 2025-06-28T04:59:29: feat(settings): add password strength meter
 2025-06-28T05:11:06: more stuff
+2025-06-28T05:48:28: fix(ui): fix overflow issue on mobile
