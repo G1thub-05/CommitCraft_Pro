@@ -5899,3 +5899,4 @@
 2025-06-28T07:52:21: perf(api): cache responses for public routes
 2025-06-28T08:49:16: fix(logs): suppress sensitive data in console
 2025-06-28T09:13:03: perf(network): enable gzip compression
+2025-06-28T09:18:02: chore(assets): remove unused icons
