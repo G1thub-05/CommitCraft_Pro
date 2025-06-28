@@ -5901,3 +5901,4 @@
 2025-06-28T09:13:03: perf(network): enable gzip compression
 2025-06-28T09:18:02: chore(assets): remove unused icons
 2025-06-28T09:58:10: fix(auth): resolve race condition in token refresh
+2025-06-28T10:07:00: feat(cart): add 'save for later' functionality
