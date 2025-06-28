@@ -5893,3 +5893,4 @@
 2025-06-28T05:11:06: more stuff
 2025-06-28T05:48:28: fix(ui): fix overflow issue on mobile
 2025-06-28T06:06:46: quick fix
+2025-06-28T06:40:11: perf(db): add index to email column
