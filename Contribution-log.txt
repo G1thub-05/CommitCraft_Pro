@@ -5913,3 +5913,4 @@
 2025-06-28T15:16:00: perf(render): memoize expensive components
 2025-06-28T15:20:32: oops
 2025-06-28T16:40:44: chore(docker): update base image
+2025-06-28T17:09:02: refactor(auth): move auth logic to middleware
