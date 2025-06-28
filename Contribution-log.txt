@@ -5912,3 +5912,4 @@
 2025-06-28T13:29:58: docs(setup): clarify local environment variables
 2025-06-28T15:16:00: perf(render): memoize expensive components
 2025-06-28T15:20:32: oops
+2025-06-28T16:40:44: chore(docker): update base image
