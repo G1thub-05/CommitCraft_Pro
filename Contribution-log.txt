@@ -5907,3 +5907,4 @@
 2025-06-28T12:19:40: refactor(nav): simplify routing logic
 2025-06-28T12:24:04: perf(db): add index to email column
 2025-06-28T12:58:49: ez patch
+2025-06-28T12:58:49: chore(build): remove legacy scripts
