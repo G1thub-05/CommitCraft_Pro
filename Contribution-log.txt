@@ -5896,3 +5896,4 @@
 2025-06-28T06:40:11: perf(db): add index to email column
 2025-06-28T07:05:27: refactor(css): migrate to CSS variables
 2025-06-28T07:34:54: feat(export): add CSV export for reports
+2025-06-28T07:52:21: perf(api): cache responses for public routes
