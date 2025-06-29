@@ -5920,3 +5920,4 @@
 2025-06-28T22:51:45: fix(ui): fix overflow issue on mobile
 2025-06-29T09:43:41: perf(code): optimize loops
 2025-06-29T17:00:00: feat(profile): allow users to upload avatar
+2025-06-29T23:06:53: feat(cart): add 'save for later' functionality
