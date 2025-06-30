@@ -5924,3 +5924,4 @@
 2025-06-30T05:01:50: fix(forms): fix submit button disabled state
 2025-06-30T07:08:38: fix(i18n): fix broken string interpolation
 2025-06-30T17:12:25: fix(cart): resolve state mismatch
+2025-07-01T01:56:44: perf(api): cache responses for public routes
