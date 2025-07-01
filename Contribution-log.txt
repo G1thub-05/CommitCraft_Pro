@@ -5938,3 +5938,4 @@
 2025-07-01T23:34:21: polishing
 2025-07-02T01:11:49: perf(ui): lazy load images
 2025-07-02T01:59:17: chore(deps-dev): update jest to latest
+2025-07-02T03:59:47: feat(profile): allow users to upload avatar
