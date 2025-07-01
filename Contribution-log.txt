@@ -5936,3 +5936,4 @@
 2025-07-01T17:24:04: refactor(css): migrate to CSS variables
 2025-07-01T18:41:44: minor tweaks
 2025-07-01T23:34:21: polishing
+2025-07-02T01:11:49: perf(ui): lazy load images
