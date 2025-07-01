@@ -5932,3 +5932,4 @@
 2025-07-01T09:52:02: cleanup
 2025-07-01T09:56:03: fix(search): handle empty queries gracefully
 2025-07-01T14:45:42: typo
+2025-07-01T16:34:34: docs(readme): add project badges
