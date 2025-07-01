@@ -5928,3 +5928,4 @@
 2025-07-01T07:23:32: refactor(css): migrate to CSS variables
 2025-07-01T08:09:35: docs(config): document environment configuration
 2025-07-01T08:44:02: refactor(css): migrate to CSS variables
+2025-07-01T08:55:34: feat(map): integrate Google Maps API
