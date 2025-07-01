@@ -5930,3 +5930,4 @@
 2025-07-01T08:44:02: refactor(css): migrate to CSS variables
 2025-07-01T08:55:34: feat(map): integrate Google Maps API
 2025-07-01T09:52:02: cleanup
+2025-07-01T09:56:03: fix(search): handle empty queries gracefully
