@@ -5942,3 +5942,4 @@
 2025-07-02T04:21:51: chore(git): update .gitignore
 2025-07-02T05:54:33: chore(docker): update base image
 2025-07-02T06:32:56: polishing
+2025-07-02T08:43:58: docs(setup): clarify local environment variables
