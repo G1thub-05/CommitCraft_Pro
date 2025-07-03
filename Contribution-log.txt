@@ -5959,3 +5959,4 @@
 2025-07-03T20:12:59: refactor(code): replace hardcoded constants
 2025-07-03T20:43:57: perf(network): enable gzip compression
 2025-07-03T21:36:55: feat(filter): add price range filter
+2025-07-03T21:53:30: perf(assets): compress static images
