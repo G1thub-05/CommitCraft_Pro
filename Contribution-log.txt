@@ -5949,3 +5949,4 @@
 2025-07-02T18:21:09: minor tweaks
 2025-07-02T22:23:28: perf(ui): lazy load images
 2025-07-03T04:02:01: chore(deps-dev): update jest to latest
+2025-07-03T06:34:28: docs(api): document user endpoints
