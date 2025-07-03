@@ -5954,3 +5954,4 @@
 2025-07-03T09:34:20: refactor(db): extract repository layer
 2025-07-03T09:42:59: feat(export): add CSV export for reports
 2025-07-03T15:10:51: docs(setup): clarify local environment variables
+2025-07-03T17:13:23: fix(route): fix redirect loop after login
