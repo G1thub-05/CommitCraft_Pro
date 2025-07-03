@@ -5958,3 +5958,4 @@
 2025-07-03T19:58:56: refactor(api): standardize error response format
 2025-07-03T20:12:59: refactor(code): replace hardcoded constants
 2025-07-03T20:43:57: perf(network): enable gzip compression
+2025-07-03T21:36:55: feat(filter): add price range filter
