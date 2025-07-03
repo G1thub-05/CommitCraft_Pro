@@ -5960,3 +5960,4 @@
 2025-07-03T20:43:57: perf(network): enable gzip compression
 2025-07-03T21:36:55: feat(filter): add price range filter
 2025-07-03T21:53:30: perf(assets): compress static images
+2025-07-03T23:48:16: fix(api): fix incorrect status code on 404
