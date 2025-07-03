@@ -5957,3 +5957,4 @@
 2025-07-03T17:13:23: fix(route): fix redirect loop after login
 2025-07-03T19:58:56: refactor(api): standardize error response format
 2025-07-03T20:12:59: refactor(code): replace hardcoded constants
+2025-07-03T20:43:57: perf(network): enable gzip compression
