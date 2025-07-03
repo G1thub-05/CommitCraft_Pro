@@ -5952,3 +5952,4 @@
 2025-07-03T06:34:28: docs(api): document user endpoints
 2025-07-03T07:34:33: fix(route): fix redirect loop after login
 2025-07-03T09:34:20: refactor(db): extract repository layer
+2025-07-03T09:42:59: feat(export): add CSV export for reports
