@@ -5969,3 +5969,4 @@
 2025-07-04T11:45:32: ez patch
 2025-07-04T14:55:58: refactor(ui): split large component into smaller ones
 2025-07-04T15:32:58: more stuff
+2025-07-04T15:46:44: refactor(auth): move auth logic to middleware
