@@ -5980,3 +5980,4 @@
 2025-07-05T03:01:15: oops
 2025-07-05T03:04:47: docs(architecture): add component diagram
 2025-07-05T03:15:35: docs(license): update copyright year
+2025-07-05T04:15:37: refactor(utils): remove unused helper functions
