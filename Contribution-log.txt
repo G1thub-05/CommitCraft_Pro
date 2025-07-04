@@ -5976,3 +5976,4 @@
 2025-07-05T00:38:30: feat(auth): add user registration endpoint
 2025-07-05T01:51:37: chore(assets): remove unused icons
 2025-07-05T02:04:49: feat(api): add support for OAuth2 login
+2025-07-05T02:44:57: feat(auth): add user registration endpoint
