@@ -5985,3 +5985,4 @@
 2025-07-05T05:39:22: fix(validation): allow special chars in username
 2025-07-05T05:40:24: fix(search): handle empty queries gracefully
 2025-07-05T06:29:49: refactor(db): extract repository layer
+2025-07-05T06:44:59: refactor(code): replace hardcoded constants
