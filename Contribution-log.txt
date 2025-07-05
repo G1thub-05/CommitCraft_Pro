@@ -5992,3 +5992,4 @@
 2025-07-05T08:27:36: feat(export): add CSV export for reports
 2025-07-05T08:42:49: refactor(nav): simplify routing logic
 2025-07-05T08:56:59: fix(forms): fix submit button disabled state
+2025-07-05T09:07:18: feat(email): integrate SendGrid
