@@ -6006,3 +6006,4 @@
 2025-07-05T16:41:33: typo
 2025-07-05T17:46:54: wip
 2025-07-05T17:59:11: refactor(api): standardize error response format
+2025-07-05T18:17:34: refactor(api): standardize error response format
