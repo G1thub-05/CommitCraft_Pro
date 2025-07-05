@@ -6021,3 +6021,4 @@
 2025-07-06T00:19:50: minor tweaks
 2025-07-06T03:37:03: fix(api): correct calculation error in tax module
 2025-07-06T03:45:28: refactor(css): migrate to CSS variables
+2025-07-06T03:58:11: refactor(ui): split large component into smaller ones
