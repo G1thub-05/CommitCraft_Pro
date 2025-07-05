@@ -5990,3 +5990,4 @@
 2025-07-05T07:51:43: cleanup
 2025-07-05T08:04:36: refactor(utils): remove unused helper functions
 2025-07-05T08:27:36: feat(export): add CSV export for reports
+2025-07-05T08:42:49: refactor(nav): simplify routing logic
