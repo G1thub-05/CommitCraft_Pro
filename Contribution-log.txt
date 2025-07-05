@@ -5983,3 +5983,4 @@
 2025-07-05T04:15:37: refactor(utils): remove unused helper functions
 2025-07-05T04:55:02: typo
 2025-07-05T05:39:22: fix(validation): allow special chars in username
+2025-07-05T05:40:24: fix(search): handle empty queries gracefully
