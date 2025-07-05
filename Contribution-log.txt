@@ -6002,3 +6002,4 @@
 2025-07-05T14:32:07: refactor(service): improve dependency injection
 2025-07-05T15:04:04: docs(api): document user endpoints
 2025-07-05T15:11:41: bug hunting
+2025-07-05T15:47:40: fix(cart): resolve state mismatch
