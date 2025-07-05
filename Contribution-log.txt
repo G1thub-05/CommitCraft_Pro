@@ -6020,3 +6020,4 @@
 2025-07-05T22:00:32: fix(css): fix z-index conflict in header
 2025-07-06T00:19:50: minor tweaks
 2025-07-06T03:37:03: fix(api): correct calculation error in tax module
+2025-07-06T03:45:28: refactor(css): migrate to CSS variables
