@@ -6018,3 +6018,4 @@
 2025-07-05T20:57:51: fix(db): prevent duplicate user insertion
 2025-07-05T21:38:16: feat(filter): add price range filter
 2025-07-05T22:00:32: fix(css): fix z-index conflict in header
+2025-07-06T00:19:50: minor tweaks
