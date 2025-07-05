@@ -5988,3 +5988,4 @@
 2025-07-05T06:44:59: refactor(code): replace hardcoded constants
 2025-07-05T07:12:09: chore(assets): remove unused icons
 2025-07-05T07:51:43: cleanup
+2025-07-05T08:04:36: refactor(utils): remove unused helper functions
