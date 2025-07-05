@@ -6016,3 +6016,4 @@
 2025-07-05T19:37:53: chore(ci): update build pipeline configuration
 2025-07-05T20:10:22: refactor(utils): remove unused helper functions
 2025-07-05T20:57:51: fix(db): prevent duplicate user insertion
+2025-07-05T21:38:16: feat(filter): add price range filter
