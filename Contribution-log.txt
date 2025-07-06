@@ -6025,3 +6025,4 @@
 2025-07-06T16:54:42: polishing
 2025-07-06T17:38:53: fix(auth): resolve race condition in token refresh
 2025-07-06T19:56:08: docs(contrib): add contribution guidelines
+2025-07-06T20:05:55: fix(ui): fix overflow issue on mobile
