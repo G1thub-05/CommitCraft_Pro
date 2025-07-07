@@ -6079,3 +6079,4 @@
 2025-07-07T18:21:22: fix(deps): update vulnerable library version
 2025-07-07T19:43:00: fix(ui): fix overflow issue on mobile
 2025-07-07T20:54:33: feat(cart): add 'save for later' functionality
+2025-07-07T21:58:52: refactor(nav): simplify routing logic
