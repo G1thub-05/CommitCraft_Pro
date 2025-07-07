@@ -6068,3 +6068,4 @@
 2025-07-07T13:28:44: docs(style): fix typos in README
 2025-07-07T13:54:02: chore(docker): update base image
 2025-07-07T14:35:14: perf(db): add index to email column
+2025-07-07T14:41:08: fix(api): fix incorrect status code on 404
