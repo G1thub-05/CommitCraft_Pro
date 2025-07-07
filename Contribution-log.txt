@@ -6074,3 +6074,4 @@
 2025-07-07T16:20:01: just committing
 2025-07-07T16:57:49: fix(auth): resolve race condition in token refresh
 2025-07-07T17:51:59: refactor(code): replace hardcoded constants
+2025-07-07T17:52:12: chore(husky): add commit-msg linting
