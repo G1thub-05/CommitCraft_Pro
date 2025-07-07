@@ -6080,3 +6080,4 @@
 2025-07-07T19:43:00: fix(ui): fix overflow issue on mobile
 2025-07-07T20:54:33: feat(cart): add 'save for later' functionality
 2025-07-07T21:58:52: refactor(nav): simplify routing logic
+2025-07-07T22:31:32: perf(api): cache responses for public routes
