@@ -6077,3 +6077,4 @@
 2025-07-07T17:52:12: chore(husky): add commit-msg linting
 2025-07-07T18:08:16: fix(search): handle empty queries gracefully
 2025-07-07T18:21:22: fix(deps): update vulnerable library version
+2025-07-07T19:43:00: fix(ui): fix overflow issue on mobile
