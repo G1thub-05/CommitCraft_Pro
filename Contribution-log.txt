@@ -6069,3 +6069,4 @@
 2025-07-07T13:54:02: chore(docker): update base image
 2025-07-07T14:35:14: perf(db): add index to email column
 2025-07-07T14:41:08: fix(api): fix incorrect status code on 404
+2025-07-07T14:51:51: fix(forms): fix submit button disabled state
