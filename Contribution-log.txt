@@ -6076,3 +6076,4 @@
 2025-07-07T17:51:59: refactor(code): replace hardcoded constants
 2025-07-07T17:52:12: chore(husky): add commit-msg linting
 2025-07-07T18:08:16: fix(search): handle empty queries gracefully
+2025-07-07T18:21:22: fix(deps): update vulnerable library version
