@@ -6082,3 +6082,4 @@
 2025-07-07T21:58:52: refactor(nav): simplify routing logic
 2025-07-07T22:31:32: perf(api): cache responses for public routes
 2025-07-07T22:49:00: perf(ui): lazy load images
+2025-07-07T22:59:51: fix(i18n): fix broken string interpolation
