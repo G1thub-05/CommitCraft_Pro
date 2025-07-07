@@ -6083,3 +6083,4 @@
 2025-07-07T22:31:32: perf(api): cache responses for public routes
 2025-07-07T22:49:00: perf(ui): lazy load images
 2025-07-07T22:59:51: fix(i18n): fix broken string interpolation
+2025-07-07T23:03:45: fix(validation): allow special chars in username
