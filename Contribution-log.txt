@@ -6090,3 +6090,4 @@
 2025-07-08T07:08:38: feat(api): add support for OAuth2 login
 2025-07-08T07:20:40: refactor(utils): remove unused helper functions
 2025-07-08T11:30:50: chore(husky): add commit-msg linting
+2025-07-08T13:50:28: docs(config): document environment configuration
