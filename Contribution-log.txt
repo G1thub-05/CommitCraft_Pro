@@ -6088,3 +6088,4 @@
 2025-07-08T05:34:29: feat(email): integrate SendGrid
 2025-07-08T06:03:06: just committing
 2025-07-08T07:08:38: feat(api): add support for OAuth2 login
+2025-07-08T07:20:40: refactor(utils): remove unused helper functions
