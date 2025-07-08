@@ -6094,3 +6094,4 @@
 2025-07-08T13:50:51: chore(husky): add commit-msg linting
 2025-07-08T15:56:18: wip
 2025-07-08T17:52:57: feat(filter): add price range filter
+2025-07-08T21:23:18: minor tweaks
