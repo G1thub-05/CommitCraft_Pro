@@ -6108,3 +6108,4 @@
 2025-07-10T04:15:47: oops
 2025-07-10T04:22:11: chore(docker): update base image
 2025-07-10T04:28:04: feat(settings): add password strength meter
+2025-07-10T04:45:36: feat(api): add support for OAuth2 login
