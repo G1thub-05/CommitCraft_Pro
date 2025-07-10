@@ -6127,3 +6127,4 @@
 2025-07-10T18:47:34: perf(ui): lazy load images
 2025-07-10T21:08:02: ez patch
 2025-07-10T21:08:19: chore(git): update .gitignore
+2025-07-10T21:11:16: refactor(db): extract repository layer
