@@ -6130,3 +6130,4 @@
 2025-07-10T21:11:16: refactor(db): extract repository layer
 2025-07-10T21:19:54: perf(query): reduce database fetch operations
 2025-07-10T21:53:56: docs(architecture): add component diagram
+2025-07-10T22:40:44: refactor(auth): move auth logic to middleware
