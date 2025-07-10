@@ -6134,3 +6134,4 @@
 2025-07-10T23:11:40: refactor(auth): move auth logic to middleware
 2025-07-10T23:42:46: quick fix
 2025-07-10T23:48:18: more stuff
+2025-07-10T23:51:53: chore(build): remove legacy scripts
