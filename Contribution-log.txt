@@ -6116,3 +6116,4 @@
 2025-07-10T09:15:16: docs(readme): add setup instructions
 2025-07-10T09:26:07: feat(api): add support for OAuth2 login
 2025-07-10T09:36:03: refactor(utils): remove unused helper functions
+2025-07-10T10:14:50: refactor(api): standardize error response format
