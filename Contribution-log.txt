@@ -6137,3 +6137,4 @@
 2025-07-10T23:51:53: chore(build): remove legacy scripts
 2025-07-11T03:05:33: perf(bundle): enable tree-shaking
 2025-07-11T03:24:13: perf(ui): lazy load images
+2025-07-11T04:21:16: fix(route): fix redirect loop after login
