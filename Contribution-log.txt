@@ -6156,3 +6156,4 @@
 2025-07-12T03:40:56: cleanup
 2025-07-12T03:47:41: chore(docker): update base image
 2025-07-12T03:53:50: feat(api): add pagination to product list
+2025-07-12T05:17:56: fix(validation): allow special chars in username
