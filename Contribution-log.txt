@@ -6143,3 +6143,4 @@
 2025-07-11T11:02:34: refactor(service): improve dependency injection
 2025-07-11T14:29:58: perf(assets): compress static images
 2025-07-11T14:34:11: typo
+2025-07-11T14:51:05: docs(config): document environment configuration
