@@ -6161,3 +6161,4 @@
 2025-07-12T06:42:40: feat(search): implement fuzzy search
 2025-07-12T08:47:44: refactor(css): migrate to CSS variables
 2025-07-12T11:00:57: docs(changelog): add release notes for v1.2.0
+2025-07-12T11:13:33: refactor(model): optimize data structures
