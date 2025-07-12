@@ -6159,3 +6159,4 @@
 2025-07-12T05:17:56: fix(validation): allow special chars in username
 2025-07-12T06:00:26: refactor(utils): remove unused helper functions
 2025-07-12T06:42:40: feat(search): implement fuzzy search
+2025-07-12T08:47:44: refactor(css): migrate to CSS variables
