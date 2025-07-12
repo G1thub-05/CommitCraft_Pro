@@ -6163,3 +6163,4 @@
 2025-07-12T11:00:57: docs(changelog): add release notes for v1.2.0
 2025-07-12T11:13:33: refactor(model): optimize data structures
 2025-07-12T12:05:59: polishing
+2025-07-12T12:08:53: minor tweaks
