@@ -6178,3 +6178,4 @@
 2025-07-12T18:40:48: polishing
 2025-07-12T18:42:32: just committing
 2025-07-12T20:22:07: perf(render): memoize expensive components
+2025-07-12T20:58:56: refactor(nav): simplify routing logic
