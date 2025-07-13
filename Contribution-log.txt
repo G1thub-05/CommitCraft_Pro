@@ -6192,3 +6192,4 @@
 2025-07-14T03:29:35: more stuff
 2025-07-14T04:11:30: fix(deps): update vulnerable library version
 2025-07-14T04:28:46: perf(bundle): enable tree-shaking
+2025-07-14T04:44:48: perf(assets): compress static images
