@@ -6194,3 +6194,4 @@
 2025-07-14T04:28:46: perf(bundle): enable tree-shaking
 2025-07-14T04:44:48: perf(assets): compress static images
 2025-07-14T04:52:55: feat(api): add support for OAuth2 login
+2025-07-14T05:03:34: chore(config): update tailwind.config.js
