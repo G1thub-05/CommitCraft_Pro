@@ -6182,3 +6182,4 @@
 2025-07-12T23:21:23: feat(api): add pagination to product list
 2025-07-12T23:51:40: chore(docker): update base image
 2025-07-12T23:57:13: fix(search): handle empty queries gracefully
+2025-07-13T06:44:23: feat(auth): add user registration endpoint
