@@ -6213,3 +6213,4 @@
 2025-07-14T14:26:49: feat(export): add CSV export for reports
 2025-07-14T15:38:22: cleanup
 2025-07-14T16:06:57: feat(profile): allow users to upload avatar
+2025-07-14T16:24:57: fix(css): fix z-index conflict in header
