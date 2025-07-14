@@ -6231,3 +6231,4 @@
 2025-07-14T22:42:11: refactor(api): standardize error response format
 2025-07-14T23:12:16: docs(api): document user endpoints
 2025-07-14T23:39:02: refactor(css): migrate to CSS variables
+2025-07-15T02:16:20: fix(css): fix z-index conflict in header
