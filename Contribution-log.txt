@@ -6212,3 +6212,4 @@
 2025-07-14T14:16:03: oops
 2025-07-14T14:26:49: feat(export): add CSV export for reports
 2025-07-14T15:38:22: cleanup
+2025-07-14T16:06:57: feat(profile): allow users to upload avatar
