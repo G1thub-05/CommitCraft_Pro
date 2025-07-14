@@ -6221,3 +6221,4 @@
 2025-07-14T19:37:35: refactor(db): extract repository layer
 2025-07-14T20:35:13: wip
 2025-07-14T20:55:11: refactor(css): migrate to CSS variables
+2025-07-14T21:28:30: minor tweaks
