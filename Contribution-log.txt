@@ -6230,3 +6230,4 @@
 2025-07-14T22:08:18: docs(setup): clarify local environment variables
 2025-07-14T22:42:11: refactor(api): standardize error response format
 2025-07-14T23:12:16: docs(api): document user endpoints
+2025-07-14T23:39:02: refactor(css): migrate to CSS variables
