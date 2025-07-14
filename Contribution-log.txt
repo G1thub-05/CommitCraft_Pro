@@ -6228,3 +6228,4 @@
 2025-07-14T21:57:11: refactor(auth): move auth logic to middleware
 2025-07-14T22:06:55: feat(filter): add price range filter
 2025-07-14T22:08:18: docs(setup): clarify local environment variables
+2025-07-14T22:42:11: refactor(api): standardize error response format
