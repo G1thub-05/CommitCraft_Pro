@@ -6217,3 +6217,4 @@
 2025-07-14T16:26:53: refactor(nav): simplify routing logic
 2025-07-14T17:09:36: feat(search): implement fuzzy search
 2025-07-14T17:40:02: typo
+2025-07-14T18:17:30: chore(config): update tailwind.config.js
