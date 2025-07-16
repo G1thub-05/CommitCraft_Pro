@@ -6278,3 +6278,4 @@
 2025-07-16T18:01:03: perf(render): memoize expensive components
 2025-07-16T18:16:55: fix(api): fix incorrect status code on 404
 2025-07-16T18:56:13: chore(assets): remove unused icons
+2025-07-16T18:57:14: feat(email): integrate SendGrid
