@@ -6290,3 +6290,4 @@
 2025-07-16T23:20:38: refactor(api): standardize error response format
 2025-07-17T00:15:22: refactor(auth): move auth logic to middleware
 2025-07-17T00:26:50: cleanup
+2025-07-17T01:06:36: docs(architecture): add component diagram
