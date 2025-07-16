@@ -6284,3 +6284,4 @@
 2025-07-16T20:35:19: final touch
 2025-07-16T20:48:48: feat(api): add pagination to product list
 2025-07-16T21:05:56: refactor(code): replace hardcoded constants
+2025-07-16T21:12:43: docs(setup): clarify local environment variables
