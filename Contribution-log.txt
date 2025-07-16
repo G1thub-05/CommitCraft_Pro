@@ -6269,3 +6269,4 @@
 2025-07-16T12:30:58: refactor(nav): simplify routing logic
 2025-07-16T12:39:18: cleanup
 2025-07-16T13:29:11: feat(api): add pagination to product list
+2025-07-16T14:07:55: perf(assets): compress static images
