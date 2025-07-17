@@ -6318,3 +6318,4 @@
 2025-07-17T14:20:16: just committing
 2025-07-17T14:23:33: fix(ui): fix overflow issue on mobile
 2025-07-17T14:41:12: wip
+2025-07-17T15:07:26: feat(notifications): add push notification support
