@@ -6302,3 +6302,4 @@
 2025-07-17T05:38:34: perf(ui): lazy load images
 2025-07-17T05:40:52: polishing
 2025-07-17T05:52:07: fix(route): fix redirect loop after login
+2025-07-17T06:13:01: perf(deps): replace heavy library with lightweight
