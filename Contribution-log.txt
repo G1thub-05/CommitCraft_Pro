@@ -6324,3 +6324,4 @@
 2025-07-17T15:55:02: just committing
 2025-07-17T15:59:19: cleanup
 2025-07-17T16:17:24: refactor(code): replace hardcoded constants
+2025-07-17T16:31:00: fix(logs): suppress sensitive data in console
