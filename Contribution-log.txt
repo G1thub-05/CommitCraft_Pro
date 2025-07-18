@@ -6343,3 +6343,4 @@
 2025-07-18T07:47:45: chore(docker): update base image
 2025-07-18T12:04:18: feat(dashboard): add activity summary widget
 2025-07-18T13:55:26: docs(readme): add project badges
+2025-07-18T15:45:21: refactor(css): migrate to CSS variables
