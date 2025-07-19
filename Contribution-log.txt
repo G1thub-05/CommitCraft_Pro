@@ -6356,3 +6356,4 @@
 2025-07-19T04:46:09: more stuff
 2025-07-19T04:58:53: more stuff
 2025-07-19T05:25:01: wip
+2025-07-19T06:31:55: refactor(nav): simplify routing logic
