@@ -6367,3 +6367,4 @@
 2025-07-19T12:09:29: cleanup
 2025-07-19T12:12:50: cleanup
 2025-07-19T12:39:34: docs(style): fix typos in README
+2025-07-19T13:11:27: refactor(nav): simplify routing logic
