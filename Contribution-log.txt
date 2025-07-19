@@ -6379,3 +6379,4 @@
 2025-07-19T20:03:29: chore(assets): remove unused icons
 2025-07-19T20:14:27: fix(db): prevent duplicate user insertion
 2025-07-19T21:14:00: refactor(db): extract repository layer
+2025-07-19T21:33:35: refactor(code): replace hardcoded constants
