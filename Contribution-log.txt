@@ -6383,3 +6383,4 @@
 2025-07-19T22:16:02: refactor(ui): split large component into smaller ones
 2025-07-19T22:30:54: fix(cart): resolve state mismatch
 2025-07-19T22:57:42: feat(profile): allow users to upload avatar
+2025-07-19T23:01:59: docs(api): document user endpoints
