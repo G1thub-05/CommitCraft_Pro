@@ -6373,3 +6373,4 @@
 2025-07-19T15:19:44: chore(deps): bump dependencies
 2025-07-19T16:59:44: fix(search): handle empty queries gracefully
 2025-07-19T17:07:19: fix(api): correct calculation error in tax module
+2025-07-19T17:57:05: fix(logs): suppress sensitive data in console
