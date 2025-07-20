@@ -6389,3 +6389,4 @@
 2025-07-21T00:21:54: refactor(css): migrate to CSS variables
 2025-07-21T00:24:02: perf(bundle): enable tree-shaking
 2025-07-21T01:02:38: perf(code): optimize loops
+2025-07-21T01:49:06: refactor(api): standardize error response format
