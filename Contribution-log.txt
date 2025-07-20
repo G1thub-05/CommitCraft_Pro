@@ -6387,3 +6387,4 @@
 2025-07-19T23:14:20: refactor(service): improve dependency injection
 2025-07-19T23:45:03: polishing
 2025-07-21T00:21:54: refactor(css): migrate to CSS variables
+2025-07-21T00:24:02: perf(bundle): enable tree-shaking
