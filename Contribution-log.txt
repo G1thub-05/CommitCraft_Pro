@@ -6399,3 +6399,4 @@
 2025-07-21T06:32:28: chore(deps): bump dependencies
 2025-07-21T06:56:29: refactor(nav): simplify routing logic
 2025-07-21T07:03:36: feat(ui): implement dark mode toggle
+2025-07-21T07:20:25: refactor(service): improve dependency injection
