@@ -6408,3 +6408,4 @@
 2025-07-21T08:53:21: fix(forms): fix submit button disabled state
 2025-07-21T09:09:30: docs(changelog): add release notes for v1.2.0
 2025-07-21T09:31:54: fix(forms): fix submit button disabled state
+2025-07-21T09:36:09: chore(git): update .gitignore
