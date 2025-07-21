@@ -6422,3 +6422,4 @@
 2025-07-21T13:42:11: refactor(code): replace hardcoded constants
 2025-07-21T14:11:20: just committing
 2025-07-21T14:40:42: typo
+2025-07-21T14:55:37: perf(bundle): enable tree-shaking
