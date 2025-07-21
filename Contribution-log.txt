@@ -6402,3 +6402,4 @@
 2025-07-21T07:20:25: refactor(service): improve dependency injection
 2025-07-21T07:38:43: chore(lint): fix pre-commit hook errors
 2025-07-21T07:56:05: docs(readme): add project badges
+2025-07-21T08:10:05: perf(db): add index to email column
