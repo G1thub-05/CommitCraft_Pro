@@ -6432,3 +6432,4 @@
 2025-07-21T18:48:14: fix(validation): allow special chars in username
 2025-07-21T19:35:59: refactor(service): improve dependency injection
 2025-07-21T20:09:27: docs(config): document environment configuration
+2025-07-21T20:27:13: fix(db): prevent duplicate user insertion
