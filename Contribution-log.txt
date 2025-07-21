@@ -6418,3 +6418,4 @@
 2025-07-21T12:21:40: feat(search): implement fuzzy search
 2025-07-21T12:43:19: fix(api): fix incorrect status code on 404
 2025-07-21T12:44:05: refactor(css): migrate to CSS variables
+2025-07-21T13:36:07: fix(cart): resolve state mismatch
