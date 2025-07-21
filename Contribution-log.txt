@@ -6449,3 +6449,4 @@
 2025-07-22T03:27:13: fix(forms): fix submit button disabled state
 2025-07-22T03:51:51: chore(docker): update base image
 2025-07-22T04:38:19: docs(readme): add setup instructions
+2025-07-22T05:13:42: perf(bundle): enable tree-shaking
