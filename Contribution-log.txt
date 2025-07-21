@@ -6413,3 +6413,4 @@
 2025-07-21T11:09:15: ez patch
 2025-07-21T11:14:29: feat(email): integrate SendGrid
 2025-07-21T11:16:40: refactor(css): migrate to CSS variables
+2025-07-21T11:59:55: refactor(utils): remove unused helper functions
