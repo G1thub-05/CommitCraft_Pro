@@ -6424,3 +6424,4 @@
 2025-07-21T14:40:42: typo
 2025-07-21T14:55:37: perf(bundle): enable tree-shaking
 2025-07-21T15:00:07: feat(cart): add 'save for later' functionality
+2025-07-21T15:05:44: feat(api): add support for OAuth2 login
