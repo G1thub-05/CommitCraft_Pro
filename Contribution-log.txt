@@ -6482,3 +6482,4 @@
 2025-07-22T19:03:09: chore(deps): bump dependencies
 2025-07-22T19:54:17: feat(auth): add user registration endpoint
 2025-07-22T19:57:51: typo
+2025-07-22T20:02:14: feat(settings): add password strength meter
