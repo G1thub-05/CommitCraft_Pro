@@ -6485,3 +6485,4 @@
 2025-07-22T20:02:14: feat(settings): add password strength meter
 2025-07-22T20:30:26: feat(dashboard): add activity summary widget
 2025-07-22T21:17:44: refactor(service): improve dependency injection
+2025-07-22T21:42:15: refactor(nav): simplify routing logic
