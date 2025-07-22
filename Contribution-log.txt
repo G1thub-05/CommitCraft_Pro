@@ -6468,3 +6468,4 @@
 2025-07-22T13:26:36: perf(code): optimize loops
 2025-07-22T13:29:11: minor tweaks
 2025-07-22T14:23:42: docs(architecture): add component diagram
+2025-07-22T14:55:50: refactor(db): extract repository layer
