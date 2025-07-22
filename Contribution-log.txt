@@ -6451,3 +6451,4 @@
 2025-07-22T04:38:19: docs(readme): add setup instructions
 2025-07-22T05:13:42: perf(bundle): enable tree-shaking
 2025-07-22T05:20:06: refactor(service): improve dependency injection
+2025-07-22T05:44:40: feat(search): implement fuzzy search
