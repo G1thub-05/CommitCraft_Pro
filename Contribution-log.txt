@@ -6454,3 +6454,4 @@
 2025-07-22T05:44:40: feat(search): implement fuzzy search
 2025-07-22T05:54:46: refactor(model): optimize data structures
 2025-07-22T06:40:29: refactor(code): replace hardcoded constants
+2025-07-22T07:27:55: refactor(db): extract repository layer
