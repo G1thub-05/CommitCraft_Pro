@@ -6456,3 +6456,4 @@
 2025-07-22T06:40:29: refactor(code): replace hardcoded constants
 2025-07-22T07:27:55: refactor(db): extract repository layer
 2025-07-22T07:32:20: fix(logs): suppress sensitive data in console
+2025-07-22T08:53:41: feat(auth): add user registration endpoint
