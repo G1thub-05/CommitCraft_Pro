@@ -6490,3 +6490,4 @@
 2025-07-22T22:50:15: chore(deps): bump dependencies
 2025-07-22T23:43:18: chore(config): update tailwind.config.js
 2025-07-23T00:19:10: perf(deps): replace heavy library with lightweight
+2025-07-23T00:53:36: refactor(service): improve dependency injection
