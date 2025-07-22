@@ -6469,3 +6469,4 @@
 2025-07-22T13:29:11: minor tweaks
 2025-07-22T14:23:42: docs(architecture): add component diagram
 2025-07-22T14:55:50: refactor(db): extract repository layer
+2025-07-22T15:21:04: feat(chat): implement real-time message delivery
