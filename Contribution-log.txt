@@ -6493,3 +6493,4 @@
 2025-07-23T00:53:36: refactor(service): improve dependency injection
 2025-07-23T00:59:45: feat(settings): add password strength meter
 2025-07-23T02:20:36: perf(deps): replace heavy library with lightweight
+2025-07-23T04:44:09: docs(api): document user endpoints
