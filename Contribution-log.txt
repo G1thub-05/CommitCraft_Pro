@@ -6461,3 +6461,4 @@
 2025-07-22T09:10:55: quick fix
 2025-07-22T11:01:49: fix(i18n): fix broken string interpolation
 2025-07-22T11:07:23: fix(validation): allow special chars in username
+2025-07-22T11:16:41: fix(api): correct calculation error in tax module
