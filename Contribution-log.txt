@@ -6495,3 +6495,4 @@
 2025-07-23T02:20:36: perf(deps): replace heavy library with lightweight
 2025-07-23T04:44:09: docs(api): document user endpoints
 2025-07-23T05:06:27: refactor(code): replace hardcoded constants
+2025-07-23T05:11:54: fix(forms): fix submit button disabled state
