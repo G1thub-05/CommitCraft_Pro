@@ -6477,3 +6477,4 @@
 2025-07-22T17:14:13: feat(api): add pagination to product list
 2025-07-22T17:18:24: updates
 2025-07-22T18:38:23: typo
+2025-07-22T18:43:04: docs(config): document environment configuration
