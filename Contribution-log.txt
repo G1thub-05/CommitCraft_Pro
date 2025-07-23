@@ -6514,3 +6514,4 @@
 2025-07-23T18:19:19: fix(api): fix incorrect status code on 404
 2025-07-23T18:42:14: refactor(css): migrate to CSS variables
 2025-07-23T21:08:09: refactor(ui): split large component into smaller ones
+2025-07-23T21:08:56: wip
