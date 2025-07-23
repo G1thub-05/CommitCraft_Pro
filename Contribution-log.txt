@@ -6511,3 +6511,4 @@
 2025-07-23T15:01:30: refactor(css): migrate to CSS variables
 2025-07-23T17:43:54: minor tweaks
 2025-07-23T18:08:25: fix(auth): resolve race condition in token refresh
+2025-07-23T18:19:19: fix(api): fix incorrect status code on 404
