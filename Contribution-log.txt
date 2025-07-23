@@ -6520,3 +6520,4 @@
 2025-07-23T23:26:56: refactor(ui): split large component into smaller ones
 2025-07-23T23:38:49: fix(search): handle empty queries gracefully
 2025-07-23T23:40:55: perf(query): reduce database fetch operations
+2025-07-24T03:04:12: perf(db): add index to email column
