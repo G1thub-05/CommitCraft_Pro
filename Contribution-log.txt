@@ -6506,3 +6506,4 @@
 2025-07-23T11:37:28: feat(notifications): add push notification support
 2025-07-23T12:42:50: refactor(auth): move auth logic to middleware
 2025-07-23T13:41:04: docs(architecture): add component diagram
+2025-07-23T13:54:02: refactor(api): standardize error response format
