@@ -6524,3 +6524,4 @@
 2025-07-24T06:32:16: feat(profile): allow users to upload avatar
 2025-07-24T09:35:15: updates
 2025-07-24T09:56:15: docs(style): fix typos in README
+2025-07-24T10:15:40: refactor(auth): move auth logic to middleware
