@@ -6536,3 +6536,4 @@
 2025-07-25T11:47:32: fix(deps): update vulnerable library version
 2025-07-25T13:01:20: feat(api): add support for OAuth2 login
 2025-07-25T14:48:59: fix(perf): resolve memory leak in data stream
+2025-07-25T18:38:17: refactor(service): improve dependency injection
