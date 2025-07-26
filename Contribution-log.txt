@@ -6583,3 +6583,4 @@
 2025-07-26T20:05:09: fix(deps): update vulnerable library version
 2025-07-26T20:37:12: fix(api): correct calculation error in tax module
 2025-07-26T21:18:51: feat(notifications): add push notification support
+2025-07-26T22:16:35: refactor(auth): move auth logic to middleware
