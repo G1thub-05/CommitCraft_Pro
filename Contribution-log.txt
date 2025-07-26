@@ -6549,3 +6549,4 @@
 2025-07-26T05:03:12: refactor(db): extract repository layer
 2025-07-26T06:17:25: perf(bundle): enable tree-shaking
 2025-07-26T06:41:16: chore(config): update tailwind.config.js
+2025-07-26T07:06:37: refactor(code): replace hardcoded constants
