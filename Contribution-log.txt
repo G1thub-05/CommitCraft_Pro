@@ -6584,3 +6584,4 @@
 2025-07-26T20:37:12: fix(api): correct calculation error in tax module
 2025-07-26T21:18:51: feat(notifications): add push notification support
 2025-07-26T22:16:35: refactor(auth): move auth logic to middleware
+2025-07-26T22:47:19: docs(config): document environment configuration
