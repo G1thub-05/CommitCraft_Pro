@@ -6586,3 +6586,4 @@
 2025-07-26T22:16:35: refactor(auth): move auth logic to middleware
 2025-07-26T22:47:19: docs(config): document environment configuration
 2025-07-26T23:42:33: perf(query): reduce database fetch operations
+2025-07-27T04:48:14: fix(validation): allow special chars in username
