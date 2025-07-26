@@ -6578,3 +6578,4 @@
 2025-07-26T18:21:46: fix(validation): allow special chars in username
 2025-07-26T18:54:25: docs(readme): add project badges
 2025-07-26T18:54:42: refactor(auth): move auth logic to middleware
+2025-07-26T19:01:09: fix(deps): update vulnerable library version
