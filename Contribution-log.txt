@@ -6568,3 +6568,4 @@
 2025-07-26T12:59:11: refactor(nav): simplify routing logic
 2025-07-26T12:59:47: fix(perf): resolve memory leak in data stream
 2025-07-26T13:24:09: fix(validation): allow special chars in username
+2025-07-26T13:29:21: feat(export): add CSV export for reports
