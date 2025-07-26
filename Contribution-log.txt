@@ -6551,3 +6551,4 @@
 2025-07-26T06:41:16: chore(config): update tailwind.config.js
 2025-07-26T07:06:37: refactor(code): replace hardcoded constants
 2025-07-26T07:55:08: docs(changelog): add release notes for v1.2.0
+2025-07-26T08:31:00: perf(db): add index to email column
