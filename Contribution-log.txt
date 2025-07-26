@@ -6579,3 +6579,4 @@
 2025-07-26T18:54:25: docs(readme): add project badges
 2025-07-26T18:54:42: refactor(auth): move auth logic to middleware
 2025-07-26T19:01:09: fix(deps): update vulnerable library version
+2025-07-26T19:14:49: fix(auth): resolve race condition in token refresh
