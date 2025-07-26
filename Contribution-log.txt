@@ -6559,3 +6559,4 @@
 2025-07-26T09:45:41: feat(auth): add user registration endpoint
 2025-07-26T10:24:27: refactor(nav): simplify routing logic
 2025-07-26T10:52:26: refactor(nav): simplify routing logic
+2025-07-26T10:57:34: refactor(code): replace hardcoded constants
