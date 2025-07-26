@@ -6562,3 +6562,4 @@
 2025-07-26T10:57:34: refactor(code): replace hardcoded constants
 2025-07-26T11:09:19: minor tweaks
 2025-07-26T11:17:57: fix(perf): resolve memory leak in data stream
+2025-07-26T11:28:07: docs(architecture): add component diagram
