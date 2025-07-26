@@ -6547,3 +6547,4 @@
 2025-07-26T03:44:21: perf(ui): lazy load images
 2025-07-26T04:22:02: docs(api): document user endpoints
 2025-07-26T05:03:12: refactor(db): extract repository layer
+2025-07-26T06:17:25: perf(bundle): enable tree-shaking
