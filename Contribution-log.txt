@@ -6557,3 +6557,4 @@
 2025-07-26T09:36:54: just committing
 2025-07-26T09:45:34: oops
 2025-07-26T09:45:41: feat(auth): add user registration endpoint
+2025-07-26T10:24:27: refactor(nav): simplify routing logic
