@@ -6595,3 +6595,4 @@
 2025-07-28T06:31:20: minor tweaks
 2025-07-28T07:30:49: refactor(model): optimize data structures
 2025-07-28T08:59:02: perf(api): cache responses for public routes
+2025-07-28T11:35:33: perf(assets): compress static images
