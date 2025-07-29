@@ -6620,3 +6620,4 @@
 2025-07-30T02:03:12: quick fix
 2025-07-30T02:06:37: typo
 2025-07-30T02:14:04: updates
+2025-07-30T02:18:21: docs(config): document environment configuration
