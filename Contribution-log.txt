@@ -6613,3 +6613,4 @@
 2025-07-29T18:13:30: fix(api): correct calculation error in tax module
 2025-07-29T18:49:09: refactor(ui): split large component into smaller ones
 2025-07-29T20:16:26: cleanup
+2025-07-29T20:32:09: chore(husky): add commit-msg linting
