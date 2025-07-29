@@ -6615,3 +6615,4 @@
 2025-07-29T20:16:26: cleanup
 2025-07-29T20:32:09: chore(husky): add commit-msg linting
 2025-07-29T21:00:23: refactor(db): extract repository layer
+2025-07-29T21:36:46: feat(notifications): add push notification support
