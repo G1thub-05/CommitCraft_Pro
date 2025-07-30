@@ -6653,3 +6653,4 @@
 2025-07-31T01:01:11: refactor(utils): remove unused helper functions
 2025-07-31T03:31:18: chore(ci): update build pipeline configuration
 2025-07-31T03:41:33: docs(changelog): add release notes for v1.2.0
+2025-07-31T05:13:47: fix(css): fix z-index conflict in header
