@@ -6649,3 +6649,4 @@
 2025-07-30T21:01:25: docs(readme): add setup instructions
 2025-07-30T21:05:20: perf(bundle): enable tree-shaking
 2025-07-30T22:05:57: minor tweaks
+2025-07-30T23:49:24: chore(build): remove legacy scripts
