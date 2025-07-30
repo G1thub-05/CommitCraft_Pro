@@ -6631,3 +6631,4 @@
 2025-07-30T08:09:13: perf(assets): compress static images
 2025-07-30T09:22:54: typo
 2025-07-30T09:47:14: fix(api): fix incorrect status code on 404
+2025-07-30T10:05:36: docs(architecture): add component diagram
