@@ -6627,3 +6627,4 @@
 2025-07-30T04:15:21: feat(chat): implement real-time message delivery
 2025-07-30T05:43:40: perf(assets): compress static images
 2025-07-30T06:47:22: perf(bundle): enable tree-shaking
+2025-07-30T06:55:35: docs(readme): add setup instructions
