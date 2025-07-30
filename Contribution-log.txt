@@ -6645,3 +6645,4 @@
 2025-07-30T18:47:23: chore(ci): update build pipeline configuration
 2025-07-30T19:01:37: chore(docker): update base image
 2025-07-30T19:46:14: refactor(ui): split large component into smaller ones
+2025-07-30T20:08:53: docs(readme): add project badges
