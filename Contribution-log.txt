@@ -6630,3 +6630,4 @@
 2025-07-30T06:55:35: docs(readme): add setup instructions
 2025-07-30T08:09:13: perf(assets): compress static images
 2025-07-30T09:22:54: typo
+2025-07-30T09:47:14: fix(api): fix incorrect status code on 404
