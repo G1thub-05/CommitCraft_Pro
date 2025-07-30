@@ -6634,3 +6634,4 @@
 2025-07-30T10:05:36: docs(architecture): add component diagram
 2025-07-30T10:28:57: docs(api): document user endpoints
 2025-07-30T12:05:09: perf(db): add index to email column
+2025-07-30T12:34:41: chore(config): update tailwind.config.js
