@@ -6659,3 +6659,4 @@
 2025-07-31T13:37:29: perf(deps): replace heavy library with lightweight
 2025-07-31T16:34:26: fix(ui): fix overflow issue on mobile
 2025-07-31T16:40:41: feat(dashboard): add activity summary widget
+2025-07-31T18:15:29: feat(map): integrate Google Maps API
