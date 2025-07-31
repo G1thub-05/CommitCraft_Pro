@@ -6668,3 +6668,4 @@
 2025-08-01T01:29:01: refactor(ui): split large component into smaller ones
 2025-08-01T03:34:37: docs(license): update copyright year
 2025-08-01T03:43:43: perf(api): cache responses for public routes
+2025-08-01T04:13:08: fix(auth): resolve race condition in token refresh
