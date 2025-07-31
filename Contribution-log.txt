@@ -6656,3 +6656,4 @@
 2025-07-31T05:13:47: fix(css): fix z-index conflict in header
 2025-07-31T06:30:50: feat(api): add support for OAuth2 login
 2025-07-31T09:04:33: perf(network): enable gzip compression
+2025-07-31T13:37:29: perf(deps): replace heavy library with lightweight
