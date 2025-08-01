@@ -6683,3 +6683,4 @@
 2025-08-02T00:57:18: cleanup
 2025-08-02T01:19:19: fix(perf): resolve memory leak in data stream
 2025-08-02T02:28:05: feat(settings): add password strength meter
+2025-08-02T03:05:27: docs(api): document user endpoints
