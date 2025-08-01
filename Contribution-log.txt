@@ -6686,3 +6686,4 @@
 2025-08-02T03:05:27: docs(api): document user endpoints
 2025-08-02T03:25:15: fix(auth): resolve race condition in token refresh
 2025-08-02T04:22:56: docs(readme): add project badges
+2025-08-02T04:39:54: perf(network): enable gzip compression
