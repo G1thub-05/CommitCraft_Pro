@@ -6677,3 +6677,4 @@
 2025-08-01T17:00:43: fix(logs): suppress sensitive data in console
 2025-08-01T19:59:57: feat(cart): add 'save for later' functionality
 2025-08-01T20:42:44: perf(render): memoize expensive components
+2025-08-01T21:23:48: refactor(api): standardize error response format
