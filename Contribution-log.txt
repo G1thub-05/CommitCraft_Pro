@@ -6717,3 +6717,4 @@
 2025-08-02T14:50:50: fix(api): correct calculation error in tax module
 2025-08-02T15:21:03: refactor(model): optimize data structures
 2025-08-02T16:00:50: refactor(utils): remove unused helper functions
+2025-08-02T16:06:41: fix(forms): fix submit button disabled state
