@@ -6714,3 +6714,4 @@
 2025-08-02T13:36:43: refactor(utils): remove unused helper functions
 2025-08-02T13:56:02: fix(search): handle empty queries gracefully
 2025-08-02T14:03:16: fix(cart): resolve state mismatch
+2025-08-02T14:50:50: fix(api): correct calculation error in tax module
