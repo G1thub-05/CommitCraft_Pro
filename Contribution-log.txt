@@ -6705,3 +6705,4 @@
 2025-08-02T10:50:23: perf(network): enable gzip compression
 2025-08-02T11:04:17: refactor(db): extract repository layer
 2025-08-02T11:07:02: ez patch
+2025-08-02T11:22:43: fix(route): fix redirect loop after login
