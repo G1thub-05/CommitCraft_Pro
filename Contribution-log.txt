@@ -6696,3 +6696,4 @@
 2025-08-02T07:45:55: cleanup
 2025-08-02T07:54:40: chore(husky): add commit-msg linting
 2025-08-02T07:59:27: cleanup
+2025-08-02T08:27:28: refactor(nav): simplify routing logic
