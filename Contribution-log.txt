@@ -6722,3 +6722,4 @@
 2025-08-02T16:34:16: fix(css): fix z-index conflict in header
 2025-08-02T16:48:01: fix(route): fix redirect loop after login
 2025-08-02T16:49:28: docs(architecture): add component diagram
+2025-08-02T18:13:23: refactor(service): improve dependency injection
