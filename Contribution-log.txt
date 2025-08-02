@@ -6706,3 +6706,4 @@
 2025-08-02T11:04:17: refactor(db): extract repository layer
 2025-08-02T11:07:02: ez patch
 2025-08-02T11:22:43: fix(route): fix redirect loop after login
+2025-08-02T12:04:09: refactor(code): replace hardcoded constants
