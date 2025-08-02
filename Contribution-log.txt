@@ -6711,3 +6711,4 @@
 2025-08-02T12:47:56: chore(build): remove legacy scripts
 2025-08-02T12:48:53: chore(lint): fix pre-commit hook errors
 2025-08-02T13:05:01: oops
+2025-08-02T13:36:43: refactor(utils): remove unused helper functions
