@@ -6729,3 +6729,4 @@
 2025-08-02T20:42:41: fix(logs): suppress sensitive data in console
 2025-08-02T21:07:53: refactor(nav): simplify routing logic
 2025-08-02T21:35:50: docs(setup): clarify local environment variables
+2025-08-02T21:38:43: chore(git): update .gitignore
