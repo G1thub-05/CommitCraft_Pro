@@ -6694,3 +6694,4 @@
 2025-08-02T07:12:54: chore(deps): bump dependencies
 2025-08-02T07:14:01: feat(api): add support for OAuth2 login
 2025-08-02T07:45:55: cleanup
+2025-08-02T07:54:40: chore(husky): add commit-msg linting
