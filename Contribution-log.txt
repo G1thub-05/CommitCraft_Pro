@@ -6723,3 +6723,4 @@
 2025-08-02T16:48:01: fix(route): fix redirect loop after login
 2025-08-02T16:49:28: docs(architecture): add component diagram
 2025-08-02T18:13:23: refactor(service): improve dependency injection
+2025-08-02T18:29:14: fix(deps): update vulnerable library version
