@@ -6701,3 +6701,4 @@
 2025-08-02T08:55:32: polishing
 2025-08-02T08:58:16: fix(cart): resolve state mismatch
 2025-08-02T08:58:35: fix(auth): resolve race condition in token refresh
+2025-08-02T09:39:15: perf(api): cache responses for public routes
