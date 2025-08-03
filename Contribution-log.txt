@@ -6739,3 +6739,4 @@
 2025-08-04T03:22:26: quick fix
 2025-08-04T03:53:03: final touch
 2025-08-04T03:56:10: fix(i18n): fix broken string interpolation
+2025-08-04T04:56:11: docs(readme): add setup instructions
