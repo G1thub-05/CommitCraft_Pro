@@ -6740,3 +6740,4 @@
 2025-08-04T03:53:03: final touch
 2025-08-04T03:56:10: fix(i18n): fix broken string interpolation
 2025-08-04T04:56:11: docs(readme): add setup instructions
+2025-08-04T05:01:34: feat(cart): add 'save for later' functionality
