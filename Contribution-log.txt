@@ -6770,3 +6770,4 @@
 2025-08-04T15:50:16: refactor(api): standardize error response format
 2025-08-04T16:41:37: fix(route): fix redirect loop after login
 2025-08-04T17:22:33: perf(api): cache responses for public routes
+2025-08-04T17:47:36: feat(email): integrate SendGrid
