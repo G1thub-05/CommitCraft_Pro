@@ -6783,3 +6783,4 @@
 2025-08-04T21:14:56: refactor(api): standardize error response format
 2025-08-04T21:19:31: fix(ui): fix overflow issue on mobile
 2025-08-04T21:54:26: fix(db): prevent duplicate user insertion
+2025-08-05T00:00:10: refactor(utils): remove unused helper functions
