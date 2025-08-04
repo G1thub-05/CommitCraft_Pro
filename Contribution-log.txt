@@ -6780,3 +6780,4 @@
 2025-08-04T20:18:11: perf(deps): replace heavy library with lightweight
 2025-08-04T21:11:31: perf(db): add index to email column
 2025-08-04T21:12:04: polishing
+2025-08-04T21:14:56: refactor(api): standardize error response format
