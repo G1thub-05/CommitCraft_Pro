@@ -6750,3 +6750,4 @@
 2025-08-04T07:44:29: refactor(nav): simplify routing logic
 2025-08-04T08:33:55: feat(settings): add password strength meter
 2025-08-04T08:43:34: chore(git): update .gitignore
+2025-08-04T08:51:43: docs(config): document environment configuration
