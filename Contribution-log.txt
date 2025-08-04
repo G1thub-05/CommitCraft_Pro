@@ -6758,3 +6758,4 @@
 2025-08-04T10:27:59: docs(architecture): add component diagram
 2025-08-04T11:02:42: chore(git): update .gitignore
 2025-08-04T11:23:46: feat(auth): add user registration endpoint
+2025-08-04T12:34:57: perf(assets): compress static images
