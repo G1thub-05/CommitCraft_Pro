@@ -6768,3 +6768,4 @@
 2025-08-04T14:24:21: refactor(css): migrate to CSS variables
 2025-08-04T15:46:26: feat(settings): add password strength meter
 2025-08-04T15:50:16: refactor(api): standardize error response format
+2025-08-04T16:41:37: fix(route): fix redirect loop after login
