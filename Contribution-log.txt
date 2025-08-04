@@ -6762,3 +6762,4 @@
 2025-08-04T12:41:04: docs(architecture): add component diagram
 2025-08-04T12:56:54: perf(query): reduce database fetch operations
 2025-08-04T13:11:40: feat(api): add support for OAuth2 login
+2025-08-04T13:23:51: refactor(code): replace hardcoded constants
