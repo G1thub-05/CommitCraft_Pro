@@ -6771,3 +6771,4 @@
 2025-08-04T16:41:37: fix(route): fix redirect loop after login
 2025-08-04T17:22:33: perf(api): cache responses for public routes
 2025-08-04T17:47:36: feat(email): integrate SendGrid
+2025-08-04T18:04:41: refactor(nav): simplify routing logic
