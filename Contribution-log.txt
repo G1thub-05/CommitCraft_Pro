@@ -6782,3 +6782,4 @@
 2025-08-04T21:12:04: polishing
 2025-08-04T21:14:56: refactor(api): standardize error response format
 2025-08-04T21:19:31: fix(ui): fix overflow issue on mobile
+2025-08-04T21:54:26: fix(db): prevent duplicate user insertion
