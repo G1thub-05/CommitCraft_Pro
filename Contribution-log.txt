@@ -6816,3 +6816,4 @@
 2025-08-05T17:57:00: typo
 2025-08-05T19:18:42: refactor(ui): split large component into smaller ones
 2025-08-05T19:51:05: fix(auth): resolve race condition in token refresh
+2025-08-05T20:10:33: refactor(utils): remove unused helper functions
