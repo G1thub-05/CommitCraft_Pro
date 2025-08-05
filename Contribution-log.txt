@@ -6804,3 +6804,4 @@
 2025-08-05T11:53:09: refactor(css): migrate to CSS variables
 2025-08-05T12:42:49: refactor(service): improve dependency injection
 2025-08-05T12:48:15: more stuff
+2025-08-05T14:46:51: chore(build): remove legacy scripts
