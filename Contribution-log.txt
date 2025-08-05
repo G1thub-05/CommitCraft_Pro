@@ -6819,3 +6819,4 @@
 2025-08-05T20:10:33: refactor(utils): remove unused helper functions
 2025-08-05T20:14:23: docs(readme): add setup instructions
 2025-08-05T20:18:26: feat(filter): add price range filter
+2025-08-05T20:29:39: chore(config): update tailwind.config.js
