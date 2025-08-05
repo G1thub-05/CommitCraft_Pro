@@ -6818,3 +6818,4 @@
 2025-08-05T19:51:05: fix(auth): resolve race condition in token refresh
 2025-08-05T20:10:33: refactor(utils): remove unused helper functions
 2025-08-05T20:14:23: docs(readme): add setup instructions
+2025-08-05T20:18:26: feat(filter): add price range filter
