@@ -6794,3 +6794,4 @@
 2025-08-05T06:36:55: chore(deps-dev): update jest to latest
 2025-08-05T06:42:11: perf(code): optimize loops
 2025-08-05T06:53:01: just committing
+2025-08-05T07:49:12: refactor(utils): remove unused helper functions
