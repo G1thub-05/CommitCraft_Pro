@@ -6809,3 +6809,4 @@
 2025-08-05T15:26:11: cleanup
 2025-08-05T15:39:22: chore(docker): update base image
 2025-08-05T16:02:23: fix(cart): resolve state mismatch
+2025-08-05T16:24:45: feat(api): add support for OAuth2 login
