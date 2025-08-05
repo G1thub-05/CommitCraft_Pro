@@ -6822,3 +6822,4 @@
 2025-08-05T20:29:39: chore(config): update tailwind.config.js
 2025-08-05T20:42:30: refactor(api): standardize error response format
 2025-08-05T21:47:36: refactor(nav): simplify routing logic
+2025-08-05T22:14:33: docs(readme): add setup instructions
