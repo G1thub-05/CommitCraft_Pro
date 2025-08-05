@@ -6821,3 +6821,4 @@
 2025-08-05T20:18:26: feat(filter): add price range filter
 2025-08-05T20:29:39: chore(config): update tailwind.config.js
 2025-08-05T20:42:30: refactor(api): standardize error response format
+2025-08-05T21:47:36: refactor(nav): simplify routing logic
