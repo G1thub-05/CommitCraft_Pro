@@ -6832,3 +6832,4 @@
 2025-08-06T12:45:07: refactor(api): standardize error response format
 2025-08-06T13:39:20: fix(api): fix incorrect status code on 404
 2025-08-06T14:15:49: ez patch
+2025-08-06T22:08:34: refactor(nav): simplify routing logic
