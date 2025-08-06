@@ -6841,3 +6841,4 @@
 2025-08-07T04:15:43: perf(deps): replace heavy library with lightweight
 2025-08-07T04:21:53: refactor(auth): move auth logic to middleware
 2025-08-07T04:38:11: docs(readme): add setup instructions
+2025-08-07T05:12:59: feat(settings): add password strength meter
