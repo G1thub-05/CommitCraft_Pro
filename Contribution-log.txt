@@ -6829,3 +6829,4 @@
 2025-08-06T08:00:34: perf(api): cache responses for public routes
 2025-08-06T09:26:33: fix(search): handle empty queries gracefully
 2025-08-06T10:10:51: ez patch
+2025-08-06T12:45:07: refactor(api): standardize error response format
