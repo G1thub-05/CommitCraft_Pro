@@ -6834,3 +6834,4 @@
 2025-08-06T14:15:49: ez patch
 2025-08-06T22:08:34: refactor(nav): simplify routing logic
 2025-08-07T00:03:15: fix(api): fix incorrect status code on 404
+2025-08-07T00:03:45: docs(readme): add setup instructions
