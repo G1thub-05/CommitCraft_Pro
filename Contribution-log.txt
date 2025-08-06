@@ -6826,3 +6826,4 @@
 2025-08-06T00:27:03: fix(deps): update vulnerable library version
 2025-08-06T01:52:24: just committing
 2025-08-06T02:04:00: wip
+2025-08-06T08:00:34: perf(api): cache responses for public routes
