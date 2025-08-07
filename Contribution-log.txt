@@ -6870,3 +6870,4 @@
 2025-08-07T20:43:46: minor tweaks
 2025-08-07T21:06:33: oops
 2025-08-07T21:41:01: refactor(nav): simplify routing logic
+2025-08-07T22:15:51: feat(search): implement fuzzy search
