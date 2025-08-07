@@ -6847,3 +6847,4 @@
 2025-08-07T05:52:29: feat(filter): add price range filter
 2025-08-07T06:00:43: fix(ui): fix overflow issue on mobile
 2025-08-07T06:22:15: fix(perf): resolve memory leak in data stream
+2025-08-07T06:57:59: perf(render): memoize expensive components
