@@ -6869,3 +6869,4 @@
 2025-08-07T19:00:30: feat(dashboard): add activity summary widget
 2025-08-07T20:43:46: minor tweaks
 2025-08-07T21:06:33: oops
+2025-08-07T21:41:01: refactor(nav): simplify routing logic
