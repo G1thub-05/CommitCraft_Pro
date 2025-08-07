@@ -6843,3 +6843,4 @@
 2025-08-07T04:38:11: docs(readme): add setup instructions
 2025-08-07T05:12:59: feat(settings): add password strength meter
 2025-08-07T05:29:43: perf(assets): compress static images
+2025-08-07T05:34:14: chore(config): update tailwind.config.js
