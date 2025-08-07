@@ -6862,3 +6862,4 @@
 2025-08-07T13:12:09: chore(lint): fix pre-commit hook errors
 2025-08-07T13:49:47: chore(assets): remove unused icons
 2025-08-07T16:33:50: refactor(utils): remove unused helper functions
+2025-08-07T17:16:27: chore(build): remove legacy scripts
