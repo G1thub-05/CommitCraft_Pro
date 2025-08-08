@@ -6876,3 +6876,4 @@
 2025-08-08T12:24:38: wip
 2025-08-08T19:27:00: feat(ui): implement dark mode toggle
 2025-08-09T01:10:22: refactor(db): extract repository layer
+2025-08-09T01:41:48: feat(api): add support for OAuth2 login
