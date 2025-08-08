@@ -6878,3 +6878,4 @@
 2025-08-09T01:10:22: refactor(db): extract repository layer
 2025-08-09T01:41:48: feat(api): add support for OAuth2 login
 2025-08-09T03:02:46: fix(perf): resolve memory leak in data stream
+2025-08-09T03:36:25: docs(setup): clarify local environment variables
