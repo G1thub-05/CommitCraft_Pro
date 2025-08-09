@@ -6887,3 +6887,4 @@
 2025-08-09T09:23:43: chore(config): update tailwind.config.js
 2025-08-09T09:30:39: refactor(api): standardize error response format
 2025-08-09T09:30:59: refactor(api): standardize error response format
+2025-08-09T09:35:25: docs(architecture): add component diagram
