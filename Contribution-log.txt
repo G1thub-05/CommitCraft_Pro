@@ -6905,3 +6905,4 @@
 2025-08-09T20:26:50: cleanup
 2025-08-09T20:40:32: wip
 2025-08-09T22:07:01: minor tweaks
+2025-08-09T23:57:08: docs(api): document user endpoints
