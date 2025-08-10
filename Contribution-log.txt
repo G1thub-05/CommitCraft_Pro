@@ -6907,3 +6907,4 @@
 2025-08-09T22:07:01: minor tweaks
 2025-08-09T23:57:08: docs(api): document user endpoints
 2025-08-11T00:00:44: fix(ui): fix overflow issue on mobile
+2025-08-11T00:10:37: fix(validation): allow special chars in username
