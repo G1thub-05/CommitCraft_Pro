@@ -6918,3 +6918,4 @@
 2025-08-11T14:30:31: docs(readme): add project badges
 2025-08-11T18:41:53: docs(api): document user endpoints
 2025-08-11T19:31:30: refactor(utils): remove unused helper functions
+2025-08-11T20:56:39: fix(auth): resolve race condition in token refresh
