@@ -6909,3 +6909,4 @@
 2025-08-11T00:00:44: fix(ui): fix overflow issue on mobile
 2025-08-11T00:10:37: fix(validation): allow special chars in username
 2025-08-11T04:53:56: updates
+2025-08-11T05:36:57: refactor(code): replace hardcoded constants
