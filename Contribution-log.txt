@@ -6923,3 +6923,4 @@
 2025-08-11T23:26:10: docs(readme): add setup instructions
 2025-08-13T01:42:44: typo
 2025-08-13T05:04:45: feat(profile): allow users to upload avatar
+2025-08-13T05:21:03: refactor(service): improve dependency injection
