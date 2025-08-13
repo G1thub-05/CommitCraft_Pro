@@ -6935,3 +6935,4 @@
 2025-08-13T21:51:49: perf(ui): lazy load images
 2025-08-13T22:26:04: chore(git): update .gitignore
 2025-08-13T23:54:08: final touch
+2025-08-14T00:25:54: perf(network): enable gzip compression
