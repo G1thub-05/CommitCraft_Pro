@@ -6932,3 +6932,4 @@
 2025-08-13T19:59:32: refactor(api): standardize error response format
 2025-08-13T20:04:32: polishing
 2025-08-13T21:22:26: refactor(auth): move auth logic to middleware
+2025-08-13T21:51:49: perf(ui): lazy load images
