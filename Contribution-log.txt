@@ -6945,3 +6945,4 @@
 2025-08-14T12:19:34: chore(config): update tailwind.config.js
 2025-08-14T13:01:24: chore(git): update .gitignore
 2025-08-14T15:52:24: refactor(nav): simplify routing logic
+2025-08-14T16:04:03: perf(network): enable gzip compression
