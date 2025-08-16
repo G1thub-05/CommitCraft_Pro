@@ -6952,3 +6952,4 @@
 2025-08-16T01:54:16: refactor(auth): move auth logic to middleware
 2025-08-16T06:00:06: oops
 2025-08-16T09:07:08: fix(validation): allow special chars in username
+2025-08-16T13:03:22: perf(ui): lazy load images
