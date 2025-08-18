@@ -6962,3 +6962,4 @@
 2025-08-18T05:42:58: fix(api): correct calculation error in tax module
 2025-08-18T06:16:46: chore(config): update tailwind.config.js
 2025-08-18T06:50:29: refactor(auth): move auth logic to middleware
+2025-08-18T07:10:20: chore(docker): update base image
