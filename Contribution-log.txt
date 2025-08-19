@@ -7016,3 +7016,4 @@
 2025-08-19T21:16:11: refactor(utils): remove unused helper functions
 2025-08-19T21:59:48: cleanup
 2025-08-19T22:01:30: fix(ui): fix overflow issue on mobile
+2025-08-19T23:25:41: perf(deps): replace heavy library with lightweight
