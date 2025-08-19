@@ -7005,3 +7005,4 @@
 2025-08-19T17:02:37: refactor(nav): simplify routing logic
 2025-08-19T17:07:15: fix(api): fix incorrect status code on 404
 2025-08-19T17:07:59: docs(license): update copyright year
+2025-08-19T17:30:35: refactor(css): migrate to CSS variables
