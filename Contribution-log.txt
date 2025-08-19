@@ -6984,3 +6984,4 @@
 2025-08-19T04:54:31: perf(bundle): enable tree-shaking
 2025-08-19T05:45:20: feat(search): implement fuzzy search
 2025-08-19T06:00:53: feat(api): add support for OAuth2 login
+2025-08-19T06:05:21: refactor(code): replace hardcoded constants
