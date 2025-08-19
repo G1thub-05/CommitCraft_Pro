@@ -7003,3 +7003,4 @@
 2025-08-19T16:16:42: refactor(nav): simplify routing logic
 2025-08-19T16:42:52: fix(search): handle empty queries gracefully
 2025-08-19T17:02:37: refactor(nav): simplify routing logic
+2025-08-19T17:07:15: fix(api): fix incorrect status code on 404
