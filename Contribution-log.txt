@@ -7000,3 +7000,4 @@
 2025-08-19T14:31:05: perf(code): optimize loops
 2025-08-19T15:26:35: wip
 2025-08-19T16:05:46: docs(setup): clarify local environment variables
+2025-08-19T16:16:42: refactor(nav): simplify routing logic
