@@ -7012,3 +7012,4 @@
 2025-08-19T18:21:56: perf(network): enable gzip compression
 2025-08-19T18:53:47: ez patch
 2025-08-19T20:10:55: docs(changelog): add release notes for v1.2.0
+2025-08-19T20:26:16: refactor(code): replace hardcoded constants
