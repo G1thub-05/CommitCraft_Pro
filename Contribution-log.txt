@@ -7006,3 +7006,4 @@
 2025-08-19T17:07:15: fix(api): fix incorrect status code on 404
 2025-08-19T17:07:59: docs(license): update copyright year
 2025-08-19T17:30:35: refactor(css): migrate to CSS variables
+2025-08-19T17:56:48: feat(settings): add password strength meter
