@@ -6992,3 +6992,4 @@
 2025-08-19T09:44:51: refactor(utils): remove unused helper functions
 2025-08-19T10:02:19: refactor(auth): move auth logic to middleware
 2025-08-19T10:06:16: bug hunting
+2025-08-19T11:11:02: perf(bundle): enable tree-shaking
