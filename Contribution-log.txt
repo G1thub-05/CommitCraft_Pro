@@ -7033,3 +7033,4 @@
 2025-08-21T02:23:06: refactor(db): extract repository layer
 2025-08-21T02:23:48: refactor(db): extract repository layer
 2025-08-21T02:59:08: refactor(css): migrate to CSS variables
+2025-08-21T03:39:30: chore(husky): add commit-msg linting
