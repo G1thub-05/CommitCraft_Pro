@@ -7024,3 +7024,4 @@
 2025-08-20T18:15:05: wip
 2025-08-21T00:49:37: feat(export): add CSV export for reports
 2025-08-21T01:04:03: perf(ui): lazy load images
+2025-08-21T01:20:33: cleanup
