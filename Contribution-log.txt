@@ -7022,3 +7022,4 @@
 2025-08-20T10:22:13: perf(render): memoize expensive components
 2025-08-20T16:52:35: docs(contrib): add contribution guidelines
 2025-08-20T18:15:05: wip
+2025-08-21T00:49:37: feat(export): add CSV export for reports
