@@ -7019,3 +7019,4 @@
 2025-08-19T23:25:41: perf(deps): replace heavy library with lightweight
 2025-08-19T23:33:23: feat(api): add support for OAuth2 login
 2025-08-20T03:24:20: perf(api): cache responses for public routes
+2025-08-20T10:22:13: perf(render): memoize expensive components
