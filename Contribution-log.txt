@@ -7036,3 +7036,4 @@
 2025-08-21T03:39:30: chore(husky): add commit-msg linting
 2025-08-21T03:45:20: polishing
 2025-08-21T04:30:38: docs(changelog): add release notes for v1.2.0
+2025-08-21T05:19:40: fix(deps): update vulnerable library version
