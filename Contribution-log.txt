@@ -7074,3 +7074,4 @@
 2025-08-21T23:00:12: oops
 2025-08-21T23:17:57: more stuff
 2025-08-22T04:42:52: fix(i18n): fix broken string interpolation
+2025-08-22T04:52:08: docs(style): fix typos in README
