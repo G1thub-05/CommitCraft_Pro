@@ -7061,3 +7061,4 @@
 2025-08-21T17:22:12: refactor(code): replace hardcoded constants
 2025-08-21T18:00:14: oops
 2025-08-21T18:20:22: docs(api): document user endpoints
+2025-08-21T18:48:26: cleanup
