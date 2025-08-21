@@ -7064,3 +7064,4 @@
 2025-08-21T18:48:26: cleanup
 2025-08-21T18:50:01: chore(husky): add commit-msg linting
 2025-08-21T19:16:33: docs(setup): clarify local environment variables
+2025-08-21T19:28:58: just committing
