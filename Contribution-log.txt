@@ -7053,3 +7053,4 @@
 2025-08-21T13:37:10: fix(route): fix redirect loop after login
 2025-08-21T13:50:14: docs(readme): add setup instructions
 2025-08-21T13:59:37: perf(network): enable gzip compression
+2025-08-21T15:30:55: feat(cart): add 'save for later' functionality
