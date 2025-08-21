@@ -7051,3 +7051,4 @@
 2025-08-21T12:07:23: fix(perf): resolve memory leak in data stream
 2025-08-21T12:16:39: just committing
 2025-08-21T13:37:10: fix(route): fix redirect loop after login
+2025-08-21T13:50:14: docs(readme): add setup instructions
