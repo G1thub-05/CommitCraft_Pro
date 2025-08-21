@@ -7037,3 +7037,4 @@
 2025-08-21T03:45:20: polishing
 2025-08-21T04:30:38: docs(changelog): add release notes for v1.2.0
 2025-08-21T05:19:40: fix(deps): update vulnerable library version
+2025-08-21T06:02:34: fix(forms): fix submit button disabled state
