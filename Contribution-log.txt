@@ -7056,3 +7056,4 @@
 2025-08-21T15:30:55: feat(cart): add 'save for later' functionality
 2025-08-21T15:56:12: fix(validation): allow special chars in username
 2025-08-21T15:59:21: fix(cart): resolve state mismatch
+2025-08-21T16:25:31: refactor(ui): split large component into smaller ones
