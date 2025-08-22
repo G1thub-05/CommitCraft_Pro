@@ -7079,3 +7079,4 @@
 2025-08-22T06:37:03: oops
 2025-08-22T09:08:30: docs(readme): add project badges
 2025-08-22T10:37:17: perf(ui): lazy load images
+2025-08-22T11:32:29: perf(deps): replace heavy library with lightweight
