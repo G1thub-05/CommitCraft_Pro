@@ -7089,3 +7089,4 @@
 2025-08-23T03:25:51: docs(setup): clarify local environment variables
 2025-08-23T04:48:26: docs(contrib): add contribution guidelines
 2025-08-23T05:00:54: feat(api): add support for OAuth2 login
+2025-08-23T05:24:12: chore(git): update .gitignore
