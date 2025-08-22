@@ -7081,3 +7081,4 @@
 2025-08-22T10:37:17: perf(ui): lazy load images
 2025-08-22T11:32:29: perf(deps): replace heavy library with lightweight
 2025-08-22T13:01:56: cleanup
+2025-08-22T14:51:32: fix(perf): resolve memory leak in data stream
