@@ -7095,3 +7095,4 @@
 2025-08-23T08:09:41: chore(assets): remove unused icons
 2025-08-23T13:04:44: refactor(code): replace hardcoded constants
 2025-08-23T16:44:08: oops
+2025-08-23T19:09:55: refactor(api): standardize error response format
