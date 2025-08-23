@@ -7091,3 +7091,4 @@
 2025-08-23T05:00:54: feat(api): add support for OAuth2 login
 2025-08-23T05:24:12: chore(git): update .gitignore
 2025-08-23T06:37:53: refactor(css): migrate to CSS variables
+2025-08-23T07:44:56: docs(architecture): add component diagram
