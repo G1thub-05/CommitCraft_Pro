@@ -7093,3 +7093,4 @@
 2025-08-23T06:37:53: refactor(css): migrate to CSS variables
 2025-08-23T07:44:56: docs(architecture): add component diagram
 2025-08-23T08:09:41: chore(assets): remove unused icons
+2025-08-23T13:04:44: refactor(code): replace hardcoded constants
