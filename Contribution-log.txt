@@ -7137,3 +7137,4 @@
 2025-08-24T18:41:42: fix(api): correct calculation error in tax module
 2025-08-24T19:06:00: bug hunting
 2025-08-24T19:30:59: chore(docker): update base image
+2025-08-24T20:03:41: feat(search): implement fuzzy search
