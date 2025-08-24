@@ -7141,3 +7141,4 @@
 2025-08-24T21:23:32: minor tweaks
 2025-08-24T21:59:55: refactor(db): extract repository layer
 2025-08-24T22:25:36: refactor(api): standardize error response format
+2025-08-24T22:32:56: feat(dashboard): add activity summary widget
