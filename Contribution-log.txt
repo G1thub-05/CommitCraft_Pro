@@ -7132,3 +7132,4 @@
 2025-08-24T16:46:47: chore(deps-dev): update jest to latest
 2025-08-24T16:51:31: feat(search): implement fuzzy search
 2025-08-24T16:59:06: wip
+2025-08-24T17:33:47: docs(config): document environment configuration
