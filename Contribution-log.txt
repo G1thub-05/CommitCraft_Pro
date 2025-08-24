@@ -7112,3 +7112,4 @@
 2025-08-24T05:35:19: feat(cart): add 'save for later' functionality
 2025-08-24T05:48:03: oops
 2025-08-24T06:45:13: fix(search): handle empty queries gracefully
+2025-08-24T06:57:30: fix(ui): fix overflow issue on mobile
