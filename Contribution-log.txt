@@ -7133,3 +7133,4 @@
 2025-08-24T16:51:31: feat(search): implement fuzzy search
 2025-08-24T16:59:06: wip
 2025-08-24T17:33:47: docs(config): document environment configuration
+2025-08-24T17:56:02: minor tweaks
