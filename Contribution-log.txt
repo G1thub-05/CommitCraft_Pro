@@ -7177,3 +7177,4 @@
 2025-08-26T18:24:36: fix(forms): fix submit button disabled state
 2025-08-26T18:40:21: fix(api): fix incorrect status code on 404
 2025-08-26T18:41:18: refactor(auth): move auth logic to middleware
+2025-08-26T19:27:25: feat(email): integrate SendGrid
