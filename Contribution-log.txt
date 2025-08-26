@@ -7195,3 +7195,4 @@
 2025-08-27T03:38:52: refactor(css): migrate to CSS variables
 2025-08-27T03:51:22: fix(cart): resolve state mismatch
 2025-08-27T04:40:26: refactor(service): improve dependency injection
+2025-08-27T04:54:24: feat(export): add CSV export for reports
