@@ -7175,3 +7175,4 @@
 2025-08-26T17:10:39: feat(cart): add 'save for later' functionality
 2025-08-26T17:25:51: final touch
 2025-08-26T18:24:36: fix(forms): fix submit button disabled state
+2025-08-26T18:40:21: fix(api): fix incorrect status code on 404
