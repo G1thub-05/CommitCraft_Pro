@@ -7194,3 +7194,4 @@
 2025-08-27T03:33:23: feat(api): add pagination to product list
 2025-08-27T03:38:52: refactor(css): migrate to CSS variables
 2025-08-27T03:51:22: fix(cart): resolve state mismatch
+2025-08-27T04:40:26: refactor(service): improve dependency injection
