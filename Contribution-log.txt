@@ -7154,3 +7154,4 @@
 2025-08-26T04:48:25: refactor(code): replace hardcoded constants
 2025-08-26T05:11:34: refactor(api): standardize error response format
 2025-08-26T05:26:32: more stuff
+2025-08-26T05:44:17: fix(search): handle empty queries gracefully
