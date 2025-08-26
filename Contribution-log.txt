@@ -7161,3 +7161,4 @@
 2025-08-26T10:02:14: fix(api): correct calculation error in tax module
 2025-08-26T10:02:14: final touch
 2025-08-26T10:14:26: ez patch
+2025-08-26T11:08:45: refactor(service): improve dependency injection
