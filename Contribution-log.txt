@@ -7180,3 +7180,4 @@
 2025-08-26T19:27:25: feat(email): integrate SendGrid
 2025-08-26T20:09:28: feat(profile): allow users to upload avatar
 2025-08-26T20:15:56: feat(filter): add price range filter
+2025-08-26T20:25:01: fix(forms): fix submit button disabled state
