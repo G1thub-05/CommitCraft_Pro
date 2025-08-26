@@ -7183,3 +7183,4 @@
 2025-08-26T20:25:01: fix(forms): fix submit button disabled state
 2025-08-26T20:32:54: refactor(service): improve dependency injection
 2025-08-26T20:46:47: typo
+2025-08-26T22:06:34: fix(auth): resolve race condition in token refresh
