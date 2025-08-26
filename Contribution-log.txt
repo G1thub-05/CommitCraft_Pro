@@ -7174,3 +7174,4 @@
 2025-08-26T16:46:23: refactor(ui): split large component into smaller ones
 2025-08-26T17:10:39: feat(cart): add 'save for later' functionality
 2025-08-26T17:25:51: final touch
+2025-08-26T18:24:36: fix(forms): fix submit button disabled state
