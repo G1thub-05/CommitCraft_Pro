@@ -7185,3 +7185,4 @@
 2025-08-26T20:46:47: typo
 2025-08-26T22:06:34: fix(auth): resolve race condition in token refresh
 2025-08-26T23:11:25: feat(dashboard): add activity summary widget
+2025-08-26T23:47:18: docs(readme): add setup instructions
