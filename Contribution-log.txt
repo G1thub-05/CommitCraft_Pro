@@ -7169,3 +7169,4 @@
 2025-08-26T13:18:32: feat(api): add pagination to product list
 2025-08-26T13:59:12: feat(auth): add user registration endpoint
 2025-08-26T14:17:43: docs(style): fix typos in README
+2025-08-26T15:10:48: docs(contrib): add contribution guidelines
