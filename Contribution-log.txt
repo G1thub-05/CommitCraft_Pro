@@ -7231,3 +7231,4 @@
 2025-08-27T22:42:47: refactor(utils): remove unused helper functions
 2025-08-27T23:23:24: cleanup
 2025-08-27T23:30:15: perf(query): reduce database fetch operations
+2025-08-27T23:30:25: refactor(code): replace hardcoded constants
