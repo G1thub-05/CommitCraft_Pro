@@ -7237,3 +7237,4 @@
 2025-08-27T23:59:45: perf(ui): lazy load images
 2025-08-28T00:02:01: fix(forms): fix submit button disabled state
 2025-08-28T00:10:28: chore(ci): update build pipeline configuration
+2025-08-28T00:16:15: docs(readme): add project badges
