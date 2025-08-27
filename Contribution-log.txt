@@ -7203,3 +7203,4 @@
 2025-08-27T06:58:17: chore(lint): fix pre-commit hook errors
 2025-08-27T07:16:44: fix(ui): fix overflow issue on mobile
 2025-08-27T07:36:50: ez patch
+2025-08-27T08:11:14: feat(cart): add 'save for later' functionality
