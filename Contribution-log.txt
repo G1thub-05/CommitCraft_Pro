@@ -7234,3 +7234,4 @@
 2025-08-27T23:30:25: refactor(code): replace hardcoded constants
 2025-08-27T23:34:51: fix(css): fix z-index conflict in header
 2025-08-27T23:41:40: refactor(ui): split large component into smaller ones
+2025-08-27T23:59:45: perf(ui): lazy load images
