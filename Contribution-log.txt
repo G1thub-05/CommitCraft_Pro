@@ -7208,3 +7208,4 @@
 2025-08-27T08:15:24: minor tweaks
 2025-08-27T09:42:37: final touch
 2025-08-27T10:05:45: docs(architecture): add component diagram
+2025-08-27T10:10:45: perf(db): add index to email column
