@@ -7217,3 +7217,4 @@
 2025-08-27T14:14:41: perf(deps): replace heavy library with lightweight
 2025-08-27T14:30:09: perf(bundle): enable tree-shaking
 2025-08-27T14:32:25: wip
+2025-08-27T15:31:11: perf(ui): lazy load images
