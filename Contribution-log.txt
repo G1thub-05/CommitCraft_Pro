@@ -7224,3 +7224,4 @@
 2025-08-27T16:57:16: fix(css): fix z-index conflict in header
 2025-08-27T17:27:15: fix(route): fix redirect loop after login
 2025-08-27T18:32:17: chore(deps): bump dependencies
+2025-08-27T19:37:29: refactor(utils): remove unused helper functions
