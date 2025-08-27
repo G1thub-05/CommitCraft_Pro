@@ -7226,3 +7226,4 @@
 2025-08-27T18:32:17: chore(deps): bump dependencies
 2025-08-27T19:37:29: refactor(utils): remove unused helper functions
 2025-08-27T19:53:40: feat(profile): allow users to upload avatar
+2025-08-27T20:32:31: fix(route): fix redirect loop after login
