@@ -7216,3 +7216,4 @@
 2025-08-27T12:46:46: docs(changelog): add release notes for v1.2.0
 2025-08-27T14:14:41: perf(deps): replace heavy library with lightweight
 2025-08-27T14:30:09: perf(bundle): enable tree-shaking
+2025-08-27T14:32:25: wip
