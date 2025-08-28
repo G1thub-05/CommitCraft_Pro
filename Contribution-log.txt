@@ -7281,3 +7281,4 @@
 2025-08-29T01:26:05: wip
 2025-08-29T02:52:33: fix(auth): resolve race condition in token refresh
 2025-08-29T03:38:07: refactor(css): migrate to CSS variables
+2025-08-29T03:52:54: refactor(api): standardize error response format
