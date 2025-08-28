@@ -7274,3 +7274,4 @@
 2025-08-28T21:27:48: fix(perf): resolve memory leak in data stream
 2025-08-28T21:41:20: refactor(code): replace hardcoded constants
 2025-08-28T21:51:34: minor tweaks
+2025-08-28T22:23:41: refactor(auth): move auth logic to middleware
