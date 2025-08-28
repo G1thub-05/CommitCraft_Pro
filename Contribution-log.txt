@@ -7262,3 +7262,4 @@
 2025-08-28T16:59:24: fix(api): fix incorrect status code on 404
 2025-08-28T17:28:30: refactor(nav): simplify routing logic
 2025-08-28T17:30:39: feat(map): integrate Google Maps API
+2025-08-28T17:42:31: perf(assets): compress static images
