@@ -7250,3 +7250,4 @@
 2025-08-28T04:52:27: chore(build): remove legacy scripts
 2025-08-28T07:21:21: chore(deps-dev): update jest to latest
 2025-08-28T09:38:35: oops
+2025-08-28T10:13:03: docs(style): fix typos in README
