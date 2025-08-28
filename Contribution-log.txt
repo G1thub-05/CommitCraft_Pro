@@ -7279,3 +7279,4 @@
 2025-08-28T23:00:45: refactor(auth): move auth logic to middleware
 2025-08-29T01:15:59: feat(auth): add user registration endpoint
 2025-08-29T01:26:05: wip
+2025-08-29T02:52:33: fix(auth): resolve race condition in token refresh
