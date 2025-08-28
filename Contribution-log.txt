@@ -7259,3 +7259,4 @@
 2025-08-28T13:09:29: just committing
 2025-08-28T14:43:44: bug hunting
 2025-08-28T15:51:09: fix(route): fix redirect loop after login
+2025-08-28T16:59:24: fix(api): fix incorrect status code on 404
