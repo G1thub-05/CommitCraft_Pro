@@ -7255,3 +7255,4 @@
 2025-08-28T10:37:34: polishing
 2025-08-28T11:41:43: refactor(auth): move auth logic to middleware
 2025-08-28T11:49:33: wip
+2025-08-28T12:38:09: docs(architecture): add component diagram
