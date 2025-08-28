@@ -7272,3 +7272,4 @@
 2025-08-28T20:26:33: fix(css): fix z-index conflict in header
 2025-08-28T21:26:48: feat(cart): add 'save for later' functionality
 2025-08-28T21:27:48: fix(perf): resolve memory leak in data stream
+2025-08-28T21:41:20: refactor(code): replace hardcoded constants
