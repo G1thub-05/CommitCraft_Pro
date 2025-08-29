@@ -7308,3 +7308,4 @@
 2025-08-29T17:54:47: refactor(db): extract repository layer
 2025-08-29T18:09:50: final touch
 2025-08-29T19:20:06: docs(contrib): add contribution guidelines
+2025-08-29T21:14:19: docs(api): document user endpoints
