@@ -7290,3 +7290,4 @@
 2025-08-29T07:30:26: docs(license): update copyright year
 2025-08-29T07:35:14: fix(ui): fix overflow issue on mobile
 2025-08-29T07:46:04: docs(changelog): add release notes for v1.2.0
+2025-08-29T08:10:05: final touch
