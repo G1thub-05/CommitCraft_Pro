@@ -7296,3 +7296,4 @@
 2025-08-29T10:40:53: fix(css): fix z-index conflict in header
 2025-08-29T10:43:48: polishing
 2025-08-29T10:44:51: refactor(css): migrate to CSS variables
+2025-08-29T13:50:01: refactor(utils): remove unused helper functions
