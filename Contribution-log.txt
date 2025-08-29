@@ -7288,3 +7288,4 @@
 2025-08-29T06:41:24: feat(export): add CSV export for reports
 2025-08-29T06:53:33: cleanup
 2025-08-29T07:30:26: docs(license): update copyright year
+2025-08-29T07:35:14: fix(ui): fix overflow issue on mobile
