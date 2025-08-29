@@ -7310,3 +7310,4 @@
 2025-08-29T19:20:06: docs(contrib): add contribution guidelines
 2025-08-29T21:14:19: docs(api): document user endpoints
 2025-08-29T21:23:15: final touch
+2025-08-29T21:35:18: just committing
