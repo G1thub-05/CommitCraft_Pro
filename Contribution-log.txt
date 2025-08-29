@@ -7305,3 +7305,4 @@
 2025-08-29T15:09:06: refactor(model): optimize data structures
 2025-08-29T15:48:34: fix(route): fix redirect loop after login
 2025-08-29T15:52:24: refactor(auth): move auth logic to middleware
+2025-08-29T17:54:47: refactor(db): extract repository layer
