@@ -7292,3 +7292,4 @@
 2025-08-29T07:46:04: docs(changelog): add release notes for v1.2.0
 2025-08-29T08:10:05: final touch
 2025-08-29T08:59:34: refactor(api): standardize error response format
+2025-08-29T09:44:52: docs(api): document user endpoints
