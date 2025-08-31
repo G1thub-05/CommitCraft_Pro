@@ -7319,3 +7319,4 @@
 2025-08-30T23:22:03: refactor(utils): remove unused helper functions
 2025-08-31T03:00:02: ez patch
 2025-08-31T04:54:12: feat(api): add support for OAuth2 login
+2025-08-31T16:57:21: fix(route): fix redirect loop after login
