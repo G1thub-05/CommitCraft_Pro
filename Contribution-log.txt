@@ -7323,3 +7323,4 @@
 2025-09-01T07:53:26: fix(i18n): fix broken string interpolation
 2025-09-01T14:39:02: chore(git): update .gitignore
 2025-09-02T01:11:09: refactor(ui): split large component into smaller ones
+2025-09-02T23:42:31: chore(build): remove legacy scripts
