@@ -7334,3 +7334,4 @@
 2025-09-03T18:11:44: docs(readme): add setup instructions
 2025-09-03T18:57:05: chore(husky): add commit-msg linting
 2025-09-03T20:47:59: typo
+2025-09-03T22:14:16: docs(license): update copyright year
