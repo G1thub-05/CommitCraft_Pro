@@ -7337,3 +7337,4 @@
 2025-09-03T22:14:16: docs(license): update copyright year
 2025-09-04T00:22:06: feat(api): add pagination to product list
 2025-09-04T00:53:02: refactor(nav): simplify routing logic
+2025-09-04T01:20:53: chore(assets): remove unused icons
