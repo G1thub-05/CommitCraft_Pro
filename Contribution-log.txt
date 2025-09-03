@@ -7331,3 +7331,4 @@
 2025-09-03T10:46:28: chore(deps-dev): update jest to latest
 2025-09-03T14:36:52: feat(profile): allow users to upload avatar
 2025-09-03T16:22:53: refactor(ui): split large component into smaller ones
+2025-09-03T18:11:44: docs(readme): add setup instructions
