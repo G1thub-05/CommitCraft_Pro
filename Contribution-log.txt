@@ -7385,3 +7385,4 @@
 2025-09-04T18:40:34: docs(readme): add project badges
 2025-09-04T18:44:19: cleanup
 2025-09-04T18:59:56: updates
+2025-09-04T19:19:17: docs(setup): clarify local environment variables
