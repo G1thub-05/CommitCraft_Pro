@@ -7370,3 +7370,4 @@
 2025-09-04T14:07:02: feat(profile): allow users to upload avatar
 2025-09-04T14:27:19: docs(readme): add setup instructions
 2025-09-04T15:00:51: ez patch
+2025-09-04T15:05:28: refactor(api): standardize error response format
