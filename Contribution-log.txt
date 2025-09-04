@@ -7365,3 +7365,4 @@
 2025-09-04T12:18:47: docs(readme): add project badges
 2025-09-04T12:21:17: fix(api): fix incorrect status code on 404
 2025-09-04T12:32:43: wip
+2025-09-04T13:14:00: refactor(css): migrate to CSS variables
