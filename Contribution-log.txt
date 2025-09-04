@@ -7376,3 +7376,4 @@
 2025-09-04T15:54:00: final touch
 2025-09-04T16:00:06: refactor(css): migrate to CSS variables
 2025-09-04T16:13:30: docs(contrib): add contribution guidelines
+2025-09-04T16:50:41: fix(i18n): fix broken string interpolation
