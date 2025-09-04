@@ -7374,3 +7374,4 @@
 2025-09-04T15:17:02: feat(notifications): add push notification support
 2025-09-04T15:35:46: oops
 2025-09-04T15:54:00: final touch
+2025-09-04T16:00:06: refactor(css): migrate to CSS variables
