@@ -7390,3 +7390,4 @@
 2025-09-04T21:05:18: ez patch
 2025-09-04T21:35:38: docs(api): document user endpoints
 2025-09-04T21:45:18: feat(api): add support for OAuth2 login
+2025-09-04T22:25:46: fix(cart): resolve state mismatch
