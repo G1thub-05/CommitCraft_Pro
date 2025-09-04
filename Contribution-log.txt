@@ -7355,3 +7355,4 @@
 2025-09-04T08:34:50: refactor(auth): move auth logic to middleware
 2025-09-04T08:43:05: fix(perf): resolve memory leak in data stream
 2025-09-04T08:55:40: oops
+2025-09-04T10:04:20: feat(api): add support for OAuth2 login
