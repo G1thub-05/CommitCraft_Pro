@@ -7360,3 +7360,4 @@
 2025-09-04T10:31:59: refactor(api): standardize error response format
 2025-09-04T10:33:01: fix(api): fix incorrect status code on 404
 2025-09-04T10:34:31: chore(husky): add commit-msg linting
+2025-09-04T11:04:43: refactor(ui): split large component into smaller ones
