@@ -7395,3 +7395,4 @@
 2025-09-04T23:19:11: chore(deps-dev): update jest to latest
 2025-09-04T23:38:08: feat(cart): add 'save for later' functionality
 2025-09-05T02:20:02: feat(filter): add price range filter
+2025-09-05T14:02:32: fix(validation): allow special chars in username
