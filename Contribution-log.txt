@@ -7405,3 +7405,4 @@
 2025-09-06T12:27:11: feat(cart): add 'save for later' functionality
 2025-09-06T15:47:47: docs(readme): add project badges
 2025-09-06T17:15:53: refactor(model): optimize data structures
+2025-09-06T21:00:37: docs(config): document environment configuration
