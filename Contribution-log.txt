@@ -7403,3 +7403,4 @@
 2025-09-06T08:31:47: perf(deps): replace heavy library with lightweight
 2025-09-06T10:53:35: fix(css): fix z-index conflict in header
 2025-09-06T12:27:11: feat(cart): add 'save for later' functionality
+2025-09-06T15:47:47: docs(readme): add project badges
