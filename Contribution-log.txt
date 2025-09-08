@@ -7408,3 +7408,4 @@
 2025-09-06T21:00:37: docs(config): document environment configuration
 2025-09-06T22:53:30: chore(git): update .gitignore
 2025-09-08T05:55:37: more stuff
+2025-09-08T12:50:28: feat(api): add support for OAuth2 login
