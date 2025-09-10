@@ -7420,3 +7420,4 @@
 2025-09-10T08:51:18: updates
 2025-09-10T13:11:42: fix(css): fix z-index conflict in header
 2025-09-10T14:50:23: fix(i18n): fix broken string interpolation
+2025-09-10T16:21:41: refactor(auth): move auth logic to middleware
