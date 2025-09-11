@@ -7434,3 +7434,4 @@
 2025-09-12T02:56:07: perf(bundle): enable tree-shaking
 2025-09-12T04:32:55: minor tweaks
 2025-09-12T04:42:50: chore(deps): bump dependencies
+2025-09-12T05:03:27: docs(setup): clarify local environment variables
