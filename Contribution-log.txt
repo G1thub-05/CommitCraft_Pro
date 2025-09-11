@@ -7432,3 +7432,4 @@
 2025-09-12T02:03:42: wip
 2025-09-12T02:40:33: docs(readme): add setup instructions
 2025-09-12T02:56:07: perf(bundle): enable tree-shaking
+2025-09-12T04:32:55: minor tweaks
