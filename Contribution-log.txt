@@ -7430,3 +7430,4 @@
 2025-09-12T00:41:57: fix(db): prevent duplicate user insertion
 2025-09-12T01:21:36: fix(i18n): fix broken string interpolation
 2025-09-12T02:03:42: wip
+2025-09-12T02:40:33: docs(readme): add setup instructions
