@@ -7458,3 +7458,4 @@
 2025-09-12T16:06:10: docs(changelog): add release notes for v1.2.0
 2025-09-12T17:05:26: feat(auth): add user registration endpoint
 2025-09-12T17:14:53: docs(style): fix typos in README
+2025-09-12T17:21:51: quick fix
