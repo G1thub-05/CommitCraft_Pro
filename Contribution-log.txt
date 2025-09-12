@@ -7456,3 +7456,4 @@
 2025-09-12T15:51:44: bug hunting
 2025-09-12T15:58:01: docs(contrib): add contribution guidelines
 2025-09-12T16:06:10: docs(changelog): add release notes for v1.2.0
+2025-09-12T17:05:26: feat(auth): add user registration endpoint
