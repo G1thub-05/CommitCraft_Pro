@@ -7468,3 +7468,4 @@
 2025-09-12T21:01:13: refactor(db): extract repository layer
 2025-09-12T21:28:23: feat(api): add pagination to product list
 2025-09-12T21:37:21: more stuff
+2025-09-12T21:57:42: fix(logs): suppress sensitive data in console
