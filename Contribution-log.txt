@@ -7451,3 +7451,4 @@
 2025-09-12T14:02:45: chore(assets): remove unused icons
 2025-09-12T14:24:18: fix(css): fix z-index conflict in header
 2025-09-12T14:26:04: more stuff
+2025-09-12T14:59:00: refactor(model): optimize data structures
