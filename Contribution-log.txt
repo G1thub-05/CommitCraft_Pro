@@ -7463,3 +7463,4 @@
 2025-09-12T19:59:23: perf(api): cache responses for public routes
 2025-09-12T20:31:24: more stuff
 2025-09-12T20:33:51: bug hunting
+2025-09-12T20:42:32: perf(ui): lazy load images
