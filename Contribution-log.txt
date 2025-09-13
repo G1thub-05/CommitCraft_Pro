@@ -7475,3 +7475,4 @@
 2025-09-14T00:22:10: refactor(css): migrate to CSS variables
 2025-09-14T00:30:41: perf(ui): lazy load images
 2025-09-14T01:22:07: refactor(ui): split large component into smaller ones
+2025-09-14T03:11:00: refactor(code): replace hardcoded constants
