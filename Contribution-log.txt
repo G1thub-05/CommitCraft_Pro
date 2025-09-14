@@ -7495,3 +7495,4 @@
 2025-09-14T13:37:06: ez patch
 2025-09-14T14:08:19: chore(docker): update base image
 2025-09-14T15:39:27: refactor(ui): split large component into smaller ones
+2025-09-14T16:32:19: docs(readme): add setup instructions
