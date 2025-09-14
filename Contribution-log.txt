@@ -7486,3 +7486,4 @@
 2025-09-14T08:24:19: fix(search): handle empty queries gracefully
 2025-09-14T09:42:36: docs(changelog): add release notes for v1.2.0
 2025-09-14T10:14:49: docs(license): update copyright year
+2025-09-14T10:40:51: fix(logs): suppress sensitive data in console
