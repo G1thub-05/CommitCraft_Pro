@@ -7504,3 +7504,4 @@
 2025-09-14T19:24:26: fix(css): fix z-index conflict in header
 2025-09-14T19:48:09: wip
 2025-09-14T20:09:07: docs(contrib): add contribution guidelines
+2025-09-14T21:42:03: chore(husky): add commit-msg linting
