@@ -7499,3 +7499,4 @@
 2025-09-14T17:59:15: docs(changelog): add release notes for v1.2.0
 2025-09-14T18:22:45: refactor(db): extract repository layer
 2025-09-14T18:31:16: docs(architecture): add component diagram
+2025-09-14T18:40:44: refactor(auth): move auth logic to middleware
