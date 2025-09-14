@@ -7491,3 +7491,4 @@
 2025-09-14T11:20:07: feat(search): implement fuzzy search
 2025-09-14T12:04:34: refactor(db): extract repository layer
 2025-09-14T13:18:49: docs(api): document user endpoints
+2025-09-14T13:32:40: refactor(auth): move auth logic to middleware
