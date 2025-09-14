@@ -7484,3 +7484,4 @@
 2025-09-14T07:28:46: chore(deps): bump dependencies
 2025-09-14T07:50:53: perf(deps): replace heavy library with lightweight
 2025-09-14T08:24:19: fix(search): handle empty queries gracefully
+2025-09-14T09:42:36: docs(changelog): add release notes for v1.2.0
