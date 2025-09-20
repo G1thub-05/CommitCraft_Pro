@@ -7522,3 +7522,4 @@
 2025-09-20T08:12:09: more stuff
 2025-09-20T10:09:34: perf(deps): replace heavy library with lightweight
 2025-09-20T18:38:59: feat(api): add pagination to product list
+2025-09-20T19:28:14: fix(db): prevent duplicate user insertion
