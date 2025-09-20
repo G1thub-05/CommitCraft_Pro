@@ -7527,3 +7527,4 @@
 2025-09-20T21:50:57: just committing
 2025-09-20T22:36:27: perf(api): cache responses for public routes
 2025-09-21T01:39:35: fix(search): handle empty queries gracefully
+2025-09-21T01:53:01: docs(contrib): add contribution guidelines
