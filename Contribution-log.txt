@@ -7568,3 +7568,4 @@
 2025-09-21T17:27:04: refactor(utils): remove unused helper functions
 2025-09-21T17:46:50: refactor(service): improve dependency injection
 2025-09-21T18:49:57: feat(dashboard): add activity summary widget
+2025-09-21T19:13:18: feat(api): add support for OAuth2 login
