@@ -7572,3 +7572,4 @@
 2025-09-21T19:23:02: refactor(nav): simplify routing logic
 2025-09-21T20:19:26: docs(readme): add project badges
 2025-09-21T20:45:57: chore(config): update tailwind.config.js
+2025-09-21T21:02:51: fix(auth): resolve race condition in token refresh
