@@ -7539,3 +7539,4 @@
 2025-09-21T05:56:32: typo
 2025-09-21T06:05:26: refactor(model): optimize data structures
 2025-09-21T07:14:02: final touch
+2025-09-21T07:20:12: docs(readme): add setup instructions
