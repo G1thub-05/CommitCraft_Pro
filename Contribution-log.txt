@@ -7570,3 +7570,4 @@
 2025-09-21T18:49:57: feat(dashboard): add activity summary widget
 2025-09-21T19:13:18: feat(api): add support for OAuth2 login
 2025-09-21T19:23:02: refactor(nav): simplify routing logic
+2025-09-21T20:19:26: docs(readme): add project badges
