@@ -7551,3 +7551,4 @@
 2025-09-21T10:26:12: docs(license): update copyright year
 2025-09-21T10:28:27: refactor(api): standardize error response format
 2025-09-21T10:47:42: refactor(utils): remove unused helper functions
+2025-09-21T10:58:15: docs(api): document user endpoints
