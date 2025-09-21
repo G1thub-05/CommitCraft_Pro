@@ -7565,3 +7565,4 @@
 2025-09-21T16:24:14: refactor(db): extract repository layer
 2025-09-21T17:06:06: refactor(auth): move auth logic to middleware
 2025-09-21T17:06:26: perf(api): cache responses for public routes
+2025-09-21T17:27:04: refactor(utils): remove unused helper functions
