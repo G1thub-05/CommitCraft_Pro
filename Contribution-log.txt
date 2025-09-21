@@ -7579,3 +7579,4 @@
 2025-09-21T22:53:59: perf(db): add index to email column
 2025-09-21T22:59:54: chore(deps-dev): update jest to latest
 2025-09-21T23:11:11: refactor(nav): simplify routing logic
+2025-09-21T23:12:15: fix(auth): resolve race condition in token refresh
