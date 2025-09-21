@@ -7557,3 +7557,4 @@
 2025-09-21T11:44:53: refactor(css): migrate to CSS variables
 2025-09-21T11:50:50: perf(code): optimize loops
 2025-09-21T13:00:34: quick fix
+2025-09-21T13:08:56: refactor(api): standardize error response format
