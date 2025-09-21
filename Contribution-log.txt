@@ -7547,3 +7547,4 @@
 2025-09-21T07:54:00: refactor(css): migrate to CSS variables
 2025-09-21T08:12:58: perf(deps): replace heavy library with lightweight
 2025-09-21T08:29:08: chore(git): update .gitignore
+2025-09-21T10:11:01: perf(bundle): enable tree-shaking
