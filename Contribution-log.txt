@@ -7590,3 +7590,4 @@
 2025-09-23T01:56:06: perf(db): add index to email column
 2025-09-23T02:15:10: fix(search): handle empty queries gracefully
 2025-09-23T02:31:03: fix(auth): resolve race condition in token refresh
+2025-09-23T02:57:30: feat(api): add pagination to product list
