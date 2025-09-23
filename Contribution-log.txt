@@ -7609,3 +7609,4 @@
 2025-09-23T11:20:47: feat(profile): allow users to upload avatar
 2025-09-23T12:01:24: refactor(db): extract repository layer
 2025-09-23T12:28:57: chore(husky): add commit-msg linting
+2025-09-23T13:51:26: refactor(service): improve dependency injection
