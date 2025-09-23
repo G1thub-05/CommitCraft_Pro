@@ -7615,3 +7615,4 @@
 2025-09-23T14:34:01: minor tweaks
 2025-09-23T15:17:44: refactor(service): improve dependency injection
 2025-09-23T15:17:55: feat(api): add support for OAuth2 login
+2025-09-23T15:18:20: refactor(ui): split large component into smaller ones
