@@ -7617,3 +7617,4 @@
 2025-09-23T15:17:55: feat(api): add support for OAuth2 login
 2025-09-23T15:18:20: refactor(ui): split large component into smaller ones
 2025-09-23T15:39:19: more stuff
+2025-09-23T15:55:57: refactor(nav): simplify routing logic
