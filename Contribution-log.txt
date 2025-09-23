@@ -7614,3 +7614,4 @@
 2025-09-23T14:15:14: refactor(code): replace hardcoded constants
 2025-09-23T14:34:01: minor tweaks
 2025-09-23T15:17:44: refactor(service): improve dependency injection
+2025-09-23T15:17:55: feat(api): add support for OAuth2 login
