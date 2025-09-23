@@ -7623,3 +7623,4 @@
 2025-09-23T16:41:53: fix(ui): fix overflow issue on mobile
 2025-09-23T16:51:24: docs(readme): add project badges
 2025-09-23T16:51:59: fix(route): fix redirect loop after login
+2025-09-23T17:09:18: refactor(nav): simplify routing logic
