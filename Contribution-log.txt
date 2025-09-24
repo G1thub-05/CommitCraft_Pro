@@ -7643,3 +7643,4 @@
 2025-09-24T03:54:54: fix(api): correct calculation error in tax module
 2025-09-24T17:41:06: updates
 2025-09-24T18:58:53: typo
+2025-09-25T00:35:43: refactor(service): improve dependency injection
