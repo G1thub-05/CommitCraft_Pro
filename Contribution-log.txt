@@ -7652,3 +7652,4 @@
 2025-09-25T04:34:03: docs(changelog): add release notes for v1.2.0
 2025-09-25T05:18:25: refactor(nav): simplify routing logic
 2025-09-25T06:29:55: perf(code): optimize loops
+2025-09-25T07:31:42: minor tweaks
