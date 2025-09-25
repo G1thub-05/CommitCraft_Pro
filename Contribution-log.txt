@@ -7669,3 +7669,4 @@
 2025-09-25T14:06:57: refactor(ui): split large component into smaller ones
 2025-09-25T14:16:45: feat(search): implement fuzzy search
 2025-09-25T14:21:44: ez patch
+2025-09-25T14:55:47: chore(build): remove legacy scripts
