@@ -7687,3 +7687,4 @@
 2025-09-25T21:47:04: feat(filter): add price range filter
 2025-09-28T00:09:35: refactor(model): optimize data structures
 2025-09-28T00:30:06: docs(style): fix typos in README
+2025-09-28T00:36:31: perf(render): memoize expensive components
