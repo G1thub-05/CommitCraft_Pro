@@ -7716,3 +7716,4 @@
 2025-09-28T20:04:03: feat(api): add support for OAuth2 login
 2025-09-28T20:43:46: just committing
 2025-09-28T20:48:58: cleanup
+2025-09-28T21:10:50: feat(auth): add user registration endpoint
