@@ -7719,3 +7719,4 @@
 2025-09-28T21:10:50: feat(auth): add user registration endpoint
 2025-09-28T21:55:37: refactor(api): standardize error response format
 2025-09-29T03:40:54: feat(settings): add password strength meter
+2025-09-29T04:30:12: fix(ui): fix overflow issue on mobile
