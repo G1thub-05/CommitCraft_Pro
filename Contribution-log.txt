@@ -7697,3 +7697,4 @@
 2025-09-28T07:43:56: docs(setup): clarify local environment variables
 2025-09-28T08:11:11: updates
 2025-09-28T08:58:46: docs(readme): add project badges
+2025-09-28T09:29:05: docs(contrib): add contribution guidelines
