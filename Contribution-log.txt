@@ -7701,3 +7701,4 @@
 2025-09-28T10:31:24: fix(auth): resolve race condition in token refresh
 2025-09-28T11:02:24: docs(contrib): add contribution guidelines
 2025-09-28T11:43:15: perf(query): reduce database fetch operations
+2025-09-28T12:30:52: refactor(api): standardize error response format
