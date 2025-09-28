@@ -7709,3 +7709,4 @@
 2025-09-28T15:21:13: fix(auth): resolve race condition in token refresh
 2025-09-28T15:35:15: feat(search): implement fuzzy search
 2025-09-28T15:35:24: oops
+2025-09-28T17:28:40: refactor(db): extract repository layer
