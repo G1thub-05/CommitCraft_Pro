@@ -7696,3 +7696,4 @@
 2025-09-28T06:40:37: refactor(nav): simplify routing logic
 2025-09-28T07:43:56: docs(setup): clarify local environment variables
 2025-09-28T08:11:11: updates
+2025-09-28T08:58:46: docs(readme): add project badges
