@@ -7728,3 +7728,4 @@
 2025-09-29T15:42:20: chore(build): remove legacy scripts
 2025-09-29T19:46:20: refactor(model): optimize data structures
 2025-09-29T20:50:10: perf(bundle): enable tree-shaking
+2025-09-29T20:59:04: feat(profile): allow users to upload avatar
