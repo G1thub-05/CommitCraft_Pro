@@ -7722,3 +7722,4 @@
 2025-09-29T04:30:12: fix(ui): fix overflow issue on mobile
 2025-09-29T06:27:46: perf(assets): compress static images
 2025-09-29T06:31:58: feat(cart): add 'save for later' functionality
+2025-09-29T07:53:06: refactor(ui): split large component into smaller ones
