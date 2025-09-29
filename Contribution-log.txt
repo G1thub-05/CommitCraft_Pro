@@ -7725,3 +7725,4 @@
 2025-09-29T07:53:06: refactor(ui): split large component into smaller ones
 2025-09-29T11:02:15: fix(route): fix redirect loop after login
 2025-09-29T13:03:29: refactor(nav): simplify routing logic
+2025-09-29T15:42:20: chore(build): remove legacy scripts
