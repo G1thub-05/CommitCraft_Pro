@@ -7731,3 +7731,4 @@
 2025-09-29T20:59:04: feat(profile): allow users to upload avatar
 2025-09-29T22:12:16: oops
 2025-09-30T01:04:05: perf(assets): compress static images
+2025-09-30T03:13:17: refactor(db): extract repository layer
