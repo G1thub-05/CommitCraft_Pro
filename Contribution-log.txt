@@ -7747,3 +7747,4 @@
 2025-10-01T03:07:17: chore(config): update tailwind.config.js
 2025-10-01T03:19:33: perf(deps): replace heavy library with lightweight
 2025-10-01T04:25:51: docs(architecture): add component diagram
+2025-10-01T04:53:45: chore(build): remove legacy scripts
