@@ -7738,3 +7738,4 @@
 2025-09-30T20:01:56: perf(api): cache responses for public routes
 2025-09-30T21:46:13: just committing
 2025-09-30T21:50:44: docs(readme): add project badges
+2025-09-30T23:25:07: fix(validation): allow special chars in username
