@@ -7742,3 +7742,4 @@
 2025-10-01T00:05:53: wip
 2025-10-01T00:37:14: perf(api): cache responses for public routes
 2025-10-01T01:20:07: refactor(service): improve dependency injection
+2025-10-01T01:21:03: feat(profile): allow users to upload avatar
