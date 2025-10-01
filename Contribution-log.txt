@@ -7759,3 +7759,4 @@
 2025-10-01T09:16:14: refactor(nav): simplify routing logic
 2025-10-01T09:28:57: fix(perf): resolve memory leak in data stream
 2025-10-01T10:08:23: ez patch
+2025-10-01T10:15:17: refactor(css): migrate to CSS variables
