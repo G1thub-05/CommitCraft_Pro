@@ -7752,3 +7752,4 @@
 2025-10-01T07:44:10: perf(assets): compress static images
 2025-10-01T08:13:24: cleanup
 2025-10-01T08:17:03: more stuff
+2025-10-01T08:33:37: chore(assets): remove unused icons
