@@ -7765,3 +7765,4 @@
 2025-10-01T11:41:43: just committing
 2025-10-01T11:52:45: quick fix
 2025-10-01T12:19:01: typo
+2025-10-01T12:50:11: fix(forms): fix submit button disabled state
