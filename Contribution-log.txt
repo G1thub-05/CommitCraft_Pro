@@ -7755,3 +7755,4 @@
 2025-10-01T08:33:37: chore(assets): remove unused icons
 2025-10-01T08:44:35: perf(api): cache responses for public routes
 2025-10-01T08:56:00: feat(map): integrate Google Maps API
+2025-10-01T08:58:05: feat(export): add CSV export for reports
