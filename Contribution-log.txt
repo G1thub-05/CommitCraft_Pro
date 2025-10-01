@@ -7756,3 +7756,4 @@
 2025-10-01T08:44:35: perf(api): cache responses for public routes
 2025-10-01T08:56:00: feat(map): integrate Google Maps API
 2025-10-01T08:58:05: feat(export): add CSV export for reports
+2025-10-01T09:16:14: refactor(nav): simplify routing logic
