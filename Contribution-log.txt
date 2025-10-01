@@ -7789,3 +7789,4 @@
 2025-10-02T01:23:12: refactor(ui): split large component into smaller ones
 2025-10-02T02:06:34: refactor(api): standardize error response format
 2025-10-02T03:42:20: ez patch
+2025-10-02T04:51:09: refactor(auth): move auth logic to middleware
