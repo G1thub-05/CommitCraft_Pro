@@ -7787,3 +7787,4 @@
 2025-10-02T00:51:48: docs(changelog): add release notes for v1.2.0
 2025-10-02T01:01:14: oops
 2025-10-02T01:23:12: refactor(ui): split large component into smaller ones
+2025-10-02T02:06:34: refactor(api): standardize error response format
