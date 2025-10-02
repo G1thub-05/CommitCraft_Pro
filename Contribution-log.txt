@@ -7793,3 +7793,4 @@
 2025-10-02T08:56:21: feat(dashboard): add activity summary widget
 2025-10-02T09:52:57: fix(perf): resolve memory leak in data stream
 2025-10-02T11:31:18: feat(profile): allow users to upload avatar
+2025-10-02T17:28:46: docs(readme): add setup instructions
