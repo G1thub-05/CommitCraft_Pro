@@ -7807,3 +7807,4 @@
 2025-10-03T11:33:38: cleanup
 2025-10-03T12:22:31: fix(i18n): fix broken string interpolation
 2025-10-03T13:33:20: fix(forms): fix submit button disabled state
+2025-10-03T13:36:56: refactor(utils): remove unused helper functions
