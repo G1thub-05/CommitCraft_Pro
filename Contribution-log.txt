@@ -7802,3 +7802,4 @@
 2025-10-03T00:41:43: feat(api): add support for OAuth2 login
 2025-10-03T00:52:21: minor tweaks
 2025-10-03T06:11:45: polishing
+2025-10-03T10:11:06: fix(i18n): fix broken string interpolation
