@@ -7829,3 +7829,4 @@
 2025-10-05T17:07:31: fix(cart): resolve state mismatch
 2025-10-05T17:52:05: typo
 2025-10-05T19:37:22: docs(changelog): add release notes for v1.2.0
+2025-10-06T00:15:50: fix(route): fix redirect loop after login
