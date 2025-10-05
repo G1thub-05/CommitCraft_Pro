@@ -7823,3 +7823,4 @@
 2025-10-05T04:52:34: chore(docker): update base image
 2025-10-05T05:59:52: chore(docker): update base image
 2025-10-05T11:02:04: fix(api): correct calculation error in tax module
+2025-10-05T11:40:27: refactor(model): optimize data structures
