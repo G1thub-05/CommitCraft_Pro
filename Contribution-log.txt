@@ -7831,3 +7831,4 @@
 2025-10-05T19:37:22: docs(changelog): add release notes for v1.2.0
 2025-10-06T00:15:50: fix(route): fix redirect loop after login
 2025-10-06T00:31:45: fix(db): prevent duplicate user insertion
+2025-10-06T01:17:41: oops
