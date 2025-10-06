@@ -7866,3 +7866,4 @@
 2025-10-06T15:19:06: polishing
 2025-10-06T15:20:08: chore(git): update .gitignore
 2025-10-06T15:22:36: docs(config): document environment configuration
+2025-10-06T15:57:17: perf(deps): replace heavy library with lightweight
