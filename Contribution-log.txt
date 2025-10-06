@@ -7879,3 +7879,4 @@
 2025-10-06T20:11:26: docs(readme): add project badges
 2025-10-06T20:39:10: chore(deps-dev): update jest to latest
 2025-10-06T21:08:44: perf(query): reduce database fetch operations
+2025-10-06T21:34:39: chore(build): remove legacy scripts
