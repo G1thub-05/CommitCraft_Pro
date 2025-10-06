@@ -7862,3 +7862,4 @@
 2025-10-06T13:40:10: perf(code): optimize loops
 2025-10-06T14:18:11: refactor(utils): remove unused helper functions
 2025-10-06T14:33:42: fix(auth): resolve race condition in token refresh
+2025-10-06T14:54:23: refactor(auth): move auth logic to middleware
