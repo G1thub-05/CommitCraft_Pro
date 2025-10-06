@@ -7860,3 +7860,4 @@
 2025-10-06T13:29:35: refactor(auth): move auth logic to middleware
 2025-10-06T13:38:40: polishing
 2025-10-06T13:40:10: perf(code): optimize loops
+2025-10-06T14:18:11: refactor(utils): remove unused helper functions
