@@ -7886,3 +7886,4 @@
 2025-10-06T22:47:33: refactor(service): improve dependency injection
 2025-10-06T23:36:13: feat(profile): allow users to upload avatar
 2025-10-06T23:47:09: fix(logs): suppress sensitive data in console
+2025-10-06T23:47:42: perf(network): enable gzip compression
