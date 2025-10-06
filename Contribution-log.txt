@@ -7875,3 +7875,4 @@
 2025-10-06T17:29:57: chore(lint): fix pre-commit hook errors
 2025-10-06T17:47:19: chore(ci): update build pipeline configuration
 2025-10-06T19:50:13: refactor(db): extract repository layer
+2025-10-06T19:50:38: chore(build): remove legacy scripts
