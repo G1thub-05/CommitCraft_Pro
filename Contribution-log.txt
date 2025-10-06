@@ -7881,3 +7881,4 @@
 2025-10-06T21:08:44: perf(query): reduce database fetch operations
 2025-10-06T21:34:39: chore(build): remove legacy scripts
 2025-10-06T21:40:48: chore(docker): update base image
+2025-10-06T22:33:26: refactor(db): extract repository layer
