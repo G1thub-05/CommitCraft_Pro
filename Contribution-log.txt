@@ -7889,3 +7889,4 @@
 2025-10-06T23:47:42: perf(network): enable gzip compression
 2025-10-07T06:04:01: refactor(ui): split large component into smaller ones
 2025-10-07T22:55:24: feat(notifications): add push notification support
+2025-10-08T01:32:05: perf(db): add index to email column
