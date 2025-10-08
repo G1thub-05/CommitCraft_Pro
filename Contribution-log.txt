@@ -7895,3 +7895,4 @@
 2025-10-08T07:12:19: chore(husky): add commit-msg linting
 2025-10-08T08:29:27: docs(readme): add project badges
 2025-10-08T12:28:11: chore(assets): remove unused icons
+2025-10-08T13:35:24: feat(email): integrate SendGrid
