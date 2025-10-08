@@ -7892,3 +7892,4 @@
 2025-10-08T01:32:05: perf(db): add index to email column
 2025-10-08T02:38:52: more stuff
 2025-10-08T07:10:01: chore(deps): bump dependencies
+2025-10-08T07:12:19: chore(husky): add commit-msg linting
