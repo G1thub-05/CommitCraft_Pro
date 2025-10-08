@@ -7898,3 +7898,4 @@
 2025-10-08T13:35:24: feat(email): integrate SendGrid
 2025-10-08T15:25:58: docs(readme): add project badges
 2025-10-08T18:40:36: perf(assets): compress static images
+2025-10-08T20:17:28: fix(perf): resolve memory leak in data stream
