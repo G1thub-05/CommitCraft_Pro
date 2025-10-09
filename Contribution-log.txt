@@ -7903,3 +7903,4 @@
 2025-10-09T00:30:52: chore(deps): bump dependencies
 2025-10-09T04:52:05: refactor(nav): simplify routing logic
 2025-10-09T05:54:50: refactor(utils): remove unused helper functions
+2025-10-09T11:59:20: perf(db): add index to email column
