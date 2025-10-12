@@ -7922,3 +7922,4 @@
 2025-10-12T23:56:41: docs(style): fix typos in README
 2025-10-13T02:00:50: perf(assets): compress static images
 2025-10-13T02:42:10: refactor(service): improve dependency injection
+2025-10-13T04:42:42: fix(i18n): fix broken string interpolation
