@@ -7935,3 +7935,4 @@
 2025-10-13T17:54:12: docs(style): fix typos in README
 2025-10-13T20:14:14: fix(db): prevent duplicate user insertion
 2025-10-13T23:15:03: docs(setup): clarify local environment variables
+2025-10-15T03:44:05: refactor(db): extract repository layer
