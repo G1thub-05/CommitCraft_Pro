@@ -7940,3 +7940,4 @@
 2025-10-15T17:20:33: feat(dashboard): add activity summary widget
 2025-10-15T17:24:11: fix(css): fix z-index conflict in header
 2025-10-15T23:29:25: oops
+2025-10-16T03:07:59: perf(api): cache responses for public routes
