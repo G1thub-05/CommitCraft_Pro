@@ -7937,3 +7937,4 @@
 2025-10-13T23:15:03: docs(setup): clarify local environment variables
 2025-10-15T03:44:05: refactor(db): extract repository layer
 2025-10-15T15:45:41: chore(ci): update build pipeline configuration
+2025-10-15T17:20:33: feat(dashboard): add activity summary widget
