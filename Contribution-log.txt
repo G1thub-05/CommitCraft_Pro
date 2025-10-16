@@ -7945,3 +7945,4 @@
 2025-10-16T07:34:20: perf(network): enable gzip compression
 2025-10-16T11:04:38: perf(db): add index to email column
 2025-10-16T12:34:06: fix(route): fix redirect loop after login
+2025-10-16T16:26:00: refactor(auth): move auth logic to middleware
