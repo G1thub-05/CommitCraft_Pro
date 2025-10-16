@@ -7942,3 +7942,4 @@
 2025-10-15T23:29:25: oops
 2025-10-16T03:07:59: perf(api): cache responses for public routes
 2025-10-16T04:25:50: refactor(ui): split large component into smaller ones
+2025-10-16T07:34:20: perf(network): enable gzip compression
