@@ -7962,3 +7962,4 @@
 2025-10-18T01:30:53: docs(license): update copyright year
 2025-10-18T05:34:16: feat(export): add CSV export for reports
 2025-10-18T06:59:40: chore(ci): update build pipeline configuration
+2025-10-18T08:11:15: fix(validation): allow special chars in username
