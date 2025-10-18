@@ -7961,3 +7961,4 @@
 2025-10-18T01:14:47: docs(config): document environment configuration
 2025-10-18T01:30:53: docs(license): update copyright year
 2025-10-18T05:34:16: feat(export): add CSV export for reports
+2025-10-18T06:59:40: chore(ci): update build pipeline configuration
