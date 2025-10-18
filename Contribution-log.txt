@@ -7964,3 +7964,4 @@
 2025-10-18T06:59:40: chore(ci): update build pipeline configuration
 2025-10-18T08:11:15: fix(validation): allow special chars in username
 2025-10-18T10:48:23: feat(cart): add 'save for later' functionality
+2025-10-18T12:52:10: refactor(service): improve dependency injection
