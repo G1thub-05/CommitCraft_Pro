@@ -7967,3 +7967,4 @@
 2025-10-18T12:52:10: refactor(service): improve dependency injection
 2025-10-18T15:56:27: fix(db): prevent duplicate user insertion
 2025-10-18T19:56:34: docs(setup): clarify local environment variables
+2025-10-18T20:39:31: docs(changelog): add release notes for v1.2.0
