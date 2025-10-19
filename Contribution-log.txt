@@ -7974,3 +7974,4 @@
 2025-10-19T07:56:59: fix(ui): fix overflow issue on mobile
 2025-10-19T14:34:19: feat(notifications): add push notification support
 2025-10-19T19:36:30: minor tweaks
+2025-10-20T02:39:52: refactor(utils): remove unused helper functions
