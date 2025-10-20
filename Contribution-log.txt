@@ -7983,3 +7983,4 @@
 2025-10-20T08:37:17: fix(logs): suppress sensitive data in console
 2025-10-20T13:07:38: oops
 2025-10-20T20:08:39: oops
+2025-10-20T20:46:16: fix(api): fix incorrect status code on 404
