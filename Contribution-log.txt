@@ -7985,3 +7985,4 @@
 2025-10-20T20:08:39: oops
 2025-10-20T20:46:16: fix(api): fix incorrect status code on 404
 2025-10-20T23:17:35: refactor(model): optimize data structures
+2025-10-21T00:10:45: refactor(css): migrate to CSS variables
