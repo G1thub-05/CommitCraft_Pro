@@ -8009,3 +8009,4 @@
 2025-10-21T17:36:45: chore(husky): add commit-msg linting
 2025-10-21T18:50:54: refactor(service): improve dependency injection
 2025-10-21T18:59:08: feat(auth): add user registration endpoint
+2025-10-21T19:21:22: fix(auth): resolve race condition in token refresh
