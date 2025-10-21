@@ -8000,3 +8000,4 @@
 2025-10-21T08:36:43: refactor(css): migrate to CSS variables
 2025-10-21T08:55:37: feat(api): add pagination to product list
 2025-10-21T10:35:10: fix(api): fix incorrect status code on 404
+2025-10-21T12:23:12: refactor(ui): split large component into smaller ones
