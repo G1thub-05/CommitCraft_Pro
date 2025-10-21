@@ -8005,3 +8005,4 @@
 2025-10-21T14:41:36: bug hunting
 2025-10-21T14:46:48: polishing
 2025-10-21T15:46:54: refactor(model): optimize data structures
+2025-10-21T16:44:58: fix(validation): allow special chars in username
