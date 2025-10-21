@@ -8002,3 +8002,4 @@
 2025-10-21T10:35:10: fix(api): fix incorrect status code on 404
 2025-10-21T12:23:12: refactor(ui): split large component into smaller ones
 2025-10-21T12:54:49: refactor(nav): simplify routing logic
+2025-10-21T14:41:36: bug hunting
