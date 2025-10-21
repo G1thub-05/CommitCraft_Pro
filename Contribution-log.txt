@@ -8007,3 +8007,4 @@
 2025-10-21T15:46:54: refactor(model): optimize data structures
 2025-10-21T16:44:58: fix(validation): allow special chars in username
 2025-10-21T17:36:45: chore(husky): add commit-msg linting
+2025-10-21T18:50:54: refactor(service): improve dependency injection
