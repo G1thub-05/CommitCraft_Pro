@@ -8013,3 +8013,4 @@
 2025-10-21T19:33:21: cleanup
 2025-10-21T19:53:15: perf(bundle): enable tree-shaking
 2025-10-21T19:55:20: refactor(api): standardize error response format
+2025-10-21T20:33:08: fix(search): handle empty queries gracefully
