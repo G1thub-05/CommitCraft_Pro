@@ -7997,3 +7997,4 @@
 2025-10-21T07:33:25: wip
 2025-10-21T08:06:52: chore(build): remove legacy scripts
 2025-10-21T08:08:49: fix(css): fix z-index conflict in header
+2025-10-21T08:36:43: refactor(css): migrate to CSS variables
