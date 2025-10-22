@@ -8027,3 +8027,4 @@
 2025-10-22T11:28:24: polishing
 2025-10-22T12:21:46: chore(husky): add commit-msg linting
 2025-10-22T14:19:08: chore(git): update .gitignore
+2025-10-22T17:19:59: perf(ui): lazy load images
