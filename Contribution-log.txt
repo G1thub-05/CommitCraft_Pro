@@ -8032,3 +8032,4 @@
 2025-10-22T22:18:46: feat(email): integrate SendGrid
 2025-10-23T01:29:27: more stuff
 2025-10-23T01:47:55: refactor(api): standardize error response format
+2025-10-23T01:58:35: refactor(code): replace hardcoded constants
