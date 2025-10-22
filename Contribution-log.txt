@@ -8024,3 +8024,4 @@
 2025-10-22T09:53:12: perf(assets): compress static images
 2025-10-22T10:09:44: perf(api): cache responses for public routes
 2025-10-22T10:41:27: just committing
+2025-10-22T11:28:24: polishing
