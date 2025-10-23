@@ -8071,3 +8071,4 @@
 2025-10-23T19:07:48: chore(git): update .gitignore
 2025-10-23T19:26:18: perf(bundle): enable tree-shaking
 2025-10-23T19:56:18: chore(deps-dev): update jest to latest
+2025-10-23T19:58:14: refactor(utils): remove unused helper functions
