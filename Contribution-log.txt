@@ -8088,3 +8088,4 @@
 2025-10-24T00:21:56: feat(notifications): add push notification support
 2025-10-24T00:29:01: typo
 2025-10-24T00:40:14: refactor(code): replace hardcoded constants
+2025-10-24T00:57:44: refactor(api): standardize error response format
