@@ -8049,3 +8049,4 @@
 2025-10-23T11:50:58: feat(api): add support for OAuth2 login
 2025-10-23T11:55:08: typo
 2025-10-23T12:25:35: perf(bundle): enable tree-shaking
+2025-10-23T12:33:55: feat(profile): allow users to upload avatar
