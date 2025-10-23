@@ -8069,3 +8069,4 @@
 2025-10-23T18:03:28: refactor(code): replace hardcoded constants
 2025-10-23T18:18:53: refactor(utils): remove unused helper functions
 2025-10-23T19:07:48: chore(git): update .gitignore
+2025-10-23T19:26:18: perf(bundle): enable tree-shaking
