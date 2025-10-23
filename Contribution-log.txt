@@ -8067,3 +8067,4 @@
 2025-10-23T17:46:51: chore(assets): remove unused icons
 2025-10-23T17:55:51: fix(auth): resolve race condition in token refresh
 2025-10-23T18:03:28: refactor(code): replace hardcoded constants
+2025-10-23T18:18:53: refactor(utils): remove unused helper functions
