@@ -8081,3 +8081,4 @@
 2025-10-23T22:40:08: fix(api): correct calculation error in tax module
 2025-10-23T23:06:43: perf(render): memoize expensive components
 2025-10-23T23:12:18: polishing
+2025-10-23T23:22:47: refactor(utils): remove unused helper functions
