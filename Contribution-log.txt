@@ -8084,3 +8084,4 @@
 2025-10-23T23:22:47: refactor(utils): remove unused helper functions
 2025-10-23T23:23:10: docs(setup): clarify local environment variables
 2025-10-23T23:23:22: docs(contrib): add contribution guidelines
+2025-10-23T23:42:39: refactor(auth): move auth logic to middleware
