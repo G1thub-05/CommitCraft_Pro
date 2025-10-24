@@ -8120,3 +8120,4 @@
 2025-10-24T15:35:11: quick fix
 2025-10-24T16:14:45: typo
 2025-10-24T17:17:41: perf(ui): lazy load images
+2025-10-24T17:18:21: chore(assets): remove unused icons
