@@ -8139,3 +8139,4 @@
 2025-10-24T21:27:34: chore(lint): fix pre-commit hook errors
 2025-10-24T22:10:23: chore(deps): bump dependencies
 2025-10-24T22:42:03: fix(search): handle empty queries gracefully
+2025-10-24T23:36:26: docs(api): document user endpoints
