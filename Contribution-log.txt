@@ -8112,3 +8112,4 @@
 2025-10-24T10:56:50: refactor(auth): move auth logic to middleware
 2025-10-24T11:13:52: feat(api): add support for OAuth2 login
 2025-10-24T11:36:16: refactor(utils): remove unused helper functions
+2025-10-24T11:39:12: refactor(api): standardize error response format
