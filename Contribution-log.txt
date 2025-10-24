@@ -8122,3 +8122,4 @@
 2025-10-24T17:17:41: perf(ui): lazy load images
 2025-10-24T17:18:21: chore(assets): remove unused icons
 2025-10-24T17:35:07: docs(readme): add project badges
+2025-10-24T17:35:30: fix(ui): fix overflow issue on mobile
