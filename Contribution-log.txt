@@ -8114,3 +8114,4 @@
 2025-10-24T11:36:16: refactor(utils): remove unused helper functions
 2025-10-24T11:39:12: refactor(api): standardize error response format
 2025-10-24T13:05:34: docs(architecture): add component diagram
+2025-10-24T13:23:13: feat(api): add support for OAuth2 login
