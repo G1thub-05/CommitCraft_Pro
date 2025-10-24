@@ -8110,3 +8110,4 @@
 2025-10-24T10:17:39: fix(search): handle empty queries gracefully
 2025-10-24T10:34:39: perf(network): enable gzip compression
 2025-10-24T10:56:50: refactor(auth): move auth logic to middleware
+2025-10-24T11:13:52: feat(api): add support for OAuth2 login
