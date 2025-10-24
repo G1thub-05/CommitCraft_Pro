@@ -8130,3 +8130,4 @@
 2025-10-24T18:12:05: updates
 2025-10-24T19:18:06: refactor(utils): remove unused helper functions
 2025-10-24T19:21:00: fix(validation): allow special chars in username
+2025-10-24T19:49:11: chore(husky): add commit-msg linting
