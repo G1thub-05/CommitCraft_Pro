@@ -8142,3 +8142,4 @@
 2025-10-24T23:36:26: docs(api): document user endpoints
 2025-10-24T23:58:38: refactor(css): migrate to CSS variables
 2025-10-25T04:02:30: ez patch
+2025-10-25T10:55:50: feat(export): add CSV export for reports
