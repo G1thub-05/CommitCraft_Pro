@@ -8150,3 +8150,4 @@
 2025-10-27T01:46:43: refactor(ui): split large component into smaller ones
 2025-10-27T01:49:11: fix(perf): resolve memory leak in data stream
 2025-10-27T03:45:28: ez patch
+2025-10-27T04:31:52: docs(readme): add setup instructions
