@@ -8153,3 +8153,4 @@
 2025-10-27T04:31:52: docs(readme): add setup instructions
 2025-10-27T05:12:11: final touch
 2025-10-27T05:57:38: docs(license): update copyright year
+2025-10-27T06:26:56: docs(config): document environment configuration
