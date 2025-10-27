@@ -8162,3 +8162,4 @@
 2025-10-27T08:38:06: docs(style): fix typos in README
 2025-10-27T09:22:58: docs(api): document user endpoints
 2025-10-27T09:40:40: perf(network): enable gzip compression
+2025-10-27T11:19:34: feat(search): implement fuzzy search
