@@ -8163,3 +8163,4 @@
 2025-10-27T09:22:58: docs(api): document user endpoints
 2025-10-27T09:40:40: perf(network): enable gzip compression
 2025-10-27T11:19:34: feat(search): implement fuzzy search
+2025-10-27T12:52:01: fix(validation): allow special chars in username
