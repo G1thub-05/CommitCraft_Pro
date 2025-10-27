@@ -8170,3 +8170,4 @@
 2025-10-27T16:27:55: refactor(ui): split large component into smaller ones
 2025-10-27T17:14:27: feat(filter): add price range filter
 2025-10-27T17:38:27: refactor(code): replace hardcoded constants
+2025-10-27T18:15:23: chore(docker): update base image
