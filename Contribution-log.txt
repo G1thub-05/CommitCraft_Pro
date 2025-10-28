@@ -8194,3 +8194,4 @@
 2025-10-28T18:02:34: refactor(db): extract repository layer
 2025-10-28T22:42:12: docs(license): update copyright year
 2025-10-28T23:04:29: cleanup
+2025-10-29T02:40:44: perf(db): add index to email column
