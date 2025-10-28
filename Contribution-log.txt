@@ -8189,3 +8189,4 @@
 2025-10-28T10:40:33: refactor(ui): split large component into smaller ones
 2025-10-28T12:00:52: feat(ui): implement dark mode toggle
 2025-10-28T13:45:30: refactor(service): improve dependency injection
+2025-10-28T16:10:13: docs(api): document user endpoints
