@@ -8192,3 +8192,4 @@
 2025-10-28T16:10:13: docs(api): document user endpoints
 2025-10-28T17:54:56: chore(docker): update base image
 2025-10-28T18:02:34: refactor(db): extract repository layer
+2025-10-28T22:42:12: docs(license): update copyright year
