@@ -8197,3 +8197,4 @@
 2025-10-29T02:40:44: perf(db): add index to email column
 2025-10-29T09:37:27: docs(setup): clarify local environment variables
 2025-10-29T21:57:31: refactor(ui): split large component into smaller ones
+2025-10-30T01:15:03: fix(perf): resolve memory leak in data stream
