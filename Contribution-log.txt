@@ -8205,3 +8205,4 @@
 2025-10-30T18:29:28: more stuff
 2025-10-30T19:13:46: more stuff
 2025-10-30T19:57:00: perf(deps): replace heavy library with lightweight
+2025-10-30T20:25:30: refactor(service): improve dependency injection
