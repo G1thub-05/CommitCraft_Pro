@@ -8211,3 +8211,4 @@
 2025-10-30T23:12:36: fix(i18n): fix broken string interpolation
 2025-10-31T00:52:37: fix(db): prevent duplicate user insertion
 2025-10-31T23:16:29: docs(readme): add project badges
+2025-11-01T00:17:51: feat(email): integrate SendGrid
