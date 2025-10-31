@@ -8210,3 +8210,4 @@
 2025-10-30T20:37:46: typo
 2025-10-30T23:12:36: fix(i18n): fix broken string interpolation
 2025-10-31T00:52:37: fix(db): prevent duplicate user insertion
+2025-10-31T23:16:29: docs(readme): add project badges
