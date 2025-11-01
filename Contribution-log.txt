@@ -8214,3 +8214,4 @@
 2025-11-01T00:17:51: feat(email): integrate SendGrid
 2025-11-01T04:31:44: feat(dashboard): add activity summary widget
 2025-11-01T04:39:01: updates
+2025-11-01T08:15:59: refactor(api): standardize error response format
