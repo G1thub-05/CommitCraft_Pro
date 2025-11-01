@@ -8222,3 +8222,4 @@
 2025-11-01T15:43:33: typo
 2025-11-01T18:19:14: docs(contrib): add contribution guidelines
 2025-11-01T23:26:40: more stuff
+2025-11-02T00:49:45: fix(i18n): fix broken string interpolation
