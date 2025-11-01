@@ -8220,3 +8220,4 @@
 2025-11-01T12:54:30: chore(deps): bump dependencies
 2025-11-01T15:15:48: fix(api): correct calculation error in tax module
 2025-11-01T15:43:33: typo
+2025-11-01T18:19:14: docs(contrib): add contribution guidelines
