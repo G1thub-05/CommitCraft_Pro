@@ -8218,3 +8218,4 @@
 2025-11-01T11:53:01: refactor(css): migrate to CSS variables
 2025-11-01T12:00:07: refactor(css): migrate to CSS variables
 2025-11-01T12:54:30: chore(deps): bump dependencies
+2025-11-01T15:15:48: fix(api): correct calculation error in tax module
