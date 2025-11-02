@@ -8231,3 +8231,4 @@
 2025-11-02T19:41:26: docs(api): document user endpoints
 2025-11-02T23:20:06: refactor(css): migrate to CSS variables
 2025-11-03T01:15:49: refactor(code): replace hardcoded constants
+2025-11-03T02:43:01: chore(ci): update build pipeline configuration
