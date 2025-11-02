@@ -8225,3 +8225,4 @@
 2025-11-02T00:49:45: fix(i18n): fix broken string interpolation
 2025-11-02T04:27:18: refactor(model): optimize data structures
 2025-11-02T05:22:35: quick fix
+2025-11-02T13:33:25: docs(readme): add project badges
