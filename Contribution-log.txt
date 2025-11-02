@@ -8229,3 +8229,4 @@
 2025-11-02T17:01:37: refactor(auth): move auth logic to middleware
 2025-11-02T17:44:53: refactor(nav): simplify routing logic
 2025-11-02T19:41:26: docs(api): document user endpoints
+2025-11-02T23:20:06: refactor(css): migrate to CSS variables
