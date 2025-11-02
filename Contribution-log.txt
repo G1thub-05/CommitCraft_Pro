@@ -8227,3 +8227,4 @@
 2025-11-02T05:22:35: quick fix
 2025-11-02T13:33:25: docs(readme): add project badges
 2025-11-02T17:01:37: refactor(auth): move auth logic to middleware
+2025-11-02T17:44:53: refactor(nav): simplify routing logic
