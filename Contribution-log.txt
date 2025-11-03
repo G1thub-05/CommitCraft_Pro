@@ -8244,3 +8244,4 @@
 2025-11-03T20:31:15: feat(filter): add price range filter
 2025-11-03T21:11:46: minor tweaks
 2025-11-03T21:40:34: refactor(utils): remove unused helper functions
+2025-11-04T05:02:37: refactor(auth): move auth logic to middleware
