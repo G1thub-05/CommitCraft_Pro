@@ -8246,3 +8246,4 @@
 2025-11-03T21:40:34: refactor(utils): remove unused helper functions
 2025-11-04T05:02:37: refactor(auth): move auth logic to middleware
 2025-11-04T06:24:31: minor tweaks
+2025-11-04T07:14:20: refactor(nav): simplify routing logic
