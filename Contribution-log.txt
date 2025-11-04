@@ -8253,3 +8253,4 @@
 2025-11-04T15:28:17: typo
 2025-11-04T16:42:57: docs(readme): add setup instructions
 2025-11-04T19:24:30: ez patch
+2025-11-05T04:30:00: feat(search): implement fuzzy search
