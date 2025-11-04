@@ -8251,3 +8251,4 @@
 2025-11-04T10:53:09: feat(notifications): add push notification support
 2025-11-04T13:32:18: updates
 2025-11-04T15:28:17: typo
+2025-11-04T16:42:57: docs(readme): add setup instructions
