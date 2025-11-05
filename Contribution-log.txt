@@ -8257,3 +8257,4 @@
 2025-11-05T05:30:51: refactor(code): replace hardcoded constants
 2025-11-05T14:32:10: docs(changelog): add release notes for v1.2.0
 2025-11-05T16:42:34: feat(dashboard): add activity summary widget
+2025-11-05T18:24:57: refactor(auth): move auth logic to middleware
