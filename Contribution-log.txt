@@ -8262,3 +8262,4 @@
 2025-11-06T00:12:13: chore(assets): remove unused icons
 2025-11-06T00:46:35: docs(config): document environment configuration
 2025-11-06T00:55:32: refactor(utils): remove unused helper functions
+2025-11-06T01:04:10: feat(api): add support for OAuth2 login
