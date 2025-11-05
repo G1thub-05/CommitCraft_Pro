@@ -8255,3 +8255,4 @@
 2025-11-04T19:24:30: ez patch
 2025-11-05T04:30:00: feat(search): implement fuzzy search
 2025-11-05T05:30:51: refactor(code): replace hardcoded constants
+2025-11-05T14:32:10: docs(changelog): add release notes for v1.2.0
