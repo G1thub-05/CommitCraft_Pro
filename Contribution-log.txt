@@ -8303,3 +8303,4 @@
 2025-11-06T20:19:36: docs(changelog): add release notes for v1.2.0
 2025-11-06T21:12:28: fix(route): fix redirect loop after login
 2025-11-06T21:21:45: feat(auth): add user registration endpoint
+2025-11-06T22:18:52: feat(email): integrate SendGrid
