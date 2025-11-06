@@ -8312,3 +8312,4 @@
 2025-11-07T02:36:06: updates
 2025-11-07T02:39:16: minor tweaks
 2025-11-07T02:52:48: docs(style): fix typos in README
+2025-11-07T03:01:24: refactor(api): standardize error response format
