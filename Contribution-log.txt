@@ -8300,3 +8300,4 @@
 2025-11-06T19:35:11: wip
 2025-11-06T20:06:54: typo
 2025-11-06T20:12:14: refactor(utils): remove unused helper functions
+2025-11-06T20:19:36: docs(changelog): add release notes for v1.2.0
