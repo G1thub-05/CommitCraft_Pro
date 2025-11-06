@@ -8280,3 +8280,4 @@
 2025-11-06T09:24:33: bug hunting
 2025-11-06T09:45:59: perf(deps): replace heavy library with lightweight
 2025-11-06T10:02:22: perf(api): cache responses for public routes
+2025-11-06T11:07:33: feat(api): add support for OAuth2 login
