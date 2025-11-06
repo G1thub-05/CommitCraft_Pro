@@ -8298,3 +8298,4 @@
 2025-11-06T18:17:39: just committing
 2025-11-06T18:47:14: perf(bundle): enable tree-shaking
 2025-11-06T19:35:11: wip
+2025-11-06T20:06:54: typo
