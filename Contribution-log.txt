@@ -8286,3 +8286,4 @@
 2025-11-06T12:36:44: feat(api): add pagination to product list
 2025-11-06T13:15:36: docs(architecture): add component diagram
 2025-11-06T14:13:19: docs(contrib): add contribution guidelines
+2025-11-06T14:18:15: docs(changelog): add release notes for v1.2.0
