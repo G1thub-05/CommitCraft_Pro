@@ -8292,3 +8292,4 @@
 2025-11-06T16:57:00: feat(profile): allow users to upload avatar
 2025-11-06T17:00:31: docs(setup): clarify local environment variables
 2025-11-06T17:25:16: feat(auth): add user registration endpoint
+2025-11-06T17:26:26: feat(notifications): add push notification support
