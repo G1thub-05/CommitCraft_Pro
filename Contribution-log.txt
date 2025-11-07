@@ -8339,3 +8339,4 @@
 2025-11-07T12:53:31: docs(api): document user endpoints
 2025-11-07T12:56:47: chore(build): remove legacy scripts
 2025-11-07T13:05:51: docs(setup): clarify local environment variables
+2025-11-07T13:32:03: perf(bundle): enable tree-shaking
