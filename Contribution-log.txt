@@ -8337,3 +8337,4 @@
 2025-11-07T12:32:09: fix(cart): resolve state mismatch
 2025-11-07T12:52:26: oops
 2025-11-07T12:53:31: docs(api): document user endpoints
+2025-11-07T12:56:47: chore(build): remove legacy scripts
