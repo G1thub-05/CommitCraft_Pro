@@ -8323,3 +8323,4 @@
 2025-11-07T06:10:47: docs(readme): add project badges
 2025-11-07T06:46:09: perf(deps): replace heavy library with lightweight
 2025-11-07T06:58:39: chore(config): update tailwind.config.js
+2025-11-07T07:01:09: perf(bundle): enable tree-shaking
