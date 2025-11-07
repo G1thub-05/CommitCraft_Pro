@@ -8343,3 +8343,4 @@
 2025-11-07T14:10:28: wip
 2025-11-07T14:33:16: cleanup
 2025-11-07T17:05:21: docs(api): document user endpoints
+2025-11-07T17:05:42: refactor(auth): move auth logic to middleware
