@@ -8348,3 +8348,4 @@
 2025-11-07T17:41:43: typo
 2025-11-07T17:54:09: refactor(model): optimize data structures
 2025-11-07T18:12:59: perf(assets): compress static images
+2025-11-07T18:19:17: feat(api): add support for OAuth2 login
