@@ -8336,3 +8336,4 @@
 2025-11-07T12:23:36: refactor(api): standardize error response format
 2025-11-07T12:32:09: fix(cart): resolve state mismatch
 2025-11-07T12:52:26: oops
+2025-11-07T12:53:31: docs(api): document user endpoints
