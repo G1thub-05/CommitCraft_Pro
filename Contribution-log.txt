@@ -8345,3 +8345,4 @@
 2025-11-07T17:05:21: docs(api): document user endpoints
 2025-11-07T17:05:42: refactor(auth): move auth logic to middleware
 2025-11-07T17:23:00: perf(assets): compress static images
+2025-11-07T17:41:43: typo
