@@ -8331,3 +8331,4 @@
 2025-11-07T09:24:29: chore(docker): update base image
 2025-11-07T09:28:56: ez patch
 2025-11-07T09:57:57: perf(deps): replace heavy library with lightweight
+2025-11-07T09:58:48: docs(readme): add setup instructions
