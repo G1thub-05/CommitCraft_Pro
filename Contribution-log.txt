@@ -8350,3 +8350,4 @@
 2025-11-07T18:12:59: perf(assets): compress static images
 2025-11-07T18:19:17: feat(api): add support for OAuth2 login
 2025-11-07T18:41:51: refactor(nav): simplify routing logic
+2025-11-07T18:55:06: perf(deps): replace heavy library with lightweight
