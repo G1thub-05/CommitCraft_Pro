@@ -8320,3 +8320,4 @@
 2025-11-07T05:35:15: chore(config): update tailwind.config.js
 2025-11-07T06:02:18: bug hunting
 2025-11-07T06:09:29: fix(api): fix incorrect status code on 404
+2025-11-07T06:10:47: docs(readme): add project badges
