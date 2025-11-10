@@ -8370,3 +8370,4 @@
 2025-11-10T10:25:43: chore(deps-dev): update jest to latest
 2025-11-10T12:34:32: fix(ui): fix overflow issue on mobile
 2025-11-10T13:27:54: feat(ui): implement dark mode toggle
+2025-11-10T14:26:20: docs(readme): add project badges
