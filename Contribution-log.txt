@@ -8384,3 +8384,4 @@
 2025-11-11T15:27:55: docs(style): fix typos in README
 2025-11-11T18:42:22: just committing
 2025-11-11T20:02:57: docs(api): document user endpoints
+2025-11-12T00:05:50: feat(ui): implement dark mode toggle
