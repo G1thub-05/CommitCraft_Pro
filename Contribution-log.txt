@@ -8391,3 +8391,4 @@
 2025-11-12T01:34:31: fix(api): fix incorrect status code on 404
 2025-11-12T01:36:09: chore(ci): update build pipeline configuration
 2025-11-12T01:55:41: refactor(auth): move auth logic to middleware
+2025-11-12T02:08:16: fix(ui): fix overflow issue on mobile
