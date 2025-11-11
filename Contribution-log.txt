@@ -8378,3 +8378,4 @@
 2025-11-11T03:55:15: docs(license): update copyright year
 2025-11-11T04:23:34: cleanup
 2025-11-11T06:41:58: wip
+2025-11-11T08:46:05: feat(filter): add price range filter
