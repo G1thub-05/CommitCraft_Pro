@@ -8394,3 +8394,4 @@
 2025-11-12T02:08:16: fix(ui): fix overflow issue on mobile
 2025-11-12T02:13:36: perf(assets): compress static images
 2025-11-12T02:40:04: oops
+2025-11-12T03:15:40: fix(logs): suppress sensitive data in console
