@@ -8430,3 +8430,4 @@
 2025-11-12T17:24:39: cleanup
 2025-11-12T17:28:05: refactor(nav): simplify routing logic
 2025-11-12T18:02:04: refactor(model): optimize data structures
+2025-11-12T18:41:52: fix(route): fix redirect loop after login
