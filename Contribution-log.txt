@@ -8423,3 +8423,4 @@
 2025-11-12T14:48:56: chore(config): update tailwind.config.js
 2025-11-12T15:31:03: chore(assets): remove unused icons
 2025-11-12T15:38:09: fix(route): fix redirect loop after login
+2025-11-12T16:02:48: docs(readme): add setup instructions
