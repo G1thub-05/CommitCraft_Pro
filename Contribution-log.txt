@@ -8428,3 +8428,4 @@
 2025-11-12T17:05:52: perf(assets): compress static images
 2025-11-12T17:10:55: updates
 2025-11-12T17:24:39: cleanup
+2025-11-12T17:28:05: refactor(nav): simplify routing logic
