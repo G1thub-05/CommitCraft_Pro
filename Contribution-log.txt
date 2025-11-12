@@ -8433,3 +8433,4 @@
 2025-11-12T18:41:52: fix(route): fix redirect loop after login
 2025-11-12T18:48:02: wip
 2025-11-12T19:10:36: fix(perf): resolve memory leak in data stream
+2025-11-12T19:22:08: chore(husky): add commit-msg linting
