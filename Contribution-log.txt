@@ -8419,3 +8419,4 @@
 2025-11-12T12:46:27: docs(changelog): add release notes for v1.2.0
 2025-11-12T12:56:39: more stuff
 2025-11-12T13:48:39: chore(lint): fix pre-commit hook errors
+2025-11-12T14:15:23: updates
