@@ -8459,3 +8459,4 @@
 2025-11-15T00:20:00: chore(assets): remove unused icons
 2025-11-15T00:29:24: chore(deps-dev): update jest to latest
 2025-11-15T01:34:09: chore(deps): bump dependencies
+2025-11-15T02:48:34: docs(readme): add setup instructions
