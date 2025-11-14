@@ -8446,3 +8446,4 @@
 2025-11-14T08:49:55: fix(i18n): fix broken string interpolation
 2025-11-14T12:36:03: cleanup
 2025-11-14T12:46:32: polishing
+2025-11-14T13:50:50: refactor(api): standardize error response format
