@@ -8447,3 +8447,4 @@
 2025-11-14T12:36:03: cleanup
 2025-11-14T12:46:32: polishing
 2025-11-14T13:50:50: refactor(api): standardize error response format
+2025-11-14T13:57:30: docs(config): document environment configuration
