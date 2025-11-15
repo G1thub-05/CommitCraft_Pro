@@ -8486,3 +8486,4 @@
 2025-11-15T22:25:41: oops
 2025-11-15T22:40:31: fix(search): handle empty queries gracefully
 2025-11-16T00:44:25: feat(ui): implement dark mode toggle
+2025-11-16T01:53:03: feat(search): implement fuzzy search
