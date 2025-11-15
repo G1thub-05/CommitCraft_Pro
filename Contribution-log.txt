@@ -8480,3 +8480,4 @@
 2025-11-15T15:54:15: refactor(code): replace hardcoded constants
 2025-11-15T17:04:38: feat(settings): add password strength meter
 2025-11-15T19:05:21: perf(bundle): enable tree-shaking
+2025-11-15T20:02:00: fix(route): fix redirect loop after login
