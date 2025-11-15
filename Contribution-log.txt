@@ -8476,3 +8476,4 @@
 2025-11-15T13:23:41: chore(docker): update base image
 2025-11-15T13:54:46: docs(changelog): add release notes for v1.2.0
 2025-11-15T14:41:18: minor tweaks
+2025-11-15T15:36:29: refactor(db): extract repository layer
