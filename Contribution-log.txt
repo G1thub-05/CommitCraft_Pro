@@ -8469,3 +8469,4 @@
 2025-11-15T09:44:53: chore(husky): add commit-msg linting
 2025-11-15T10:02:53: ez patch
 2025-11-15T10:24:22: docs(changelog): add release notes for v1.2.0
+2025-11-15T10:40:39: refactor(api): standardize error response format
