@@ -8483,3 +8483,4 @@
 2025-11-15T20:02:00: fix(route): fix redirect loop after login
 2025-11-15T21:09:30: docs(setup): clarify local environment variables
 2025-11-15T21:19:25: perf(bundle): enable tree-shaking
+2025-11-15T22:25:41: oops
