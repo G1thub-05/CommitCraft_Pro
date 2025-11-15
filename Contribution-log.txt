@@ -8474,3 +8474,4 @@
 2025-11-15T12:03:09: feat(ui): implement dark mode toggle
 2025-11-15T13:07:27: feat(ui): implement dark mode toggle
 2025-11-15T13:23:41: chore(docker): update base image
+2025-11-15T13:54:46: docs(changelog): add release notes for v1.2.0
