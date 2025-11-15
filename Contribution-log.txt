@@ -8471,3 +8471,4 @@
 2025-11-15T10:24:22: docs(changelog): add release notes for v1.2.0
 2025-11-15T10:40:39: refactor(api): standardize error response format
 2025-11-15T11:47:23: perf(query): reduce database fetch operations
+2025-11-15T12:03:09: feat(ui): implement dark mode toggle
