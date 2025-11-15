@@ -8478,3 +8478,4 @@
 2025-11-15T14:41:18: minor tweaks
 2025-11-15T15:36:29: refactor(db): extract repository layer
 2025-11-15T15:54:15: refactor(code): replace hardcoded constants
+2025-11-15T17:04:38: feat(settings): add password strength meter
