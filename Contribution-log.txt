@@ -8468,3 +8468,4 @@
 2025-11-15T09:39:57: feat(api): add pagination to product list
 2025-11-15T09:44:53: chore(husky): add commit-msg linting
 2025-11-15T10:02:53: ez patch
+2025-11-15T10:24:22: docs(changelog): add release notes for v1.2.0
