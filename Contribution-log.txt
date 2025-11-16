@@ -8500,3 +8500,4 @@
 2025-11-17T01:39:27: chore(ci): update build pipeline configuration
 2025-11-17T02:02:13: refactor(api): standardize error response format
 2025-11-17T02:21:02: chore(docker): update base image
+2025-11-17T03:31:29: refactor(api): standardize error response format
