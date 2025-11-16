@@ -8490,3 +8490,4 @@
 2025-11-16T02:49:07: ez patch
 2025-11-16T03:24:03: refactor(code): replace hardcoded constants
 2025-11-16T05:56:28: perf(deps): replace heavy library with lightweight
+2025-11-16T07:55:33: docs(config): document environment configuration
