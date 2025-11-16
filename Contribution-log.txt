@@ -8498,3 +8498,4 @@
 2025-11-16T22:04:13: refactor(ui): split large component into smaller ones
 2025-11-17T00:43:45: perf(deps): replace heavy library with lightweight
 2025-11-17T01:39:27: chore(ci): update build pipeline configuration
+2025-11-17T02:02:13: refactor(api): standardize error response format
