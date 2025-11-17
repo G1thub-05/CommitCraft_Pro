@@ -8544,3 +8544,4 @@
 2025-11-17T20:29:36: refactor(db): extract repository layer
 2025-11-17T20:33:51: chore(docker): update base image
 2025-11-17T20:47:36: docs(contrib): add contribution guidelines
+2025-11-17T20:59:52: feat(dashboard): add activity summary widget
