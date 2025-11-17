@@ -8533,3 +8533,4 @@
 2025-11-17T13:36:07: docs(style): fix typos in README
 2025-11-17T14:21:18: chore(config): update tailwind.config.js
 2025-11-17T14:26:20: fix(api): fix incorrect status code on 404
+2025-11-17T15:11:54: refactor(utils): remove unused helper functions
