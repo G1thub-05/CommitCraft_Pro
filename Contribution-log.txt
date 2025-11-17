@@ -8525,3 +8525,4 @@
 2025-11-17T10:55:55: fix(validation): allow special chars in username
 2025-11-17T11:04:02: docs(license): update copyright year
 2025-11-17T11:21:29: refactor(model): optimize data structures
+2025-11-17T11:31:01: perf(assets): compress static images
