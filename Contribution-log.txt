@@ -8523,3 +8523,4 @@
 2025-11-17T10:35:53: fix(ui): fix overflow issue on mobile
 2025-11-17T10:44:07: polishing
 2025-11-17T10:55:55: fix(validation): allow special chars in username
+2025-11-17T11:04:02: docs(license): update copyright year
