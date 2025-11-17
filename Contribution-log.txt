@@ -8507,3 +8507,4 @@
 2025-11-17T06:02:39: fix(search): handle empty queries gracefully
 2025-11-17T06:32:34: feat(cart): add 'save for later' functionality
 2025-11-17T06:42:03: polishing
+2025-11-17T06:43:10: chore(husky): add commit-msg linting
