@@ -8504,3 +8504,4 @@
 2025-11-17T04:17:18: fix(api): correct calculation error in tax module
 2025-11-17T04:38:49: docs(contrib): add contribution guidelines
 2025-11-17T05:48:03: fix(deps): update vulnerable library version
+2025-11-17T06:02:39: fix(search): handle empty queries gracefully
