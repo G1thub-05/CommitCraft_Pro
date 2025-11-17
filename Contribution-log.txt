@@ -8519,3 +8519,4 @@
 2025-11-17T09:42:48: chore(ci): update build pipeline configuration
 2025-11-17T09:45:46: feat(dashboard): add activity summary widget
 2025-11-17T09:52:16: chore(config): update tailwind.config.js
+2025-11-17T10:27:30: chore(build): remove legacy scripts
