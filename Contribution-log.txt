@@ -8552,3 +8552,4 @@
 2025-11-17T22:11:04: refactor(auth): move auth logic to middleware
 2025-11-17T23:32:34: chore(deps): bump dependencies
 2025-11-17T23:56:48: perf(db): add index to email column
+2025-11-20T00:25:48: docs(contrib): add contribution guidelines
