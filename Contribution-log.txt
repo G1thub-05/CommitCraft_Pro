@@ -8565,3 +8565,4 @@
 2025-11-20T22:52:04: refactor(auth): move auth logic to middleware
 2025-11-21T00:55:55: perf(query): reduce database fetch operations
 2025-11-21T00:59:46: docs(readme): add project badges
+2025-11-21T01:57:30: docs(style): fix typos in README
