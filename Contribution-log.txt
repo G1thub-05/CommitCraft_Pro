@@ -8556,3 +8556,4 @@
 2025-11-20T07:35:23: chore(lint): fix pre-commit hook errors
 2025-11-20T12:03:10: chore(build): remove legacy scripts
 2025-11-20T12:25:07: feat(search): implement fuzzy search
+2025-11-20T14:44:36: perf(render): memoize expensive components
