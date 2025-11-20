@@ -8554,3 +8554,4 @@
 2025-11-17T23:56:48: perf(db): add index to email column
 2025-11-20T00:25:48: docs(contrib): add contribution guidelines
 2025-11-20T07:35:23: chore(lint): fix pre-commit hook errors
+2025-11-20T12:03:10: chore(build): remove legacy scripts
