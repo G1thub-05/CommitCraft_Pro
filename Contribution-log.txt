@@ -8573,3 +8573,4 @@
 2025-11-21T03:59:01: feat(export): add CSV export for reports
 2025-11-21T04:02:41: more stuff
 2025-11-21T04:19:04: fix(perf): resolve memory leak in data stream
+2025-11-21T04:19:11: refactor(service): improve dependency injection
