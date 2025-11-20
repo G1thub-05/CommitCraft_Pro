@@ -8570,3 +8570,4 @@
 2025-11-21T02:46:53: refactor(api): standardize error response format
 2025-11-21T03:32:07: feat(cart): add 'save for later' functionality
 2025-11-21T03:41:14: fix(ui): fix overflow issue on mobile
+2025-11-21T03:59:01: feat(export): add CSV export for reports
