@@ -8561,3 +8561,4 @@
 2025-11-20T20:44:11: feat(filter): add price range filter
 2025-11-20T21:23:45: chore(deps-dev): update jest to latest
 2025-11-20T22:01:11: perf(ui): lazy load images
+2025-11-20T22:50:55: refactor(db): extract repository layer
