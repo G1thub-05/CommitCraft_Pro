@@ -8594,3 +8594,4 @@
 2025-11-21T10:47:36: polishing
 2025-11-21T11:23:48: cleanup
 2025-11-21T13:20:15: polishing
+2025-11-21T13:22:14: refactor(service): improve dependency injection
