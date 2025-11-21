@@ -8589,3 +8589,4 @@
 2025-11-21T09:05:30: fix(auth): resolve race condition in token refresh
 2025-11-21T09:07:24: just committing
 2025-11-21T09:35:14: chore(docker): update base image
+2025-11-21T09:45:47: refactor(ui): split large component into smaller ones
