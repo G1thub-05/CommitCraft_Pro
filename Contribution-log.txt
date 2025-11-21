@@ -8597,3 +8597,4 @@
 2025-11-21T13:22:14: refactor(service): improve dependency injection
 2025-11-21T14:11:10: quick fix
 2025-11-21T15:07:57: feat(export): add CSV export for reports
+2025-11-21T15:11:11: chore(deps-dev): update jest to latest
