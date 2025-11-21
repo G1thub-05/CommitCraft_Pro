@@ -8578,3 +8578,4 @@
 2025-11-21T05:10:48: refactor(auth): move auth logic to middleware
 2025-11-21T05:43:36: docs(setup): clarify local environment variables
 2025-11-21T06:20:57: cleanup
+2025-11-21T06:25:45: chore(docker): update base image
