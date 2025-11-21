@@ -8611,3 +8611,4 @@
 2025-11-21T20:59:50: fix(cart): resolve state mismatch
 2025-11-21T21:18:53: updates
 2025-11-21T21:46:02: perf(ui): lazy load images
+2025-11-21T21:47:56: refactor(nav): simplify routing logic
