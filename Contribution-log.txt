@@ -8576,3 +8576,4 @@
 2025-11-21T04:19:11: refactor(service): improve dependency injection
 2025-11-21T05:06:00: refactor(utils): remove unused helper functions
 2025-11-21T05:10:48: refactor(auth): move auth logic to middleware
+2025-11-21T05:43:36: docs(setup): clarify local environment variables
