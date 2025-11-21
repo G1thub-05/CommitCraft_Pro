@@ -8591,3 +8591,4 @@
 2025-11-21T09:35:14: chore(docker): update base image
 2025-11-21T09:45:47: refactor(ui): split large component into smaller ones
 2025-11-21T10:44:06: feat(search): implement fuzzy search
+2025-11-21T10:47:36: polishing
