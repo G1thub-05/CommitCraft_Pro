@@ -8586,3 +8586,4 @@
 2025-11-21T08:21:44: more stuff
 2025-11-21T08:32:24: fix(deps): update vulnerable library version
 2025-11-21T08:52:46: feat(auth): add user registration endpoint
+2025-11-21T09:05:30: fix(auth): resolve race condition in token refresh
