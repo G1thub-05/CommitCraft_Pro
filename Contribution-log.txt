@@ -8588,3 +8588,4 @@
 2025-11-21T08:52:46: feat(auth): add user registration endpoint
 2025-11-21T09:05:30: fix(auth): resolve race condition in token refresh
 2025-11-21T09:07:24: just committing
+2025-11-21T09:35:14: chore(docker): update base image
