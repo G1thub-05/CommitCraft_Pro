@@ -8602,3 +8602,4 @@
 2025-11-21T15:52:30: refactor(ui): split large component into smaller ones
 2025-11-21T16:16:34: fix(perf): resolve memory leak in data stream
 2025-11-21T16:36:10: fix(css): fix z-index conflict in header
+2025-11-21T17:44:17: chore(husky): add commit-msg linting
