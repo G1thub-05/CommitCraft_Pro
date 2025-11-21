@@ -8608,3 +8608,4 @@
 2025-11-21T18:30:21: chore(husky): add commit-msg linting
 2025-11-21T20:34:16: quick fix
 2025-11-21T20:59:41: more stuff
+2025-11-21T20:59:50: fix(cart): resolve state mismatch
