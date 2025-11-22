@@ -8619,3 +8619,4 @@
 2025-11-22T05:44:25: fix(logs): suppress sensitive data in console
 2025-11-22T05:45:42: polishing
 2025-11-22T07:04:05: perf(bundle): enable tree-shaking
+2025-11-22T08:01:08: perf(deps): replace heavy library with lightweight
