@@ -8621,3 +8621,4 @@
 2025-11-22T07:04:05: perf(bundle): enable tree-shaking
 2025-11-22T08:01:08: perf(deps): replace heavy library with lightweight
 2025-11-22T13:03:28: more stuff
+2025-11-22T13:40:27: refactor(css): migrate to CSS variables
