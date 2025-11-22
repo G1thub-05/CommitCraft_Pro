@@ -8618,3 +8618,4 @@
 2025-11-21T23:35:30: chore(lint): fix pre-commit hook errors
 2025-11-22T05:44:25: fix(logs): suppress sensitive data in console
 2025-11-22T05:45:42: polishing
+2025-11-22T07:04:05: perf(bundle): enable tree-shaking
