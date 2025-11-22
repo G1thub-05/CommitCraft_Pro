@@ -8626,3 +8626,4 @@
 2025-11-22T14:54:49: fix(ui): fix overflow issue on mobile
 2025-11-22T15:22:00: refactor(nav): simplify routing logic
 2025-11-22T18:11:20: chore(assets): remove unused icons
+2025-11-22T20:37:28: perf(deps): replace heavy library with lightweight
