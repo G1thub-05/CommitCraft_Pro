@@ -8636,3 +8636,4 @@
 2025-11-24T03:06:02: feat(map): integrate Google Maps API
 2025-11-24T04:36:40: fix(perf): resolve memory leak in data stream
 2025-11-24T04:38:30: minor tweaks
+2025-11-24T04:40:27: docs(changelog): add release notes for v1.2.0
