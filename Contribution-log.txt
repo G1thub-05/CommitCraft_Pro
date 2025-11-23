@@ -8631,3 +8631,4 @@
 2025-11-22T23:13:13: fix(perf): resolve memory leak in data stream
 2025-11-24T00:34:20: refactor(nav): simplify routing logic
 2025-11-24T01:41:14: feat(search): implement fuzzy search
+2025-11-24T02:01:09: fix(route): fix redirect loop after login
