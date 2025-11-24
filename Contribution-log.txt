@@ -8658,3 +8658,4 @@
 2025-11-24T14:10:13: fix(route): fix redirect loop after login
 2025-11-24T15:19:50: quick fix
 2025-11-24T15:26:11: more stuff
+2025-11-24T15:30:59: fix(search): handle empty queries gracefully
