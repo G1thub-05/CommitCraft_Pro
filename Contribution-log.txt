@@ -8678,3 +8678,4 @@
 2025-11-24T23:17:34: feat(cart): add 'save for later' functionality
 2025-11-24T23:34:37: wip
 2025-11-24T23:52:22: wip
+2025-11-25T00:23:45: fix(cart): resolve state mismatch
