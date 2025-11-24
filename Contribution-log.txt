@@ -8674,3 +8674,4 @@
 2025-11-24T21:29:29: fix(i18n): fix broken string interpolation
 2025-11-24T21:32:32: docs(changelog): add release notes for v1.2.0
 2025-11-24T22:01:53: feat(map): integrate Google Maps API
+2025-11-24T22:52:31: fix(api): fix incorrect status code on 404
