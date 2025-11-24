@@ -8673,3 +8673,4 @@
 2025-11-24T21:26:50: chore(deps-dev): update jest to latest
 2025-11-24T21:29:29: fix(i18n): fix broken string interpolation
 2025-11-24T21:32:32: docs(changelog): add release notes for v1.2.0
+2025-11-24T22:01:53: feat(map): integrate Google Maps API
