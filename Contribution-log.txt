@@ -8691,3 +8691,4 @@
 2025-11-25T03:53:13: refactor(ui): split large component into smaller ones
 2025-11-25T04:15:38: ez patch
 2025-11-25T04:21:14: fix(route): fix redirect loop after login
+2025-11-25T04:24:34: fix(validation): allow special chars in username
