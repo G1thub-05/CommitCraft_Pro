@@ -8655,3 +8655,4 @@
 2025-11-24T13:21:56: refactor(model): optimize data structures
 2025-11-24T13:43:04: chore(git): update .gitignore
 2025-11-24T13:59:34: fix(ui): fix overflow issue on mobile
+2025-11-24T14:10:13: fix(route): fix redirect loop after login
