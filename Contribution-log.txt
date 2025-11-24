@@ -8683,3 +8683,4 @@
 2025-11-25T01:06:53: docs(readme): add project badges
 2025-11-25T01:07:21: minor tweaks
 2025-11-25T01:23:18: more stuff
+2025-11-25T01:59:40: perf(ui): lazy load images
