@@ -8644,3 +8644,4 @@
 2025-11-24T07:02:17: feat(export): add CSV export for reports
 2025-11-24T07:57:32: perf(bundle): enable tree-shaking
 2025-11-24T08:11:19: cleanup
+2025-11-24T08:16:05: refactor(service): improve dependency injection
