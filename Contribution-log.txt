@@ -8675,3 +8675,4 @@
 2025-11-24T21:32:32: docs(changelog): add release notes for v1.2.0
 2025-11-24T22:01:53: feat(map): integrate Google Maps API
 2025-11-24T22:52:31: fix(api): fix incorrect status code on 404
+2025-11-24T23:17:34: feat(cart): add 'save for later' functionality
