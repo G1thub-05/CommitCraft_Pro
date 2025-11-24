@@ -8640,3 +8640,4 @@
 2025-11-24T04:53:06: minor tweaks
 2025-11-24T05:26:23: fix(api): correct calculation error in tax module
 2025-11-24T05:52:54: chore(ci): update build pipeline configuration
+2025-11-24T06:19:43: refactor(api): standardize error response format
