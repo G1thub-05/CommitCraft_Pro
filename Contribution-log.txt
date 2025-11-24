@@ -8666,3 +8666,4 @@
 2025-11-24T19:37:33: ez patch
 2025-11-24T20:02:02: feat(ui): implement dark mode toggle
 2025-11-24T20:20:23: docs(api): document user endpoints
+2025-11-24T20:20:53: fix(api): fix incorrect status code on 404
