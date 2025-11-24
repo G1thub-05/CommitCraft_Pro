@@ -8654,3 +8654,4 @@
 2025-11-24T13:06:22: quick fix
 2025-11-24T13:21:56: refactor(model): optimize data structures
 2025-11-24T13:43:04: chore(git): update .gitignore
+2025-11-24T13:59:34: fix(ui): fix overflow issue on mobile
