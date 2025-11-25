@@ -8710,3 +8710,4 @@
 2025-11-25T16:09:04: refactor(api): standardize error response format
 2025-11-25T16:12:11: perf(db): add index to email column
 2025-11-25T16:13:02: refactor(api): standardize error response format
+2025-11-25T16:18:31: docs(api): document user endpoints
