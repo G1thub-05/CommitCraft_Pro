@@ -8716,3 +8716,4 @@
 2025-11-25T19:37:38: docs(api): document user endpoints
 2025-11-25T19:53:01: perf(code): optimize loops
 2025-11-25T20:10:31: more stuff
+2025-11-25T20:17:36: polishing
