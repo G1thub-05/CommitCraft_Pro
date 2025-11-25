@@ -8707,3 +8707,4 @@
 2025-11-25T14:52:21: feat(chat): implement real-time message delivery
 2025-11-25T15:13:54: perf(bundle): enable tree-shaking
 2025-11-25T15:46:20: docs(readme): add project badges
+2025-11-25T16:09:04: refactor(api): standardize error response format
