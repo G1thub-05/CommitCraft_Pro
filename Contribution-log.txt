@@ -8712,3 +8712,4 @@
 2025-11-25T16:13:02: refactor(api): standardize error response format
 2025-11-25T16:18:31: docs(api): document user endpoints
 2025-11-25T18:15:36: fix(search): handle empty queries gracefully
+2025-11-25T19:33:05: docs(changelog): add release notes for v1.2.0
