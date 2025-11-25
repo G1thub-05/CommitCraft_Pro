@@ -8705,3 +8705,4 @@
 2025-11-25T14:45:21: quick fix
 2025-11-25T14:50:41: bug hunting
 2025-11-25T14:52:21: feat(chat): implement real-time message delivery
+2025-11-25T15:13:54: perf(bundle): enable tree-shaking
