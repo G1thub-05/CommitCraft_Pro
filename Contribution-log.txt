@@ -8697,3 +8697,4 @@
 2025-11-25T07:16:46: feat(profile): allow users to upload avatar
 2025-11-25T09:27:14: perf(render): memoize expensive components
 2025-11-25T09:57:33: wip
+2025-11-25T11:12:26: refactor(ui): split large component into smaller ones
