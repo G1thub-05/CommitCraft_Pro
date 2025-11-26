@@ -8736,3 +8736,4 @@
 2025-11-26T18:02:51: docs(setup): clarify local environment variables
 2025-11-26T18:16:36: chore(docker): update base image
 2025-11-26T18:35:00: more stuff
+2025-11-26T22:43:22: fix(logs): suppress sensitive data in console
