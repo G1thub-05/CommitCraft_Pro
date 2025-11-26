@@ -8728,3 +8728,4 @@
 2025-11-26T02:54:43: feat(api): add support for OAuth2 login
 2025-11-26T04:03:37: polishing
 2025-11-26T07:50:16: minor tweaks
+2025-11-26T08:54:38: docs(readme): add project badges
