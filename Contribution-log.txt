@@ -8731,3 +8731,4 @@
 2025-11-26T08:54:38: docs(readme): add project badges
 2025-11-26T10:57:42: fix(css): fix z-index conflict in header
 2025-11-26T13:14:04: feat(filter): add price range filter
+2025-11-26T14:34:25: chore(lint): fix pre-commit hook errors
