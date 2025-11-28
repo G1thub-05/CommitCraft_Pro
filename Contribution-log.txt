@@ -8750,3 +8750,4 @@
 2025-11-28T23:30:20: just committing
 2025-11-29T00:07:34: feat(email): integrate SendGrid
 2025-11-29T00:19:57: chore(docker): update base image
+2025-11-29T01:25:31: chore(build): remove legacy scripts
