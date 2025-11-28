@@ -8742,3 +8742,4 @@
 2025-11-28T03:13:07: chore(git): update .gitignore
 2025-11-28T07:43:22: feat(auth): add user registration endpoint
 2025-11-28T12:59:48: refactor(auth): move auth logic to middleware
+2025-11-28T13:04:45: docs(readme): add setup instructions
