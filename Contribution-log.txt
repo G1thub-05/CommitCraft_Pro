@@ -8746,3 +8746,4 @@
 2025-11-28T17:38:49: docs(changelog): add release notes for v1.2.0
 2025-11-28T17:54:06: fix(auth): resolve race condition in token refresh
 2025-11-28T18:55:19: refactor(code): replace hardcoded constants
+2025-11-28T19:00:36: feat(auth): add user registration endpoint
