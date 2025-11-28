@@ -8745,3 +8745,4 @@
 2025-11-28T13:04:45: docs(readme): add setup instructions
 2025-11-28T17:38:49: docs(changelog): add release notes for v1.2.0
 2025-11-28T17:54:06: fix(auth): resolve race condition in token refresh
+2025-11-28T18:55:19: refactor(code): replace hardcoded constants
