@@ -8753,3 +8753,4 @@
 2025-11-29T01:25:31: chore(build): remove legacy scripts
 2025-11-29T01:30:43: wip
 2025-11-29T02:36:16: docs(contrib): add contribution guidelines
+2025-11-29T03:02:58: docs(config): document environment configuration
