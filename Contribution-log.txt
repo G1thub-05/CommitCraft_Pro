@@ -8759,3 +8759,4 @@
 2025-11-29T06:13:14: fix(i18n): fix broken string interpolation
 2025-11-29T06:21:34: chore(config): update tailwind.config.js
 2025-11-29T06:29:47: chore(deps): bump dependencies
+2025-11-29T07:12:35: fix(auth): resolve race condition in token refresh
