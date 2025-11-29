@@ -8786,3 +8786,4 @@
 2025-11-29T22:12:57: chore(deps): bump dependencies
 2025-11-29T22:42:53: refactor(api): standardize error response format
 2025-11-29T23:31:19: feat(api): add pagination to product list
+2025-11-29T23:33:59: docs(api): document user endpoints
