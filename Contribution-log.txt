@@ -8774,3 +8774,4 @@
 2025-11-29T12:17:49: refactor(db): extract repository layer
 2025-11-29T13:25:12: polishing
 2025-11-29T13:34:30: perf(db): add index to email column
+2025-11-29T15:00:46: refactor(code): replace hardcoded constants
