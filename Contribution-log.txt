@@ -8762,3 +8762,4 @@
 2025-11-29T07:12:35: fix(auth): resolve race condition in token refresh
 2025-11-29T07:36:38: fix(validation): allow special chars in username
 2025-11-29T07:49:44: feat(settings): add password strength meter
+2025-11-29T08:04:03: docs(changelog): add release notes for v1.2.0
