@@ -8781,3 +8781,4 @@
 2025-11-29T17:58:29: bug hunting
 2025-11-29T18:16:58: final touch
 2025-11-29T19:32:10: refactor(nav): simplify routing logic
+2025-11-29T19:43:00: perf(deps): replace heavy library with lightweight
