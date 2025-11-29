@@ -8769,3 +8769,4 @@
 2025-11-29T10:09:19: feat(chat): implement real-time message delivery
 2025-11-29T10:40:19: feat(filter): add price range filter
 2025-11-29T11:41:59: docs(changelog): add release notes for v1.2.0
+2025-11-29T11:52:45: refactor(ui): split large component into smaller ones
