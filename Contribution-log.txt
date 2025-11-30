@@ -8796,3 +8796,4 @@
 2025-11-30T11:05:20: refactor(service): improve dependency injection
 2025-11-30T17:53:28: fix(db): prevent duplicate user insertion
 2025-11-30T17:59:29: docs(architecture): add component diagram
+2025-11-30T22:48:16: fix(api): correct calculation error in tax module
