@@ -8809,3 +8809,4 @@
 2025-12-02T11:27:53: fix(cart): resolve state mismatch
 2025-12-02T12:15:37: fix(search): handle empty queries gracefully
 2025-12-02T15:49:27: final touch
+2025-12-02T20:42:30: chore(git): update .gitignore
