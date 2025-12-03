@@ -8835,3 +8835,4 @@
 2025-12-04T03:34:27: refactor(code): replace hardcoded constants
 2025-12-04T03:38:54: chore(build): remove legacy scripts
 2025-12-04T03:53:43: feat(ui): implement dark mode toggle
+2025-12-04T04:39:38: docs(config): document environment configuration
