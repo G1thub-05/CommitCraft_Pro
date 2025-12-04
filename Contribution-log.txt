@@ -8859,3 +8859,4 @@
 2025-12-04T12:58:52: perf(deps): replace heavy library with lightweight
 2025-12-04T13:13:42: refactor(ui): split large component into smaller ones
 2025-12-04T13:27:24: refactor(ui): split large component into smaller ones
+2025-12-04T13:53:33: refactor(api): standardize error response format
