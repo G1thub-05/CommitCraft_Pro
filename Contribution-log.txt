@@ -8883,3 +8883,4 @@
 2025-12-05T01:14:05: fix(api): correct calculation error in tax module
 2025-12-05T01:46:40: wip
 2025-12-05T02:04:17: docs(changelog): add release notes for v1.2.0
+2025-12-05T02:04:39: refactor(code): replace hardcoded constants
