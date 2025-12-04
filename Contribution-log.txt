@@ -8852,3 +8852,4 @@
 2025-12-04T10:10:34: feat(auth): add user registration endpoint
 2025-12-04T10:47:41: fix(api): fix incorrect status code on 404
 2025-12-04T11:24:24: refactor(db): extract repository layer
+2025-12-04T11:59:53: refactor(auth): move auth logic to middleware
