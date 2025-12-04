@@ -8873,3 +8873,4 @@
 2025-12-04T18:08:51: cleanup
 2025-12-04T19:00:57: feat(notifications): add push notification support
 2025-12-04T19:40:00: refactor(api): standardize error response format
+2025-12-04T21:23:44: docs(architecture): add component diagram
