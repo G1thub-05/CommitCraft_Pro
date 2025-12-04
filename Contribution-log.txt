@@ -8861,3 +8861,4 @@
 2025-12-04T13:27:24: refactor(ui): split large component into smaller ones
 2025-12-04T13:53:33: refactor(api): standardize error response format
 2025-12-04T14:23:50: docs(style): fix typos in README
+2025-12-04T15:25:49: refactor(css): migrate to CSS variables
