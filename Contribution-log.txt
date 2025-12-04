@@ -8847,3 +8847,4 @@
 2025-12-04T08:28:53: fix(api): fix incorrect status code on 404
 2025-12-04T08:39:57: refactor(service): improve dependency injection
 2025-12-04T09:01:12: typo
+2025-12-04T09:28:36: fix(route): fix redirect loop after login
