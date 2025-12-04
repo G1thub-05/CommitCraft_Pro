@@ -8845,3 +8845,4 @@
 2025-12-04T07:31:17: feat(map): integrate Google Maps API
 2025-12-04T07:55:35: perf(ui): lazy load images
 2025-12-04T08:28:53: fix(api): fix incorrect status code on 404
+2025-12-04T08:39:57: refactor(service): improve dependency injection
