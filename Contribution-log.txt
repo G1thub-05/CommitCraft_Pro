@@ -8855,3 +8855,4 @@
 2025-12-04T11:59:53: refactor(auth): move auth logic to middleware
 2025-12-04T12:10:13: polishing
 2025-12-04T12:15:15: refactor(ui): split large component into smaller ones
+2025-12-04T12:42:08: docs(readme): add setup instructions
