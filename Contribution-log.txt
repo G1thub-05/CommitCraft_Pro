@@ -8864,3 +8864,4 @@
 2025-12-04T15:25:49: refactor(css): migrate to CSS variables
 2025-12-04T16:05:46: fix(perf): resolve memory leak in data stream
 2025-12-04T16:06:23: chore(git): update .gitignore
+2025-12-04T16:20:31: fix(search): handle empty queries gracefully
