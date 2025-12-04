@@ -8866,3 +8866,4 @@
 2025-12-04T16:06:23: chore(git): update .gitignore
 2025-12-04T16:20:31: fix(search): handle empty queries gracefully
 2025-12-04T16:25:19: fix(db): prevent duplicate user insertion
+2025-12-04T16:41:50: docs(api): document user endpoints
