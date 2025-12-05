@@ -8895,3 +8895,4 @@
 2025-12-05T07:52:11: chore(deps): bump dependencies
 2025-12-05T07:55:31: docs(readme): add setup instructions
 2025-12-05T08:02:24: cleanup
+2025-12-05T08:08:56: perf(api): cache responses for public routes
