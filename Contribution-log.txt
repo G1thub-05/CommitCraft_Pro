@@ -8902,3 +8902,4 @@
 2025-12-05T09:35:09: fix(deps): update vulnerable library version
 2025-12-05T10:11:58: fix(logs): suppress sensitive data in console
 2025-12-05T10:24:46: typo
+2025-12-05T10:27:42: perf(ui): lazy load images
