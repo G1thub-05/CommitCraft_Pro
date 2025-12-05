@@ -8932,3 +8932,4 @@
 2025-12-05T22:21:49: feat(profile): allow users to upload avatar
 2025-12-05T23:11:08: refactor(api): standardize error response format
 2025-12-05T23:21:20: docs(readme): add setup instructions
+2025-12-05T23:32:22: docs(style): fix typos in README
