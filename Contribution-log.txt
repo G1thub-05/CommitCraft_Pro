@@ -8930,3 +8930,4 @@
 2025-12-05T22:07:21: refactor(nav): simplify routing logic
 2025-12-05T22:07:25: feat(api): add pagination to product list
 2025-12-05T22:21:49: feat(profile): allow users to upload avatar
+2025-12-05T23:11:08: refactor(api): standardize error response format
