@@ -8890,3 +8890,4 @@
 2025-12-05T04:54:51: feat(ui): implement dark mode toggle
 2025-12-05T06:18:10: perf(api): cache responses for public routes
 2025-12-05T06:27:16: more stuff
+2025-12-05T06:37:43: refactor(service): improve dependency injection
