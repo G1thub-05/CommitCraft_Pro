@@ -8894,3 +8894,4 @@
 2025-12-05T06:52:27: refactor(service): improve dependency injection
 2025-12-05T07:52:11: chore(deps): bump dependencies
 2025-12-05T07:55:31: docs(readme): add setup instructions
+2025-12-05T08:02:24: cleanup
