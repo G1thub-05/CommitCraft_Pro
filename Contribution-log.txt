@@ -8904,3 +8904,4 @@
 2025-12-05T10:24:46: typo
 2025-12-05T10:27:42: perf(ui): lazy load images
 2025-12-05T11:02:30: feat(api): add support for OAuth2 login
+2025-12-05T11:52:18: perf(render): memoize expensive components
