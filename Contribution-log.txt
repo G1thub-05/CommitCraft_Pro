@@ -8920,3 +8920,4 @@
 2025-12-05T16:31:41: oops
 2025-12-05T16:35:36: feat(export): add CSV export for reports
 2025-12-05T17:11:04: feat(cart): add 'save for later' functionality
+2025-12-05T17:16:56: docs(api): document user endpoints
