@@ -8923,3 +8923,4 @@
 2025-12-05T17:16:56: docs(api): document user endpoints
 2025-12-05T18:11:59: chore(build): remove legacy scripts
 2025-12-05T18:33:40: chore(husky): add commit-msg linting
+2025-12-05T19:41:04: refactor(code): replace hardcoded constants
