@@ -8935,3 +8935,4 @@
 2025-12-05T23:32:22: docs(style): fix typos in README
 2025-12-05T23:37:01: chore(husky): add commit-msg linting
 2025-12-06T04:52:14: refactor(utils): remove unused helper functions
+2025-12-06T05:54:28: fix(perf): resolve memory leak in data stream
