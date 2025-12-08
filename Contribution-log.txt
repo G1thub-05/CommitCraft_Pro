@@ -8956,3 +8956,4 @@
 2025-12-08T18:51:57: feat(profile): allow users to upload avatar
 2025-12-08T21:05:04: chore(assets): remove unused icons
 2025-12-08T21:25:59: wip
+2025-12-08T23:46:35: refactor(db): extract repository layer
