@@ -8948,3 +8948,4 @@
 2025-12-08T04:33:34: docs(license): update copyright year
 2025-12-08T08:09:42: docs(config): document environment configuration
 2025-12-08T12:22:08: refactor(db): extract repository layer
+2025-12-08T15:12:49: minor tweaks
