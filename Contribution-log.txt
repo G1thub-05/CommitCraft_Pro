@@ -8961,3 +8961,4 @@
 2025-12-09T00:55:59: refactor(css): migrate to CSS variables
 2025-12-09T19:53:07: refactor(db): extract repository layer
 2025-12-10T00:48:40: typo
+2025-12-10T03:45:40: fix(css): fix z-index conflict in header
