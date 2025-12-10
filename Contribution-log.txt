@@ -8966,3 +8966,4 @@
 2025-12-10T13:24:21: just committing
 2025-12-10T14:00:33: refactor(api): standardize error response format
 2025-12-10T14:46:51: refactor(db): extract repository layer
+2025-12-10T15:32:53: docs(readme): add project badges
