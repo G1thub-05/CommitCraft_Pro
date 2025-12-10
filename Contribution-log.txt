@@ -8964,3 +8964,4 @@
 2025-12-10T03:45:40: fix(css): fix z-index conflict in header
 2025-12-10T07:10:29: refactor(ui): split large component into smaller ones
 2025-12-10T13:24:21: just committing
+2025-12-10T14:00:33: refactor(api): standardize error response format
