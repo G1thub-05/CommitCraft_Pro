@@ -9003,3 +9003,4 @@
 2025-12-17T02:40:55: docs(readme): add project badges
 2025-12-17T02:43:28: fix(cart): resolve state mismatch
 2025-12-17T03:00:37: fix(api): fix incorrect status code on 404
+2025-12-17T04:07:42: perf(network): enable gzip compression
