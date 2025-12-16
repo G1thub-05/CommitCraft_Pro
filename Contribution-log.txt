@@ -9007,3 +9007,4 @@
 2025-12-17T04:27:57: polishing
 2025-12-17T05:06:18: perf(db): add index to email column
 2025-12-17T05:15:28: docs(readme): add setup instructions
+2025-12-17T05:16:35: docs(setup): clarify local environment variables
