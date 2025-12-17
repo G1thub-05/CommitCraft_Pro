@@ -9032,3 +9032,4 @@
 2025-12-17T16:00:13: just committing
 2025-12-17T16:05:46: just committing
 2025-12-17T16:07:18: feat(api): add support for OAuth2 login
+2025-12-17T16:22:04: chore(build): remove legacy scripts
