@@ -9058,3 +9058,4 @@
 2025-12-18T02:28:18: refactor(css): migrate to CSS variables
 2025-12-18T02:52:01: quick fix
 2025-12-18T04:07:28: fix(perf): resolve memory leak in data stream
+2025-12-18T04:36:51: fix(api): fix incorrect status code on 404
