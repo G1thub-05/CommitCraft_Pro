@@ -9051,3 +9051,4 @@
 2025-12-17T23:12:26: feat(settings): add password strength meter
 2025-12-17T23:19:52: chore(assets): remove unused icons
 2025-12-18T00:26:24: docs(changelog): add release notes for v1.2.0
+2025-12-18T00:32:22: fix(css): fix z-index conflict in header
