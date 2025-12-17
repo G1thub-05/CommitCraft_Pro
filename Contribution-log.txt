@@ -9017,3 +9017,4 @@
 2025-12-17T07:45:53: chore(deps): bump dependencies
 2025-12-17T07:55:07: refactor(service): improve dependency injection
 2025-12-17T08:16:36: chore(docker): update base image
+2025-12-17T09:10:34: fix(forms): fix submit button disabled state
