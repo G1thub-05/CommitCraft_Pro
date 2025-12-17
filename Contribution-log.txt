@@ -9053,3 +9053,4 @@
 2025-12-18T00:26:24: docs(changelog): add release notes for v1.2.0
 2025-12-18T00:32:22: fix(css): fix z-index conflict in header
 2025-12-18T00:34:20: perf(deps): replace heavy library with lightweight
+2025-12-18T00:39:06: feat(cart): add 'save for later' functionality
