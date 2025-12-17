@@ -9046,3 +9046,4 @@
 2025-12-17T21:09:10: oops
 2025-12-17T21:20:48: feat(email): integrate SendGrid
 2025-12-17T22:07:15: refactor(db): extract repository layer
+2025-12-17T22:53:59: fix(route): fix redirect loop after login
