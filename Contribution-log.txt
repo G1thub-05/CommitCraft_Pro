@@ -9059,3 +9059,4 @@
 2025-12-18T02:52:01: quick fix
 2025-12-18T04:07:28: fix(perf): resolve memory leak in data stream
 2025-12-18T04:36:51: fix(api): fix incorrect status code on 404
+2025-12-18T05:03:35: perf(bundle): enable tree-shaking
