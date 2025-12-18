@@ -9095,3 +9095,4 @@
 2025-12-18T22:45:57: more stuff
 2025-12-18T22:55:44: feat(filter): add price range filter
 2025-12-18T23:18:49: docs(changelog): add release notes for v1.2.0
+2025-12-19T00:02:08: feat(map): integrate Google Maps API
