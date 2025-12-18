@@ -9089,3 +9089,4 @@
 2025-12-18T19:28:14: chore(deps-dev): update jest to latest
 2025-12-18T19:46:56: wip
 2025-12-18T19:50:09: refactor(db): extract repository layer
+2025-12-18T21:02:35: fix(search): handle empty queries gracefully
