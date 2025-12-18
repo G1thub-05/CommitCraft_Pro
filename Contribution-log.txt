@@ -9064,3 +9064,4 @@
 2025-12-18T05:37:59: chore(git): update .gitignore
 2025-12-18T06:02:24: docs(style): fix typos in README
 2025-12-18T06:37:55: refactor(service): improve dependency injection
+2025-12-18T06:41:40: docs(readme): add project badges
