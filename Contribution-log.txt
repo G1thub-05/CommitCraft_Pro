@@ -9126,3 +9126,4 @@
 2025-12-19T16:14:21: perf(bundle): enable tree-shaking
 2025-12-19T16:28:58: chore(config): update tailwind.config.js
 2025-12-19T16:44:16: chore(deps): bump dependencies
+2025-12-19T17:10:50: refactor(api): standardize error response format
