@@ -9112,3 +9112,4 @@
 2025-12-19T09:13:38: feat(cart): add 'save for later' functionality
 2025-12-19T09:47:01: docs(contrib): add contribution guidelines
 2025-12-19T10:05:57: more stuff
+2025-12-19T10:15:25: fix(css): fix z-index conflict in header
