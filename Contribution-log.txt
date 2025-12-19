@@ -9123,3 +9123,4 @@
 2025-12-19T13:51:43: feat(email): integrate SendGrid
 2025-12-19T14:34:20: typo
 2025-12-19T15:38:40: chore(ci): update build pipeline configuration
+2025-12-19T16:14:21: perf(bundle): enable tree-shaking
