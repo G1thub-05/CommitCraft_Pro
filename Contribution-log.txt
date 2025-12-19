@@ -9133,3 +9133,4 @@
 2025-12-19T19:31:29: docs(style): fix typos in README
 2025-12-19T19:41:32: cleanup
 2025-12-19T20:10:41: perf(db): add index to email column
+2025-12-19T20:16:36: feat(profile): allow users to upload avatar
