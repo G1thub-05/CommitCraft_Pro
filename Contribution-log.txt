@@ -9119,3 +9119,4 @@
 2025-12-19T12:12:26: refactor(service): improve dependency injection
 2025-12-19T13:12:26: feat(search): implement fuzzy search
 2025-12-19T13:16:49: polishing
+2025-12-19T13:37:18: perf(bundle): enable tree-shaking
