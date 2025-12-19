@@ -9114,3 +9114,4 @@
 2025-12-19T10:05:57: more stuff
 2025-12-19T10:15:25: fix(css): fix z-index conflict in header
 2025-12-19T10:25:04: refactor(model): optimize data structures
+2025-12-19T11:01:51: docs(api): document user endpoints
