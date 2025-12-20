@@ -9142,3 +9142,4 @@
 2025-12-20T03:49:43: polishing
 2025-12-20T08:53:42: quick fix
 2025-12-20T17:29:42: refactor(service): improve dependency injection
+2025-12-21T02:20:22: perf(ui): lazy load images
