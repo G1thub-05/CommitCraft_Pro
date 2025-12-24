@@ -9188,3 +9188,4 @@
 2025-12-25T03:37:50: docs(changelog): add release notes for v1.2.0
 2025-12-25T03:37:55: perf(ui): lazy load images
 2025-12-25T03:57:54: refactor(auth): move auth logic to middleware
+2025-12-25T04:03:14: cleanup
