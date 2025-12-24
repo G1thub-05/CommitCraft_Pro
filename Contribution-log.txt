@@ -9186,3 +9186,4 @@
 2025-12-25T01:49:24: chore(deps): bump dependencies
 2025-12-25T02:49:47: docs(readme): add project badges
 2025-12-25T03:37:50: docs(changelog): add release notes for v1.2.0
+2025-12-25T03:37:55: perf(ui): lazy load images
