@@ -9169,3 +9169,4 @@
 2025-12-24T08:47:43: chore(ci): update build pipeline configuration
 2025-12-24T10:02:17: feat(export): add CSV export for reports
 2025-12-24T13:54:14: perf(db): add index to email column
+2025-12-24T15:52:57: fix(search): handle empty queries gracefully
