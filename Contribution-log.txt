@@ -9216,3 +9216,4 @@
 2025-12-25T14:05:56: refactor(nav): simplify routing logic
 2025-12-25T14:32:03: refactor(ui): split large component into smaller ones
 2025-12-25T14:43:56: polishing
+2025-12-25T14:55:24: perf(db): add index to email column
