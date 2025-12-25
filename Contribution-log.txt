@@ -9209,3 +9209,4 @@
 2025-12-25T10:25:15: feat(email): integrate SendGrid
 2025-12-25T10:37:29: fix(api): correct calculation error in tax module
 2025-12-25T10:56:02: more stuff
+2025-12-25T11:34:00: chore(husky): add commit-msg linting
