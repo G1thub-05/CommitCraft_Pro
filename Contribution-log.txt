@@ -9201,3 +9201,4 @@
 2025-12-25T07:18:15: polishing
 2025-12-25T07:50:46: final touch
 2025-12-25T08:05:35: chore(assets): remove unused icons
+2025-12-25T08:50:49: docs(readme): add setup instructions
