@@ -9228,3 +9228,4 @@
 2025-12-25T17:24:15: refactor(utils): remove unused helper functions
 2025-12-25T18:47:34: fix(route): fix redirect loop after login
 2025-12-25T19:37:59: fix(i18n): fix broken string interpolation
+2025-12-25T19:49:21: chore(assets): remove unused icons
