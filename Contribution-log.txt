@@ -9206,3 +9206,4 @@
 2025-12-25T09:27:05: chore(git): update .gitignore
 2025-12-25T09:50:21: feat(api): add pagination to product list
 2025-12-25T09:59:03: perf(db): add index to email column
+2025-12-25T10:25:15: feat(email): integrate SendGrid
