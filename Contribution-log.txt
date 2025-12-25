@@ -9225,3 +9225,4 @@
 2025-12-25T16:54:31: feat(export): add CSV export for reports
 2025-12-25T16:55:42: feat(auth): add user registration endpoint
 2025-12-25T17:23:08: feat(auth): add user registration endpoint
+2025-12-25T17:24:15: refactor(utils): remove unused helper functions
