@@ -9239,3 +9239,4 @@
 2025-12-26T05:44:31: feat(api): add pagination to product list
 2025-12-26T15:04:45: refactor(service): improve dependency injection
 2025-12-27T01:21:44: docs(readme): add setup instructions
+2025-12-27T02:43:28: refactor(api): standardize error response format
