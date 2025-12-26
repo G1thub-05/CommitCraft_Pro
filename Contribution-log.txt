@@ -9240,3 +9240,4 @@
 2025-12-26T15:04:45: refactor(service): improve dependency injection
 2025-12-27T01:21:44: docs(readme): add setup instructions
 2025-12-27T02:43:28: refactor(api): standardize error response format
+2025-12-27T02:52:34: refactor(nav): simplify routing logic
