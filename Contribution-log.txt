@@ -9269,3 +9269,4 @@
 2025-12-29T02:44:17: chore(config): update tailwind.config.js
 2025-12-29T03:24:36: updates
 2025-12-29T03:52:19: chore(assets): remove unused icons
+2025-12-29T04:11:45: docs(changelog): add release notes for v1.2.0
