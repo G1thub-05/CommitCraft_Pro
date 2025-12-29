@@ -9319,3 +9319,4 @@
 2025-12-29T22:21:04: chore(docker): update base image
 2025-12-29T22:24:12: polishing
 2025-12-29T22:50:06: fix(api): correct calculation error in tax module
+2025-12-29T22:58:11: fix(auth): resolve race condition in token refresh
