@@ -9291,3 +9291,4 @@
 2025-12-29T11:58:40: fix(auth): resolve race condition in token refresh
 2025-12-29T12:02:56: docs(config): document environment configuration
 2025-12-29T13:09:00: refactor(utils): remove unused helper functions
+2025-12-29T13:49:13: fix(css): fix z-index conflict in header
