@@ -9276,3 +9276,4 @@
 2025-12-29T05:34:03: typo
 2025-12-29T06:28:21: feat(filter): add price range filter
 2025-12-29T06:38:36: fix(ui): fix overflow issue on mobile
+2025-12-29T06:55:48: chore(build): remove legacy scripts
