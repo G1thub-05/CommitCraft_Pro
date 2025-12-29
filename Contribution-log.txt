@@ -9284,3 +9284,4 @@
 2025-12-29T07:58:40: feat(notifications): add push notification support
 2025-12-29T08:18:18: fix(perf): resolve memory leak in data stream
 2025-12-29T08:20:19: wip
+2025-12-29T08:45:19: fix(i18n): fix broken string interpolation
