@@ -9314,3 +9314,4 @@
 2025-12-29T20:48:36: feat(auth): add user registration endpoint
 2025-12-29T21:13:12: fix(db): prevent duplicate user insertion
 2025-12-29T21:36:02: docs(readme): add setup instructions
+2025-12-29T21:57:14: feat(search): implement fuzzy search
