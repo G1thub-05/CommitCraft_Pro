@@ -9305,3 +9305,4 @@
 2025-12-29T17:34:52: chore(config): update tailwind.config.js
 2025-12-29T18:13:32: refactor(db): extract repository layer
 2025-12-29T18:47:03: fix(search): handle empty queries gracefully
+2025-12-29T18:47:05: refactor(auth): move auth logic to middleware
