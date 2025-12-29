@@ -9302,3 +9302,4 @@
 2025-12-29T16:24:06: fix(validation): allow special chars in username
 2025-12-29T16:34:59: typo
 2025-12-29T17:19:18: cleanup
+2025-12-29T17:34:52: chore(config): update tailwind.config.js
