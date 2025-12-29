@@ -9308,3 +9308,4 @@
 2025-12-29T18:47:05: refactor(auth): move auth logic to middleware
 2025-12-29T19:21:58: more stuff
 2025-12-29T19:31:19: refactor(code): replace hardcoded constants
+2025-12-29T19:35:45: docs(setup): clarify local environment variables
