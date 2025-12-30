@@ -9321,3 +9321,4 @@
 2025-12-29T22:50:06: fix(api): correct calculation error in tax module
 2025-12-29T22:58:11: fix(auth): resolve race condition in token refresh
 2025-12-30T21:46:21: feat(settings): add password strength meter
+2025-12-30T22:29:35: fix(validation): allow special chars in username
