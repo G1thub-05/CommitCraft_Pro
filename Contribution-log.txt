@@ -9323,3 +9323,4 @@
 2025-12-30T21:46:21: feat(settings): add password strength meter
 2025-12-30T22:29:35: fix(validation): allow special chars in username
 2025-12-31T04:55:05: refactor(css): migrate to CSS variables
+2025-12-31T14:11:45: chore(husky): add commit-msg linting
