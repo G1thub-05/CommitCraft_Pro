@@ -9327,3 +9327,4 @@
 2025-12-31T17:38:23: feat(cart): add 'save for later' functionality
 2025-12-31T21:34:26: cleanup
 2026-01-01T00:25:43: perf(db): add index to email column
+2026-01-01T00:31:08: feat(email): integrate SendGrid
