@@ -9334,3 +9334,4 @@
 2026-01-01T06:08:44: refactor(ui): split large component into smaller ones
 2026-01-01T07:36:33: docs(setup): clarify local environment variables
 2026-01-01T08:48:13: docs(contrib): add contribution guidelines
+2026-01-01T09:12:41: feat(email): integrate SendGrid
