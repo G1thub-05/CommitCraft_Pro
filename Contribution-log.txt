@@ -9346,3 +9346,4 @@
 2026-01-02T09:01:07: feat(map): integrate Google Maps API
 2026-01-02T09:24:03: docs(architecture): add component diagram
 2026-01-02T09:25:15: more stuff
+2026-01-02T11:22:48: docs(config): document environment configuration
