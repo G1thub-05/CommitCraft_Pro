@@ -9357,3 +9357,4 @@
 2026-01-03T01:54:48: ez patch
 2026-01-03T02:15:36: fix(cart): resolve state mismatch
 2026-01-03T02:57:52: feat(search): implement fuzzy search
+2026-01-03T03:06:38: fix(validation): allow special chars in username
