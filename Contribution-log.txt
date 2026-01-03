@@ -9372,3 +9372,4 @@
 2026-01-03T10:13:17: docs(readme): add project badges
 2026-01-03T11:28:32: perf(deps): replace heavy library with lightweight
 2026-01-03T12:04:40: docs(readme): add setup instructions
+2026-01-03T13:14:29: feat(export): add CSV export for reports
