@@ -9386,3 +9386,4 @@
 2026-01-03T19:13:17: perf(db): add index to email column
 2026-01-03T20:03:52: updates
 2026-01-03T20:14:27: just committing
+2026-01-03T20:34:58: refactor(ui): split large component into smaller ones
