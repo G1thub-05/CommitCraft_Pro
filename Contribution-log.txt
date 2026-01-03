@@ -9375,3 +9375,4 @@
 2026-01-03T13:14:29: feat(export): add CSV export for reports
 2026-01-03T13:57:45: fix(validation): allow special chars in username
 2026-01-03T14:46:09: typo
+2026-01-03T15:10:02: ez patch
