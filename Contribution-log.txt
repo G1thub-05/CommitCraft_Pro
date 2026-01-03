@@ -9359,3 +9359,4 @@
 2026-01-03T02:57:52: feat(search): implement fuzzy search
 2026-01-03T03:06:38: fix(validation): allow special chars in username
 2026-01-03T03:26:02: refactor(css): migrate to CSS variables
+2026-01-03T05:33:05: docs(api): document user endpoints
