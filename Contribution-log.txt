@@ -9379,3 +9379,4 @@
 2026-01-03T16:08:53: feat(profile): allow users to upload avatar
 2026-01-03T16:15:09: polishing
 2026-01-03T16:22:05: more stuff
+2026-01-03T17:08:48: docs(api): document user endpoints
