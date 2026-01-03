@@ -9362,3 +9362,4 @@
 2026-01-03T05:33:05: docs(api): document user endpoints
 2026-01-03T05:41:15: fix(css): fix z-index conflict in header
 2026-01-03T06:07:13: wip
+2026-01-03T06:43:34: refactor(utils): remove unused helper functions
