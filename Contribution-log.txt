@@ -9365,3 +9365,4 @@
 2026-01-03T06:43:34: refactor(utils): remove unused helper functions
 2026-01-03T07:00:26: perf(ui): lazy load images
 2026-01-03T07:08:32: chore(deps-dev): update jest to latest
+2026-01-03T08:32:15: chore(assets): remove unused icons
