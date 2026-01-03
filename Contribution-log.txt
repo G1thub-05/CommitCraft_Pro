@@ -9381,3 +9381,4 @@
 2026-01-03T16:22:05: more stuff
 2026-01-03T17:08:48: docs(api): document user endpoints
 2026-01-03T17:29:24: chore(lint): fix pre-commit hook errors
+2026-01-03T18:28:51: feat(notifications): add push notification support
