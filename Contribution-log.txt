@@ -9393,3 +9393,4 @@
 2026-01-03T23:02:00: final touch
 2026-01-03T23:45:46: fix(deps): update vulnerable library version
 2026-01-04T17:06:57: updates
+2026-01-04T19:10:35: feat(export): add CSV export for reports
