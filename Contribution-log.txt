@@ -9394,3 +9394,4 @@
 2026-01-03T23:45:46: fix(deps): update vulnerable library version
 2026-01-04T17:06:57: updates
 2026-01-04T19:10:35: feat(export): add CSV export for reports
+2026-01-04T21:45:39: docs(setup): clarify local environment variables
