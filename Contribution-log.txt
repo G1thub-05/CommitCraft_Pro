@@ -9407,3 +9407,4 @@
 2026-01-06T01:40:42: polishing
 2026-01-06T02:26:53: fix(search): handle empty queries gracefully
 2026-01-06T02:52:18: final touch
+2026-01-06T04:37:39: docs(readme): add setup instructions
