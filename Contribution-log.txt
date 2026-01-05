@@ -9405,3 +9405,4 @@
 2026-01-06T00:47:33: fix(auth): resolve race condition in token refresh
 2026-01-06T01:20:03: perf(bundle): enable tree-shaking
 2026-01-06T01:40:42: polishing
+2026-01-06T02:26:53: fix(search): handle empty queries gracefully
