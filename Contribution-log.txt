@@ -9402,3 +9402,4 @@
 2026-01-06T00:08:07: refactor(code): replace hardcoded constants
 2026-01-06T00:20:57: fix(deps): update vulnerable library version
 2026-01-06T00:24:57: fix(validation): allow special chars in username
+2026-01-06T00:47:33: fix(auth): resolve race condition in token refresh
