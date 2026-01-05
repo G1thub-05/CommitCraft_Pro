@@ -9403,3 +9403,4 @@
 2026-01-06T00:20:57: fix(deps): update vulnerable library version
 2026-01-06T00:24:57: fix(validation): allow special chars in username
 2026-01-06T00:47:33: fix(auth): resolve race condition in token refresh
+2026-01-06T01:20:03: perf(bundle): enable tree-shaking
