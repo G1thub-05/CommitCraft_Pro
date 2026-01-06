@@ -9417,3 +9417,4 @@
 2026-01-06T05:49:10: fix(ui): fix overflow issue on mobile
 2026-01-06T05:59:30: oops
 2026-01-06T06:21:31: updates
+2026-01-06T06:50:51: docs(changelog): add release notes for v1.2.0
