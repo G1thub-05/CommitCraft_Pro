@@ -9453,3 +9453,4 @@
 2026-01-07T00:07:45: fix(db): prevent duplicate user insertion
 2026-01-07T00:35:08: feat(ui): implement dark mode toggle
 2026-01-07T00:42:04: refactor(nav): simplify routing logic
+2026-01-07T01:00:55: refactor(utils): remove unused helper functions
