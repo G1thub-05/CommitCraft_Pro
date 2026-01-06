@@ -9434,3 +9434,4 @@
 2026-01-06T13:25:07: docs(setup): clarify local environment variables
 2026-01-06T13:46:37: more stuff
 2026-01-06T14:05:37: updates
+2026-01-06T14:36:20: refactor(auth): move auth logic to middleware
