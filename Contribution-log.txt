@@ -9425,3 +9425,4 @@
 2026-01-06T08:32:51: feat(settings): add password strength meter
 2026-01-06T09:07:53: fix(api): fix incorrect status code on 404
 2026-01-06T09:08:58: fix(auth): resolve race condition in token refresh
+2026-01-06T10:01:56: refactor(db): extract repository layer
