@@ -9444,3 +9444,4 @@
 2026-01-06T19:08:37: fix(api): correct calculation error in tax module
 2026-01-06T19:15:23: fix(i18n): fix broken string interpolation
 2026-01-06T20:20:18: feat(settings): add password strength meter
+2026-01-06T20:24:20: feat(api): add pagination to product list
