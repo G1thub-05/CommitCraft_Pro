@@ -9449,3 +9449,4 @@
 2026-01-06T21:34:44: refactor(model): optimize data structures
 2026-01-06T21:46:57: feat(api): add support for OAuth2 login
 2026-01-06T22:15:45: chore(husky): add commit-msg linting
+2026-01-06T22:26:32: fix(api): fix incorrect status code on 404
