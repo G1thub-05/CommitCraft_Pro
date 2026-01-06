@@ -9441,3 +9441,4 @@
 2026-01-06T16:38:58: typo
 2026-01-06T18:24:03: final touch
 2026-01-06T19:05:45: feat(dashboard): add activity summary widget
+2026-01-06T19:08:37: fix(api): correct calculation error in tax module
