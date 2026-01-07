@@ -9485,3 +9485,4 @@
 2026-01-07T13:09:40: refactor(ui): split large component into smaller ones
 2026-01-07T13:23:25: docs(readme): add setup instructions
 2026-01-07T14:20:54: perf(ui): lazy load images
+2026-01-07T15:16:42: fix(perf): resolve memory leak in data stream
