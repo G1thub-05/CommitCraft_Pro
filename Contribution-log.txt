@@ -9464,3 +9464,4 @@
 2026-01-07T06:06:36: feat(filter): add price range filter
 2026-01-07T06:12:40: refactor(model): optimize data structures
 2026-01-07T06:31:03: docs(style): fix typos in README
+2026-01-07T06:36:28: feat(search): implement fuzzy search
