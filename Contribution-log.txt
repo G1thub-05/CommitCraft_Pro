@@ -9461,3 +9461,4 @@
 2026-01-07T03:14:16: fix(api): fix incorrect status code on 404
 2026-01-07T05:51:31: fix(forms): fix submit button disabled state
 2026-01-07T06:03:28: updates
+2026-01-07T06:06:36: feat(filter): add price range filter
