@@ -9466,3 +9466,4 @@
 2026-01-07T06:31:03: docs(style): fix typos in README
 2026-01-07T06:36:28: feat(search): implement fuzzy search
 2026-01-07T06:42:21: cleanup
+2026-01-07T06:44:18: refactor(utils): remove unused helper functions
