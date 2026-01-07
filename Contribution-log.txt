@@ -9483,3 +9483,4 @@
 2026-01-07T11:38:03: feat(cart): add 'save for later' functionality
 2026-01-07T11:55:03: refactor(css): migrate to CSS variables
 2026-01-07T13:09:40: refactor(ui): split large component into smaller ones
+2026-01-07T13:23:25: docs(readme): add setup instructions
