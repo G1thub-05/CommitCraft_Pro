@@ -9482,3 +9482,4 @@
 2026-01-07T11:28:27: docs(config): document environment configuration
 2026-01-07T11:38:03: feat(cart): add 'save for later' functionality
 2026-01-07T11:55:03: refactor(css): migrate to CSS variables
+2026-01-07T13:09:40: refactor(ui): split large component into smaller ones
