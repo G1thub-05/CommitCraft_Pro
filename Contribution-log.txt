@@ -9515,3 +9515,4 @@
 2026-01-08T03:26:59: feat(chat): implement real-time message delivery
 2026-01-08T04:39:29: refactor(nav): simplify routing logic
 2026-01-08T05:15:06: fix(forms): fix submit button disabled state
+2026-01-08T05:28:22: fix(validation): allow special chars in username
