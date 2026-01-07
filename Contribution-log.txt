@@ -9479,3 +9479,4 @@
 2026-01-07T10:46:48: quick fix
 2026-01-07T11:18:31: quick fix
 2026-01-07T11:27:04: cleanup
+2026-01-07T11:28:27: docs(config): document environment configuration
