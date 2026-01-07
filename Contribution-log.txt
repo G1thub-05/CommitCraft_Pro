@@ -9476,3 +9476,4 @@
 2026-01-07T09:14:52: docs(changelog): add release notes for v1.2.0
 2026-01-07T09:24:22: perf(api): cache responses for public routes
 2026-01-07T10:06:40: fix(api): fix incorrect status code on 404
+2026-01-07T10:46:48: quick fix
