@@ -9540,3 +9540,4 @@
 2026-01-08T21:56:44: feat(search): implement fuzzy search
 2026-01-08T22:37:16: perf(bundle): enable tree-shaking
 2026-01-08T22:45:24: just committing
+2026-01-08T22:45:50: perf(db): add index to email column
