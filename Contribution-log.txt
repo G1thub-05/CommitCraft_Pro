@@ -9520,3 +9520,4 @@
 2026-01-08T07:07:12: polishing
 2026-01-08T10:15:11: feat(export): add CSV export for reports
 2026-01-08T10:42:25: perf(ui): lazy load images
+2026-01-08T10:45:08: chore(config): update tailwind.config.js
