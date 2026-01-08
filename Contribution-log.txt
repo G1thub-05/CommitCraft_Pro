@@ -9519,3 +9519,4 @@
 2026-01-08T06:47:01: typo
 2026-01-08T07:07:12: polishing
 2026-01-08T10:15:11: feat(export): add CSV export for reports
+2026-01-08T10:42:25: perf(ui): lazy load images
