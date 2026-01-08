@@ -9523,3 +9523,4 @@
 2026-01-08T10:45:08: chore(config): update tailwind.config.js
 2026-01-08T11:13:12: perf(api): cache responses for public routes
 2026-01-08T11:37:37: docs(readme): add project badges
+2026-01-08T14:00:47: feat(map): integrate Google Maps API
