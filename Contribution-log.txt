@@ -9530,3 +9530,4 @@
 2026-01-08T16:56:19: refactor(db): extract repository layer
 2026-01-08T17:21:43: feat(chat): implement real-time message delivery
 2026-01-08T17:45:52: more stuff
+2026-01-08T17:48:29: fix(validation): allow special chars in username
