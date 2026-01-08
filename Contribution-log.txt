@@ -9534,3 +9534,4 @@
 2026-01-08T19:21:20: fix(api): fix incorrect status code on 404
 2026-01-08T20:03:58: docs(style): fix typos in README
 2026-01-08T20:05:33: bug hunting
+2026-01-08T20:09:03: docs(config): document environment configuration
