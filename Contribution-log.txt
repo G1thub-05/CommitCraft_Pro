@@ -9532,3 +9532,4 @@
 2026-01-08T17:45:52: more stuff
 2026-01-08T17:48:29: fix(validation): allow special chars in username
 2026-01-08T19:21:20: fix(api): fix incorrect status code on 404
+2026-01-08T20:03:58: docs(style): fix typos in README
