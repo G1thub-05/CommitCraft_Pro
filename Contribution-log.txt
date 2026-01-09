@@ -9556,3 +9556,4 @@
 2026-01-09T17:47:22: docs(readme): add setup instructions
 2026-01-09T18:15:40: feat(cart): add 'save for later' functionality
 2026-01-09T21:09:31: feat(api): add pagination to product list
+2026-01-09T23:47:36: chore(config): update tailwind.config.js
