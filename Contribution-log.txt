@@ -9553,3 +9553,4 @@
 2026-01-09T13:05:02: ez patch
 2026-01-09T14:58:26: feat(chat): implement real-time message delivery
 2026-01-09T15:19:42: docs(style): fix typos in README
+2026-01-09T17:47:22: docs(readme): add setup instructions
