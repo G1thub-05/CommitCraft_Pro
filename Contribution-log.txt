@@ -9548,3 +9548,4 @@
 2026-01-09T04:22:22: refactor(code): replace hardcoded constants
 2026-01-09T07:30:10: fix(auth): resolve race condition in token refresh
 2026-01-09T09:26:34: minor tweaks
+2026-01-09T12:08:59: refactor(nav): simplify routing logic
