@@ -9567,3 +9567,4 @@
 2026-01-11T09:36:13: feat(filter): add price range filter
 2026-01-11T13:46:02: docs(readme): add project badges
 2026-01-11T14:18:40: docs(readme): add setup instructions
+2026-01-11T20:16:26: refactor(css): migrate to CSS variables
