@@ -9568,3 +9568,4 @@
 2026-01-11T13:46:02: docs(readme): add project badges
 2026-01-11T14:18:40: docs(readme): add setup instructions
 2026-01-11T20:16:26: refactor(css): migrate to CSS variables
+2026-01-11T21:53:41: fix(deps): update vulnerable library version
