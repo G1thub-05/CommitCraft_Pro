@@ -9564,3 +9564,4 @@
 2026-01-11T03:51:31: docs(setup): clarify local environment variables
 2026-01-11T05:16:59: fix(perf): resolve memory leak in data stream
 2026-01-11T08:00:50: ez patch
+2026-01-11T09:36:13: feat(filter): add price range filter
