@@ -9586,3 +9586,4 @@
 2026-01-13T03:20:31: wip
 2026-01-13T03:29:33: fix(api): fix incorrect status code on 404
 2026-01-13T04:09:53: docs(readme): add project badges
+2026-01-13T05:25:45: refactor(nav): simplify routing logic
