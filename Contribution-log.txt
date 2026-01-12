@@ -9584,3 +9584,4 @@
 2026-01-13T02:44:43: refactor(model): optimize data structures
 2026-01-13T03:09:32: fix(css): fix z-index conflict in header
 2026-01-13T03:20:31: wip
+2026-01-13T03:29:33: fix(api): fix incorrect status code on 404
