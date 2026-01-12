@@ -9576,3 +9576,4 @@
 2026-01-12T13:53:09: refactor(nav): simplify routing logic
 2026-01-12T13:57:33: docs(readme): add project badges
 2026-01-12T14:26:35: docs(readme): add setup instructions
+2026-01-12T15:12:42: refactor(utils): remove unused helper functions
