@@ -9573,3 +9573,4 @@
 2026-01-12T06:56:56: fix(validation): allow special chars in username
 2026-01-12T10:13:36: chore(assets): remove unused icons
 2026-01-12T13:33:24: more stuff
+2026-01-12T13:53:09: refactor(nav): simplify routing logic
