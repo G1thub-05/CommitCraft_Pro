@@ -9571,3 +9571,4 @@
 2026-01-11T21:53:41: fix(deps): update vulnerable library version
 2026-01-12T00:00:45: perf(ui): lazy load images
 2026-01-12T06:56:56: fix(validation): allow special chars in username
+2026-01-12T10:13:36: chore(assets): remove unused icons
