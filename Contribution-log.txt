@@ -9579,3 +9579,4 @@
 2026-01-12T15:12:42: refactor(utils): remove unused helper functions
 2026-01-12T17:04:28: feat(cart): add 'save for later' functionality
 2026-01-12T23:13:35: feat(search): implement fuzzy search
+2026-01-13T00:44:04: perf(db): add index to email column
