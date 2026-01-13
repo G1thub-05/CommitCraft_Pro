@@ -9596,3 +9596,4 @@
 2026-01-13T06:38:28: fix(search): handle empty queries gracefully
 2026-01-13T07:01:51: fix(auth): resolve race condition in token refresh
 2026-01-13T07:11:11: fix(cart): resolve state mismatch
+2026-01-13T07:12:15: chore(husky): add commit-msg linting
