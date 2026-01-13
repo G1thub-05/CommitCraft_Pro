@@ -9632,3 +9632,4 @@
 2026-01-13T22:16:15: docs(readme): add project badges
 2026-01-13T22:35:15: perf(render): memoize expensive components
 2026-01-13T22:58:07: wip
+2026-01-13T23:51:22: refactor(api): standardize error response format
