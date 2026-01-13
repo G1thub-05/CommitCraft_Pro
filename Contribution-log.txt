@@ -9602,3 +9602,4 @@
 2026-01-13T08:54:51: updates
 2026-01-13T09:34:47: fix(api): correct calculation error in tax module
 2026-01-13T09:37:20: fix(validation): allow special chars in username
+2026-01-13T09:41:08: chore(ci): update build pipeline configuration
