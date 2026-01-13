@@ -9590,3 +9590,4 @@
 2026-01-13T05:39:26: fix(ui): fix overflow issue on mobile
 2026-01-13T05:42:33: chore(assets): remove unused icons
 2026-01-13T05:43:19: perf(network): enable gzip compression
+2026-01-13T05:47:51: chore(ci): update build pipeline configuration
