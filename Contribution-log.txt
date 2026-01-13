@@ -9628,3 +9628,4 @@
 2026-01-13T20:15:40: perf(ui): lazy load images
 2026-01-13T20:19:36: feat(profile): allow users to upload avatar
 2026-01-13T21:19:40: feat(settings): add password strength meter
+2026-01-13T21:19:41: perf(assets): compress static images
