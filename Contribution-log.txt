@@ -9626,3 +9626,4 @@
 2026-01-13T17:59:41: cleanup
 2026-01-13T19:01:23: chore(deps): bump dependencies
 2026-01-13T20:15:40: perf(ui): lazy load images
+2026-01-13T20:19:36: feat(profile): allow users to upload avatar
