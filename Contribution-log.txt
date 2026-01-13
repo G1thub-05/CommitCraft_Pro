@@ -9589,3 +9589,4 @@
 2026-01-13T05:25:45: refactor(nav): simplify routing logic
 2026-01-13T05:39:26: fix(ui): fix overflow issue on mobile
 2026-01-13T05:42:33: chore(assets): remove unused icons
+2026-01-13T05:43:19: perf(network): enable gzip compression
