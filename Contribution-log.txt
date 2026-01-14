@@ -9636,3 +9636,4 @@
 2026-01-14T09:46:54: chore(husky): add commit-msg linting
 2026-01-14T11:59:22: fix(logs): suppress sensitive data in console
 2026-01-14T12:42:23: fix(db): prevent duplicate user insertion
+2026-01-14T14:52:59: refactor(service): improve dependency injection
