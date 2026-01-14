@@ -9646,3 +9646,4 @@
 2026-01-14T20:45:20: fix(auth): resolve race condition in token refresh
 2026-01-14T21:05:12: polishing
 2026-01-14T22:03:30: fix(logs): suppress sensitive data in console
+2026-01-15T00:38:16: chore(husky): add commit-msg linting
