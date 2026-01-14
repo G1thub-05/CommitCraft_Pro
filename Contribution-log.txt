@@ -9656,3 +9656,4 @@
 2026-01-15T02:48:37: refactor(service): improve dependency injection
 2026-01-15T03:23:56: ez patch
 2026-01-15T03:32:03: docs(config): document environment configuration
+2026-01-15T03:46:16: chore(build): remove legacy scripts
