@@ -9633,3 +9633,4 @@
 2026-01-13T22:35:15: perf(render): memoize expensive components
 2026-01-13T22:58:07: wip
 2026-01-13T23:51:22: refactor(api): standardize error response format
+2026-01-14T09:46:54: chore(husky): add commit-msg linting
