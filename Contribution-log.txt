@@ -9634,3 +9634,4 @@
 2026-01-13T22:58:07: wip
 2026-01-13T23:51:22: refactor(api): standardize error response format
 2026-01-14T09:46:54: chore(husky): add commit-msg linting
+2026-01-14T11:59:22: fix(logs): suppress sensitive data in console
