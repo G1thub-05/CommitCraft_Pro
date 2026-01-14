@@ -9639,3 +9639,4 @@
 2026-01-14T14:52:59: refactor(service): improve dependency injection
 2026-01-14T15:08:08: quick fix
 2026-01-14T15:59:42: perf(db): add index to email column
+2026-01-14T18:23:23: feat(search): implement fuzzy search
