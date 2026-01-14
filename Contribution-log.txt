@@ -9635,3 +9635,4 @@
 2026-01-13T23:51:22: refactor(api): standardize error response format
 2026-01-14T09:46:54: chore(husky): add commit-msg linting
 2026-01-14T11:59:22: fix(logs): suppress sensitive data in console
+2026-01-14T12:42:23: fix(db): prevent duplicate user insertion
