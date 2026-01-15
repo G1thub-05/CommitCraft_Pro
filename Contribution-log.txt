@@ -9667,3 +9667,4 @@
 2026-01-15T08:14:11: wip
 2026-01-15T08:25:33: docs(readme): add setup instructions
 2026-01-15T08:27:43: fix(route): fix redirect loop after login
+2026-01-15T08:28:40: perf(network): enable gzip compression
