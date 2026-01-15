@@ -9697,3 +9697,4 @@
 2026-01-15T20:10:07: chore(deps-dev): update jest to latest
 2026-01-15T20:19:03: oops
 2026-01-15T20:34:48: fix(cart): resolve state mismatch
+2026-01-15T21:01:53: docs(architecture): add component diagram
