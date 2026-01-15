@@ -9659,3 +9659,4 @@
 2026-01-15T03:46:16: chore(build): remove legacy scripts
 2026-01-15T04:24:26: docs(config): document environment configuration
 2026-01-15T06:15:02: fix(deps): update vulnerable library version
+2026-01-15T06:37:58: docs(api): document user endpoints
