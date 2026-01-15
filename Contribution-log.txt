@@ -9674,3 +9674,4 @@
 2026-01-15T11:15:06: fix(css): fix z-index conflict in header
 2026-01-15T11:32:44: fix(ui): fix overflow issue on mobile
 2026-01-15T11:44:34: ez patch
+2026-01-15T13:15:00: perf(deps): replace heavy library with lightweight
