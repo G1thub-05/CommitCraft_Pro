@@ -9671,3 +9671,4 @@
 2026-01-15T09:31:27: feat(notifications): add push notification support
 2026-01-15T09:47:32: feat(export): add CSV export for reports
 2026-01-15T09:58:44: perf(bundle): enable tree-shaking
+2026-01-15T11:15:06: fix(css): fix z-index conflict in header
