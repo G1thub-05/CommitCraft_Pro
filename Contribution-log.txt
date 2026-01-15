@@ -9676,3 +9676,4 @@
 2026-01-15T11:44:34: ez patch
 2026-01-15T13:15:00: perf(deps): replace heavy library with lightweight
 2026-01-15T13:21:56: refactor(api): standardize error response format
+2026-01-15T13:51:39: fix(perf): resolve memory leak in data stream
