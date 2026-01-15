@@ -9665,3 +9665,4 @@
 2026-01-15T07:19:33: fix(css): fix z-index conflict in header
 2026-01-15T07:27:28: fix(api): correct calculation error in tax module
 2026-01-15T08:14:11: wip
+2026-01-15T08:25:33: docs(readme): add setup instructions
