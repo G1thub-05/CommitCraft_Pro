@@ -9701,3 +9701,4 @@
 2026-01-15T21:41:38: feat(map): integrate Google Maps API
 2026-01-15T22:22:59: fix(cart): resolve state mismatch
 2026-01-15T23:05:04: docs(readme): add setup instructions
+2026-01-15T23:08:23: feat(cart): add 'save for later' functionality
