@@ -9668,3 +9668,4 @@
 2026-01-15T08:25:33: docs(readme): add setup instructions
 2026-01-15T08:27:43: fix(route): fix redirect loop after login
 2026-01-15T08:28:40: perf(network): enable gzip compression
+2026-01-15T09:31:27: feat(notifications): add push notification support
