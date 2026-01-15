@@ -9682,3 +9682,4 @@
 2026-01-15T14:14:03: refactor(db): extract repository layer
 2026-01-15T14:35:06: feat(chat): implement real-time message delivery
 2026-01-15T15:00:51: refactor(code): replace hardcoded constants
+2026-01-15T15:01:32: refactor(auth): move auth logic to middleware
