@@ -9717,3 +9717,4 @@
 2026-01-19T18:57:32: ez patch
 2026-01-19T19:28:31: polishing
 2026-01-19T19:56:20: fix(i18n): fix broken string interpolation
+2026-01-19T23:45:56: chore(build): remove legacy scripts
