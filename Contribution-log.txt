@@ -9721,3 +9721,4 @@
 2026-01-21T00:28:59: chore(config): update tailwind.config.js
 2026-01-21T01:56:49: refactor(db): extract repository layer
 2026-01-21T02:10:15: refactor(service): improve dependency injection
+2026-01-21T02:56:01: perf(api): cache responses for public routes
