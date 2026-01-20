@@ -9718,3 +9718,4 @@
 2026-01-19T19:28:31: polishing
 2026-01-19T19:56:20: fix(i18n): fix broken string interpolation
 2026-01-19T23:45:56: chore(build): remove legacy scripts
+2026-01-21T00:28:59: chore(config): update tailwind.config.js
