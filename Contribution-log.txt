@@ -9750,3 +9750,4 @@
 2026-01-21T20:46:18: bug hunting
 2026-01-21T21:48:52: perf(code): optimize loops
 2026-01-21T22:09:04: refactor(utils): remove unused helper functions
+2026-01-21T23:01:10: chore(build): remove legacy scripts
