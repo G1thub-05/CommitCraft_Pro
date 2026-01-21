@@ -9732,3 +9732,4 @@
 2026-01-21T08:32:09: fix(search): handle empty queries gracefully
 2026-01-21T10:07:04: refactor(code): replace hardcoded constants
 2026-01-21T11:03:19: more stuff
+2026-01-21T11:09:10: chore(assets): remove unused icons
