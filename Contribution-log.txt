@@ -9725,3 +9725,4 @@
 2026-01-21T03:38:50: feat(export): add CSV export for reports
 2026-01-21T05:37:04: docs(changelog): add release notes for v1.2.0
 2026-01-21T05:39:12: docs(readme): add project badges
+2026-01-21T06:05:39: fix(css): fix z-index conflict in header
