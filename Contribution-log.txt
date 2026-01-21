@@ -9727,3 +9727,4 @@
 2026-01-21T05:39:12: docs(readme): add project badges
 2026-01-21T06:05:39: fix(css): fix z-index conflict in header
 2026-01-21T07:19:09: feat(auth): add user registration endpoint
+2026-01-21T07:35:21: fix(logs): suppress sensitive data in console
