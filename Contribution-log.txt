@@ -9740,3 +9740,4 @@
 2026-01-21T13:45:41: refactor(service): improve dependency injection
 2026-01-21T14:13:35: chore(deps): bump dependencies
 2026-01-21T14:18:48: minor tweaks
+2026-01-21T14:50:27: perf(api): cache responses for public routes
