@@ -9735,3 +9735,4 @@
 2026-01-21T11:09:10: chore(assets): remove unused icons
 2026-01-21T11:21:48: just committing
 2026-01-21T12:07:48: feat(export): add CSV export for reports
+2026-01-21T12:08:53: typo
