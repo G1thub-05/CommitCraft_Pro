@@ -9742,3 +9742,4 @@
 2026-01-21T14:18:48: minor tweaks
 2026-01-21T14:50:27: perf(api): cache responses for public routes
 2026-01-21T15:30:38: updates
+2026-01-21T15:39:07: perf(render): memoize expensive components
