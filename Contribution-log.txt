@@ -9753,3 +9753,4 @@
 2026-01-21T23:01:10: chore(build): remove legacy scripts
 2026-01-21T23:21:39: perf(ui): lazy load images
 2026-01-22T01:51:50: feat(cart): add 'save for later' functionality
+2026-01-22T02:12:36: docs(contrib): add contribution guidelines
