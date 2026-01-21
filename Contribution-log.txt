@@ -9729,3 +9729,4 @@
 2026-01-21T07:19:09: feat(auth): add user registration endpoint
 2026-01-21T07:35:21: fix(logs): suppress sensitive data in console
 2026-01-21T08:19:06: fix(api): correct calculation error in tax module
+2026-01-21T08:32:09: fix(search): handle empty queries gracefully
