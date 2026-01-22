@@ -9762,3 +9762,4 @@
 2026-01-22T16:16:48: refactor(api): standardize error response format
 2026-01-22T16:55:02: refactor(utils): remove unused helper functions
 2026-01-22T17:35:31: fix(auth): resolve race condition in token refresh
+2026-01-22T20:42:03: perf(bundle): enable tree-shaking
