@@ -9761,3 +9761,4 @@
 2026-01-22T14:44:30: docs(readme): add project badges
 2026-01-22T16:16:48: refactor(api): standardize error response format
 2026-01-22T16:55:02: refactor(utils): remove unused helper functions
+2026-01-22T17:35:31: fix(auth): resolve race condition in token refresh
