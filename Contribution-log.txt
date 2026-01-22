@@ -9758,3 +9758,4 @@
 2026-01-22T11:09:12: feat(search): implement fuzzy search
 2026-01-22T13:20:16: final touch
 2026-01-22T13:22:03: refactor(api): standardize error response format
+2026-01-22T14:44:30: docs(readme): add project badges
