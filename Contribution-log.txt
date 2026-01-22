@@ -9764,3 +9764,4 @@
 2026-01-22T17:35:31: fix(auth): resolve race condition in token refresh
 2026-01-22T20:42:03: perf(bundle): enable tree-shaking
 2026-01-22T20:55:24: refactor(nav): simplify routing logic
+2026-01-22T21:54:51: perf(ui): lazy load images
