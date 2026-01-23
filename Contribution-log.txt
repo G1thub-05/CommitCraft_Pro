@@ -9766,3 +9766,4 @@
 2026-01-22T20:55:24: refactor(nav): simplify routing logic
 2026-01-22T21:54:51: perf(ui): lazy load images
 2026-01-23T05:50:03: feat(notifications): add push notification support
+2026-01-23T07:15:02: refactor(db): extract repository layer
