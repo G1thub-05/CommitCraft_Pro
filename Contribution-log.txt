@@ -9783,3 +9783,4 @@
 2026-01-25T03:33:05: fix(deps): update vulnerable library version
 2026-01-25T03:56:26: fix(ui): fix overflow issue on mobile
 2026-01-25T04:12:31: fix(css): fix z-index conflict in header
+2026-01-25T04:34:08: refactor(css): migrate to CSS variables
