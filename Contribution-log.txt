@@ -9774,3 +9774,4 @@
 2026-01-24T14:06:30: refactor(auth): move auth logic to middleware
 2026-01-25T00:57:03: perf(ui): lazy load images
 2026-01-25T01:14:30: docs(config): document environment configuration
+2026-01-25T01:15:41: docs(setup): clarify local environment variables
