@@ -9785,3 +9785,4 @@
 2026-01-25T04:12:31: fix(css): fix z-index conflict in header
 2026-01-25T04:34:08: refactor(css): migrate to CSS variables
 2026-01-25T04:50:45: chore(deps-dev): update jest to latest
+2026-01-25T05:04:57: fix(i18n): fix broken string interpolation
