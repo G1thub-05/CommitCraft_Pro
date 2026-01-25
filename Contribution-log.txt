@@ -9791,3 +9791,4 @@
 2026-01-25T05:15:44: docs(readme): add project badges
 2026-01-25T06:22:16: refactor(auth): move auth logic to middleware
 2026-01-25T06:26:04: cleanup
+2026-01-25T06:48:50: refactor(db): extract repository layer
