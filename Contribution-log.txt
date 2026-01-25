@@ -9810,3 +9810,4 @@
 2026-01-25T16:11:08: feat(chat): implement real-time message delivery
 2026-01-25T17:18:27: final touch
 2026-01-25T17:26:03: perf(network): enable gzip compression
+2026-01-25T17:30:20: docs(readme): add project badges
