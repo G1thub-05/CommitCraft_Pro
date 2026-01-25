@@ -9822,3 +9822,4 @@
 2026-01-25T20:13:58: refactor(model): optimize data structures
 2026-01-25T20:18:03: fix(logs): suppress sensitive data in console
 2026-01-25T20:20:10: refactor(db): extract repository layer
+2026-01-25T20:41:31: perf(api): cache responses for public routes
