@@ -9795,3 +9795,4 @@
 2026-01-25T08:23:01: cleanup
 2026-01-25T08:49:47: refactor(api): standardize error response format
 2026-01-25T08:57:28: refactor(ui): split large component into smaller ones
+2026-01-25T09:49:21: refactor(service): improve dependency injection
