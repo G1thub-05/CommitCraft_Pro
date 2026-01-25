@@ -9825,3 +9825,4 @@
 2026-01-25T20:41:31: perf(api): cache responses for public routes
 2026-01-25T21:21:39: perf(ui): lazy load images
 2026-01-25T21:23:06: perf(ui): lazy load images
+2026-01-25T21:41:27: feat(profile): allow users to upload avatar
