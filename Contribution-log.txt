@@ -9798,3 +9798,4 @@
 2026-01-25T09:49:21: refactor(service): improve dependency injection
 2026-01-25T10:37:28: more stuff
 2026-01-25T12:36:22: feat(api): add support for OAuth2 login
+2026-01-25T12:42:13: docs(architecture): add component diagram
