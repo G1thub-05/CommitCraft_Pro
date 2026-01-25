@@ -9789,3 +9789,4 @@
 2026-01-25T05:11:12: polishing
 2026-01-25T05:13:32: docs(contrib): add contribution guidelines
 2026-01-25T05:15:44: docs(readme): add project badges
+2026-01-25T06:22:16: refactor(auth): move auth logic to middleware
