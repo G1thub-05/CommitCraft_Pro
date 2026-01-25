@@ -9814,3 +9814,4 @@
 2026-01-25T17:56:21: wip
 2026-01-25T18:06:30: just committing
 2026-01-25T18:36:56: refactor(db): extract repository layer
+2026-01-25T18:50:58: refactor(nav): simplify routing logic
