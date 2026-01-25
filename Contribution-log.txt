@@ -9816,3 +9816,4 @@
 2026-01-25T18:36:56: refactor(db): extract repository layer
 2026-01-25T18:50:58: refactor(nav): simplify routing logic
 2026-01-25T19:01:43: quick fix
+2026-01-25T19:28:29: refactor(nav): simplify routing logic
