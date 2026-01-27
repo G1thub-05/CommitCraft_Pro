@@ -9840,3 +9840,4 @@
 2026-01-27T05:05:25: feat(filter): add price range filter
 2026-01-27T06:58:50: feat(search): implement fuzzy search
 2026-01-27T07:36:07: typo
+2026-01-27T15:38:40: refactor(nav): simplify routing logic
