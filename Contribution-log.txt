@@ -9864,3 +9864,4 @@
 2026-02-09T03:08:17: fix(auth): resolve race condition in token refresh
 2026-02-09T03:49:35: chore(build): remove legacy scripts
 2026-02-09T03:51:58: chore(husky): add commit-msg linting
+2026-02-09T04:35:11: feat(filter): add price range filter
