@@ -9857,3 +9857,4 @@
 2026-02-09T00:40:02: feat(settings): add password strength meter
 2026-02-09T01:43:43: fix(deps): update vulnerable library version
 2026-02-09T01:46:25: chore(husky): add commit-msg linting
+2026-02-09T02:13:14: fix(validation): allow special chars in username
