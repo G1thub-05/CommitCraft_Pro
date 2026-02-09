@@ -9900,3 +9900,4 @@
 2026-02-09T20:21:16: docs(api): document user endpoints
 2026-02-09T21:12:52: refactor(db): extract repository layer
 2026-02-09T21:14:52: perf(deps): replace heavy library with lightweight
+2026-02-09T21:16:12: feat(profile): allow users to upload avatar
