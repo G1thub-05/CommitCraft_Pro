@@ -9904,3 +9904,4 @@
 2026-02-09T21:35:05: just committing
 2026-02-09T21:41:29: docs(readme): add setup instructions
 2026-02-09T21:43:26: fix(auth): resolve race condition in token refresh
+2026-02-09T22:06:46: refactor(code): replace hardcoded constants
