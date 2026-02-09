@@ -9867,3 +9867,4 @@
 2026-02-09T04:35:11: feat(filter): add price range filter
 2026-02-09T05:16:27: fix(api): correct calculation error in tax module
 2026-02-09T05:55:58: minor tweaks
+2026-02-09T06:45:08: perf(deps): replace heavy library with lightweight
