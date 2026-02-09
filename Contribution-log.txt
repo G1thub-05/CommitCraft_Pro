@@ -9891,3 +9891,4 @@
 2026-02-09T15:53:19: fix(i18n): fix broken string interpolation
 2026-02-09T16:27:25: perf(api): cache responses for public routes
 2026-02-09T16:27:33: chore(deps): bump dependencies
+2026-02-09T16:29:37: fix(i18n): fix broken string interpolation
