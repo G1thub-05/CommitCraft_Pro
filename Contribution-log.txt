@@ -9885,3 +9885,4 @@
 2026-02-09T12:18:55: just committing
 2026-02-09T12:56:26: refactor(code): replace hardcoded constants
 2026-02-09T13:04:29: docs(api): document user endpoints
+2026-02-09T13:18:57: fix(db): prevent duplicate user insertion
