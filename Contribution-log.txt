@@ -9889,3 +9889,4 @@
 2026-02-09T13:38:52: feat(auth): add user registration endpoint
 2026-02-09T15:14:25: docs(style): fix typos in README
 2026-02-09T15:53:19: fix(i18n): fix broken string interpolation
+2026-02-09T16:27:25: perf(api): cache responses for public routes
