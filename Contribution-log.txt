@@ -9887,3 +9887,4 @@
 2026-02-09T13:04:29: docs(api): document user endpoints
 2026-02-09T13:18:57: fix(db): prevent duplicate user insertion
 2026-02-09T13:38:52: feat(auth): add user registration endpoint
+2026-02-09T15:14:25: docs(style): fix typos in README
