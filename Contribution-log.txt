@@ -9895,3 +9895,4 @@
 2026-02-09T17:02:37: feat(email): integrate SendGrid
 2026-02-09T17:37:31: fix(forms): fix submit button disabled state
 2026-02-09T17:51:18: just committing
+2026-02-09T19:12:46: feat(export): add CSV export for reports
