@@ -9880,3 +9880,4 @@
 2026-02-09T11:24:07: refactor(nav): simplify routing logic
 2026-02-09T11:26:27: chore(git): update .gitignore
 2026-02-09T11:31:07: feat(search): implement fuzzy search
+2026-02-09T11:45:15: chore(build): remove legacy scripts
