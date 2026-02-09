@@ -9879,3 +9879,4 @@
 2026-02-09T10:54:19: perf(bundle): enable tree-shaking
 2026-02-09T11:24:07: refactor(nav): simplify routing logic
 2026-02-09T11:26:27: chore(git): update .gitignore
+2026-02-09T11:31:07: feat(search): implement fuzzy search
