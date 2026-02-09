@@ -9897,3 +9897,4 @@
 2026-02-09T17:51:18: just committing
 2026-02-09T19:12:46: feat(export): add CSV export for reports
 2026-02-09T19:53:48: chore(deps-dev): update jest to latest
+2026-02-09T20:21:16: docs(api): document user endpoints
