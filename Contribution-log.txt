@@ -9912,3 +9912,4 @@
 2026-02-10T02:14:32: chore(build): remove legacy scripts
 2026-02-10T15:21:02: perf(query): reduce database fetch operations
 2026-02-10T21:42:40: feat(api): add support for OAuth2 login
+2026-02-11T00:28:20: fix(forms): fix submit button disabled state
