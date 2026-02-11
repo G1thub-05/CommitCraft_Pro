@@ -9919,3 +9919,4 @@
 2026-02-11T10:54:21: perf(render): memoize expensive components
 2026-02-11T11:21:48: docs(api): document user endpoints
 2026-02-11T11:41:59: feat(filter): add price range filter
+2026-02-11T11:49:53: docs(contrib): add contribution guidelines
