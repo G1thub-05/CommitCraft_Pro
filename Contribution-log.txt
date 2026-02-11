@@ -9916,3 +9916,4 @@
 2026-02-11T06:40:36: chore(assets): remove unused icons
 2026-02-11T10:12:26: feat(filter): add price range filter
 2026-02-11T10:30:49: quick fix
+2026-02-11T10:54:21: perf(render): memoize expensive components
