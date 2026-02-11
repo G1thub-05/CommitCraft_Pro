@@ -9920,3 +9920,4 @@
 2026-02-11T11:21:48: docs(api): document user endpoints
 2026-02-11T11:41:59: feat(filter): add price range filter
 2026-02-11T11:49:53: docs(contrib): add contribution guidelines
+2026-02-11T13:02:26: feat(api): add pagination to product list
