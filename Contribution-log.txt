@@ -9921,3 +9921,4 @@
 2026-02-11T11:41:59: feat(filter): add price range filter
 2026-02-11T11:49:53: docs(contrib): add contribution guidelines
 2026-02-11T13:02:26: feat(api): add pagination to product list
+2026-02-11T13:47:34: refactor(ui): split large component into smaller ones
