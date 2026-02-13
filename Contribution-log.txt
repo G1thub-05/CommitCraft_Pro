@@ -9951,3 +9951,4 @@
 2026-02-13T18:06:24: fix(ui): fix overflow issue on mobile
 2026-02-13T20:00:46: docs(api): document user endpoints
 2026-02-13T20:54:40: fix(db): prevent duplicate user insertion
+2026-02-14T04:16:44: perf(bundle): enable tree-shaking
