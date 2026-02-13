@@ -9944,3 +9944,4 @@
 2026-02-13T05:24:42: perf(api): cache responses for public routes
 2026-02-13T05:53:36: feat(api): add support for OAuth2 login
 2026-02-13T06:28:41: refactor(nav): simplify routing logic
+2026-02-13T09:06:00: refactor(ui): split large component into smaller ones
