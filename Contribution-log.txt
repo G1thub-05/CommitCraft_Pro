@@ -9960,3 +9960,4 @@
 2026-02-16T03:17:44: refactor(auth): move auth logic to middleware
 2026-02-16T09:18:20: final touch
 2026-02-16T14:05:50: fix(logs): suppress sensitive data in console
+2026-02-16T14:42:11: refactor(api): standardize error response format
