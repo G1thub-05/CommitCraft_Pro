@@ -9966,3 +9966,4 @@
 2026-02-17T00:05:34: refactor(utils): remove unused helper functions
 2026-02-17T00:10:04: fix(search): handle empty queries gracefully
 2026-02-17T00:10:33: feat(ui): implement dark mode toggle
+2026-02-17T00:11:49: fix(api): fix incorrect status code on 404
