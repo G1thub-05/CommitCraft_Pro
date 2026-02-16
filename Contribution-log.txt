@@ -9977,3 +9977,4 @@
 2026-02-17T03:13:51: just committing
 2026-02-17T03:22:11: refactor(utils): remove unused helper functions
 2026-02-17T03:55:10: minor tweaks
+2026-02-17T04:50:17: docs(changelog): add release notes for v1.2.0
