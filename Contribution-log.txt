@@ -9979,3 +9979,4 @@
 2026-02-17T03:55:10: minor tweaks
 2026-02-17T04:50:17: docs(changelog): add release notes for v1.2.0
 2026-02-17T05:21:34: chore(deps): bump dependencies
+2026-02-17T06:02:44: fix(api): fix incorrect status code on 404
