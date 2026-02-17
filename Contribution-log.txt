@@ -10003,3 +10003,4 @@
 2026-02-17T20:51:53: refactor(ui): split large component into smaller ones
 2026-02-17T21:46:26: more stuff
 2026-02-17T22:43:46: wip
+2026-02-17T23:14:30: docs(architecture): add component diagram
