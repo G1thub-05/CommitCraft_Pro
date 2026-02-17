@@ -9997,3 +9997,4 @@
 2026-02-17T16:26:42: perf(assets): compress static images
 2026-02-17T17:32:31: chore(docker): update base image
 2026-02-17T18:16:16: fix(forms): fix submit button disabled state
+2026-02-17T18:26:41: chore(deps): bump dependencies
