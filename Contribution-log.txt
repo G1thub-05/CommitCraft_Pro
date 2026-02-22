@@ -10036,3 +10036,4 @@
 2026-02-22T08:32:43: final touch
 2026-02-22T08:49:05: docs(contrib): add contribution guidelines
 2026-02-22T09:45:05: perf(bundle): enable tree-shaking
+2026-02-22T11:36:19: feat(profile): allow users to upload avatar
