@@ -10044,3 +10044,4 @@
 2026-02-22T14:20:01: minor tweaks
 2026-02-22T15:20:15: feat(cart): add 'save for later' functionality
 2026-02-22T15:24:45: chore(ci): update build pipeline configuration
+2026-02-22T15:26:46: feat(email): integrate SendGrid
