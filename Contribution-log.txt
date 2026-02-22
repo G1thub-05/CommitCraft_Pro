@@ -10057,3 +10057,4 @@
 2026-02-22T23:53:44: docs(style): fix typos in README
 2026-02-23T00:18:38: refactor(code): replace hardcoded constants
 2026-02-23T01:35:02: docs(architecture): add component diagram
+2026-02-23T01:36:38: docs(setup): clarify local environment variables
