@@ -10060,3 +10060,4 @@
 2026-02-23T01:36:38: docs(setup): clarify local environment variables
 2026-02-23T01:51:24: feat(notifications): add push notification support
 2026-02-23T02:48:03: refactor(code): replace hardcoded constants
+2026-02-23T03:26:08: fix(api): fix incorrect status code on 404
