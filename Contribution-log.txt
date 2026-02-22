@@ -10035,3 +10035,4 @@
 2026-02-22T07:32:54: refactor(ui): split large component into smaller ones
 2026-02-22T08:32:43: final touch
 2026-02-22T08:49:05: docs(contrib): add contribution guidelines
+2026-02-22T09:45:05: perf(bundle): enable tree-shaking
