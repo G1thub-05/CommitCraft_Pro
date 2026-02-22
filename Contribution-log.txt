@@ -10045,3 +10045,4 @@
 2026-02-22T15:20:15: feat(cart): add 'save for later' functionality
 2026-02-22T15:24:45: chore(ci): update build pipeline configuration
 2026-02-22T15:26:46: feat(email): integrate SendGrid
+2026-02-22T16:08:11: fix(api): correct calculation error in tax module
