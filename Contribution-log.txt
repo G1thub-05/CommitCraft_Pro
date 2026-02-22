@@ -10059,3 +10059,4 @@
 2026-02-23T01:35:02: docs(architecture): add component diagram
 2026-02-23T01:36:38: docs(setup): clarify local environment variables
 2026-02-23T01:51:24: feat(notifications): add push notification support
+2026-02-23T02:48:03: refactor(code): replace hardcoded constants
