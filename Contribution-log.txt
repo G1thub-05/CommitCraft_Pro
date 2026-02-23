@@ -10090,3 +10090,4 @@
 2026-02-23T14:54:52: refactor(code): replace hardcoded constants
 2026-02-23T16:09:44: feat(auth): add user registration endpoint
 2026-02-23T16:15:57: chore(husky): add commit-msg linting
+2026-02-23T16:26:14: refactor(api): standardize error response format
