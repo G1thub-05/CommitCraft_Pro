@@ -10100,3 +10100,4 @@
 2026-02-23T19:19:03: perf(network): enable gzip compression
 2026-02-23T19:31:56: feat(api): add support for OAuth2 login
 2026-02-23T19:54:18: refactor(api): standardize error response format
+2026-02-23T20:07:23: docs(readme): add project badges
