@@ -10098,3 +10098,4 @@
 2026-02-23T17:56:48: fix(db): prevent duplicate user insertion
 2026-02-23T18:30:52: perf(network): enable gzip compression
 2026-02-23T19:19:03: perf(network): enable gzip compression
+2026-02-23T19:31:56: feat(api): add support for OAuth2 login
