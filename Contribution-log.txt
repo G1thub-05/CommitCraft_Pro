@@ -10078,3 +10078,4 @@
 2026-02-23T09:27:39: perf(bundle): enable tree-shaking
 2026-02-23T10:04:28: feat(email): integrate SendGrid
 2026-02-23T11:41:45: cleanup
+2026-02-23T12:10:26: perf(ui): lazy load images
