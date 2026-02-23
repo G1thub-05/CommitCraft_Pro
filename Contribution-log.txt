@@ -10089,3 +10089,4 @@
 2026-02-23T14:52:32: chore(deps): bump dependencies
 2026-02-23T14:54:52: refactor(code): replace hardcoded constants
 2026-02-23T16:09:44: feat(auth): add user registration endpoint
+2026-02-23T16:15:57: chore(husky): add commit-msg linting
