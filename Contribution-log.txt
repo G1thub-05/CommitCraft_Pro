@@ -10092,3 +10092,4 @@
 2026-02-23T16:15:57: chore(husky): add commit-msg linting
 2026-02-23T16:26:14: refactor(api): standardize error response format
 2026-02-23T16:56:42: fix(search): handle empty queries gracefully
+2026-02-23T17:03:18: refactor(utils): remove unused helper functions
