@@ -10120,3 +10120,4 @@
 2026-02-26T07:45:18: perf(network): enable gzip compression
 2026-02-26T08:01:18: typo
 2026-02-26T09:11:07: refactor(utils): remove unused helper functions
+2026-02-26T10:00:34: refactor(api): standardize error response format
