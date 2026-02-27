@@ -10132,3 +10132,4 @@
 2026-02-27T08:28:30: refactor(ui): split large component into smaller ones
 2026-02-27T08:34:20: docs(architecture): add component diagram
 2026-02-27T09:45:58: refactor(ui): split large component into smaller ones
+2026-02-27T10:18:58: feat(filter): add price range filter
