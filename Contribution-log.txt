@@ -10135,3 +10135,4 @@
 2026-02-27T10:18:58: feat(filter): add price range filter
 2026-02-27T11:25:39: fix(cart): resolve state mismatch
 2026-02-27T12:38:00: final touch
+2026-02-27T14:28:12: chore(assets): remove unused icons
