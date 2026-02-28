@@ -10142,3 +10142,4 @@
 2026-02-27T21:43:52: perf(network): enable gzip compression
 2026-02-28T01:23:26: docs(readme): add setup instructions
 2026-02-28T09:02:29: ez patch
+2026-02-28T13:06:23: fix(api): fix incorrect status code on 404
