@@ -10145,3 +10145,4 @@
 2026-02-28T13:06:23: fix(api): fix incorrect status code on 404
 2026-02-28T16:57:04: typo
 2026-02-28T18:20:20: refactor(utils): remove unused helper functions
+2026-03-01T05:12:13: fix(perf): resolve memory leak in data stream
