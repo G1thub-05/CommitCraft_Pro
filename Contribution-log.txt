@@ -10144,3 +10144,4 @@
 2026-02-28T09:02:29: ez patch
 2026-02-28T13:06:23: fix(api): fix incorrect status code on 404
 2026-02-28T16:57:04: typo
+2026-02-28T18:20:20: refactor(utils): remove unused helper functions
