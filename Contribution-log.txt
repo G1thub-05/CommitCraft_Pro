@@ -10153,3 +10153,4 @@
 2026-03-01T10:40:58: feat(api): add support for OAuth2 login
 2026-03-01T11:15:39: docs(setup): clarify local environment variables
 2026-03-01T11:37:45: ez patch
+2026-03-01T16:15:51: refactor(model): optimize data structures
