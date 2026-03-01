@@ -10150,3 +10150,4 @@
 2026-03-01T07:47:49: minor tweaks
 2026-03-01T10:06:40: refactor(auth): move auth logic to middleware
 2026-03-01T10:11:14: bug hunting
+2026-03-01T10:40:58: feat(api): add support for OAuth2 login
