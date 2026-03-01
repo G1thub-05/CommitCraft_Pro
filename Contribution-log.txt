@@ -10160,3 +10160,4 @@
 2026-03-01T23:13:33: bug hunting
 2026-03-01T23:46:14: refactor(model): optimize data structures
 2026-03-01T23:51:47: perf(network): enable gzip compression
+2026-03-02T00:12:45: docs(changelog): add release notes for v1.2.0
