@@ -10162,3 +10162,4 @@
 2026-03-01T23:51:47: perf(network): enable gzip compression
 2026-03-02T00:12:45: docs(changelog): add release notes for v1.2.0
 2026-03-02T00:12:56: refactor(service): improve dependency injection
+2026-03-02T06:22:03: fix(validation): allow special chars in username
