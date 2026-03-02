@@ -10166,3 +10166,4 @@
 2026-03-02T07:29:18: oops
 2026-03-02T09:34:39: feat(map): integrate Google Maps API
 2026-03-02T15:16:08: quick fix
+2026-03-02T16:43:20: chore(build): remove legacy scripts
