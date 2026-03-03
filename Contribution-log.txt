@@ -10193,3 +10193,4 @@
 2026-03-03T09:08:08: ez patch
 2026-03-03T09:09:39: feat(notifications): add push notification support
 2026-03-03T09:22:51: chore(husky): add commit-msg linting
+2026-03-03T09:36:22: docs(changelog): add release notes for v1.2.0
