@@ -10196,3 +10196,4 @@
 2026-03-03T09:36:22: docs(changelog): add release notes for v1.2.0
 2026-03-03T09:46:35: feat(profile): allow users to upload avatar
 2026-03-03T10:13:55: ez patch
+2026-03-03T11:06:45: docs(architecture): add component diagram
