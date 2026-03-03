@@ -10203,3 +10203,4 @@
 2026-03-03T13:44:49: feat(dashboard): add activity summary widget
 2026-03-03T14:10:21: updates
 2026-03-03T15:12:40: final touch
+2026-03-03T15:36:45: chore(build): remove legacy scripts
