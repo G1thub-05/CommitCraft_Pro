@@ -10236,3 +10236,4 @@
 2026-03-04T12:27:48: refactor(nav): simplify routing logic
 2026-03-04T12:45:41: just committing
 2026-03-04T13:05:34: minor tweaks
+2026-03-04T13:37:18: docs(style): fix typos in README
