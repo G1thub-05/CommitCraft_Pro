@@ -10262,3 +10262,4 @@
 2026-03-05T17:10:46: docs(contrib): add contribution guidelines
 2026-03-05T17:53:02: fix(api): correct calculation error in tax module
 2026-03-05T18:57:41: fix(validation): allow special chars in username
+2026-03-05T20:29:18: perf(ui): lazy load images
