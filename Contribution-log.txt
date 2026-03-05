@@ -10256,3 +10256,4 @@
 2026-03-05T04:21:46: bug hunting
 2026-03-05T04:45:22: feat(filter): add price range filter
 2026-03-05T10:10:17: polishing
+2026-03-05T11:57:19: docs(changelog): add release notes for v1.2.0
