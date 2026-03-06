@@ -10281,3 +10281,4 @@
 2026-03-06T11:49:55: refactor(auth): move auth logic to middleware
 2026-03-06T13:06:08: wip
 2026-03-06T14:23:04: refactor(auth): move auth logic to middleware
+2026-03-06T14:45:59: fix(perf): resolve memory leak in data stream
