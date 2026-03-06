@@ -10296,3 +10296,4 @@
 2026-03-06T22:16:48: fix(ui): fix overflow issue on mobile
 2026-03-06T22:17:48: chore(git): update .gitignore
 2026-03-06T22:38:25: refactor(service): improve dependency injection
+2026-03-06T23:17:52: fix(forms): fix submit button disabled state
