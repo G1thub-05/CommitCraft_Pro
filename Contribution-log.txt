@@ -10280,3 +10280,4 @@
 2026-03-06T09:53:02: feat(notifications): add push notification support
 2026-03-06T11:49:55: refactor(auth): move auth logic to middleware
 2026-03-06T13:06:08: wip
+2026-03-06T14:23:04: refactor(auth): move auth logic to middleware
