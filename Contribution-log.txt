@@ -10301,3 +10301,4 @@
 2026-03-07T11:11:41: fix(api): fix incorrect status code on 404
 2026-03-07T12:49:33: fix(route): fix redirect loop after login
 2026-03-07T15:06:18: typo
+2026-03-07T19:57:01: docs(readme): add project badges
