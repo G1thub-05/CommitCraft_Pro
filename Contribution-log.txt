@@ -10313,3 +10313,4 @@
 2026-03-09T10:18:36: perf(ui): lazy load images
 2026-03-09T11:11:31: perf(network): enable gzip compression
 2026-03-09T12:54:20: fix(css): fix z-index conflict in header
+2026-03-09T13:48:41: refactor(service): improve dependency injection
