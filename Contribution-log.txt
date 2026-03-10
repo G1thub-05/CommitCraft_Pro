@@ -10328,3 +10328,4 @@
 2026-03-10T13:12:44: minor tweaks
 2026-03-10T14:04:37: chore(ci): update build pipeline configuration
 2026-03-10T15:57:33: feat(notifications): add push notification support
+2026-03-10T19:35:04: refactor(utils): remove unused helper functions
