@@ -10323,3 +10323,4 @@
 2026-03-10T03:18:54: fix(i18n): fix broken string interpolation
 2026-03-10T06:12:44: refactor(ui): split large component into smaller ones
 2026-03-10T06:37:37: feat(profile): allow users to upload avatar
+2026-03-10T08:10:37: refactor(db): extract repository layer
