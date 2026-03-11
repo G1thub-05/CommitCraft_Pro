@@ -10346,3 +10346,4 @@
 2026-03-11T06:36:33: cleanup
 2026-03-11T07:02:57: refactor(css): migrate to CSS variables
 2026-03-11T07:04:54: refactor(nav): simplify routing logic
+2026-03-11T07:25:24: docs(setup): clarify local environment variables
