@@ -10354,3 +10354,4 @@
 2026-03-11T10:05:06: docs(readme): add project badges
 2026-03-11T10:12:37: feat(settings): add password strength meter
 2026-03-11T10:42:19: fix(css): fix z-index conflict in header
+2026-03-11T10:50:28: feat(profile): allow users to upload avatar
