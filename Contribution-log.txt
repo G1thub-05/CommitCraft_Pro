@@ -10377,3 +10377,4 @@
 2026-03-11T18:33:04: fix(auth): resolve race condition in token refresh
 2026-03-11T18:35:58: perf(api): cache responses for public routes
 2026-03-11T19:14:23: perf(ui): lazy load images
+2026-03-11T19:19:00: perf(assets): compress static images
