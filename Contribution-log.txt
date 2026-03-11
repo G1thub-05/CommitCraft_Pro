@@ -10349,3 +10349,4 @@
 2026-03-11T07:25:24: docs(setup): clarify local environment variables
 2026-03-11T07:37:59: fix(route): fix redirect loop after login
 2026-03-11T07:59:30: feat(email): integrate SendGrid
+2026-03-11T09:28:45: feat(settings): add password strength meter
