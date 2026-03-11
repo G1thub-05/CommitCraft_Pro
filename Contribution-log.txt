@@ -10363,3 +10363,4 @@
 2026-03-11T12:41:29: fix(api): correct calculation error in tax module
 2026-03-11T13:07:00: polishing
 2026-03-11T13:55:15: fix(api): correct calculation error in tax module
+2026-03-11T14:30:32: perf(network): enable gzip compression
