@@ -10374,3 +10374,4 @@
 2026-03-11T17:58:28: fix(logs): suppress sensitive data in console
 2026-03-11T18:22:17: perf(ui): lazy load images
 2026-03-11T18:27:42: fix(i18n): fix broken string interpolation
+2026-03-11T18:33:04: fix(auth): resolve race condition in token refresh
