@@ -10390,3 +10390,4 @@
 2026-03-11T23:42:50: refactor(service): improve dependency injection
 2026-03-12T00:20:16: refactor(utils): remove unused helper functions
 2026-03-12T00:29:33: ez patch
+2026-03-12T00:46:41: feat(filter): add price range filter
