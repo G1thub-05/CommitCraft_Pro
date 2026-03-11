@@ -10379,3 +10379,4 @@
 2026-03-11T19:14:23: perf(ui): lazy load images
 2026-03-11T19:19:00: perf(assets): compress static images
 2026-03-11T19:27:09: chore(husky): add commit-msg linting
+2026-03-11T20:10:27: minor tweaks
