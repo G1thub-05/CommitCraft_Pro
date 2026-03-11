@@ -10387,3 +10387,4 @@
 2026-03-11T22:34:52: polishing
 2026-03-11T22:57:08: chore(husky): add commit-msg linting
 2026-03-11T23:24:17: refactor(db): extract repository layer
+2026-03-11T23:42:50: refactor(service): improve dependency injection
