@@ -10369,3 +10369,4 @@
 2026-03-11T16:12:34: refactor(nav): simplify routing logic
 2026-03-11T16:15:25: polishing
 2026-03-11T16:52:12: refactor(model): optimize data structures
+2026-03-11T17:00:34: refactor(utils): remove unused helper functions
