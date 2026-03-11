@@ -10344,3 +10344,4 @@
 2026-03-11T05:23:14: wip
 2026-03-11T06:13:48: feat(export): add CSV export for reports
 2026-03-11T06:36:33: cleanup
+2026-03-11T07:02:57: refactor(css): migrate to CSS variables
