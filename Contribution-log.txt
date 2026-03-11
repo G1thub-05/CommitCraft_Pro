@@ -10385,3 +10385,4 @@
 2026-03-11T20:42:48: minor tweaks
 2026-03-11T21:23:16: fix(auth): resolve race condition in token refresh
 2026-03-11T22:34:52: polishing
+2026-03-11T22:57:08: chore(husky): add commit-msg linting
