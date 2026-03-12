@@ -10416,3 +10416,4 @@
 2026-03-12T15:52:54: fix(css): fix z-index conflict in header
 2026-03-12T15:56:58: polishing
 2026-03-12T17:10:56: feat(api): add pagination to product list
+2026-03-12T18:52:12: fix(api): correct calculation error in tax module
