@@ -10402,3 +10402,4 @@
 2026-03-12T03:45:31: chore(build): remove legacy scripts
 2026-03-12T05:12:18: final touch
 2026-03-12T07:56:49: fix(cart): resolve state mismatch
+2026-03-12T10:44:18: fix(perf): resolve memory leak in data stream
