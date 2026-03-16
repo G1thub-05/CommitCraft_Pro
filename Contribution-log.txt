@@ -10455,3 +10455,4 @@
 2026-03-16T18:53:18: bug hunting
 2026-03-16T21:26:10: chore(deps): bump dependencies
 2026-03-17T00:20:10: feat(export): add CSV export for reports
+2026-03-17T00:26:15: fix(ui): fix overflow issue on mobile
