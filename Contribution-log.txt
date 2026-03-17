@@ -10490,3 +10490,4 @@
 2026-03-17T19:19:47: perf(query): reduce database fetch operations
 2026-03-17T19:36:18: refactor(nav): simplify routing logic
 2026-03-17T20:01:47: refactor(ui): split large component into smaller ones
+2026-03-17T20:05:33: feat(cart): add 'save for later' functionality
