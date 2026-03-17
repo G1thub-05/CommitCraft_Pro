@@ -10473,3 +10473,4 @@
 2026-03-17T11:08:36: final touch
 2026-03-17T11:10:02: refactor(model): optimize data structures
 2026-03-17T11:47:15: just committing
+2026-03-17T11:53:12: refactor(api): standardize error response format
