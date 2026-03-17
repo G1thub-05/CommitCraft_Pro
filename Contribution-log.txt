@@ -10492,3 +10492,4 @@
 2026-03-17T20:01:47: refactor(ui): split large component into smaller ones
 2026-03-17T20:05:33: feat(cart): add 'save for later' functionality
 2026-03-17T20:39:08: refactor(utils): remove unused helper functions
+2026-03-17T20:57:26: docs(setup): clarify local environment variables
