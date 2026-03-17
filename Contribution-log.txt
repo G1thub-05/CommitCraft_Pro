@@ -10486,3 +10486,4 @@
 2026-03-17T16:52:54: fix(i18n): fix broken string interpolation
 2026-03-17T17:25:51: typo
 2026-03-17T17:37:09: perf(api): cache responses for public routes
+2026-03-17T18:46:57: refactor(nav): simplify routing logic
