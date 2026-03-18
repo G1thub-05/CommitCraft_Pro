@@ -10502,3 +10502,4 @@
 2026-03-18T09:11:54: updates
 2026-03-18T13:27:28: fix(logs): suppress sensitive data in console
 2026-03-18T15:44:20: fix(ui): fix overflow issue on mobile
+2026-03-18T17:18:24: refactor(auth): move auth logic to middleware
