@@ -10511,3 +10511,4 @@
 2026-03-19T04:07:36: feat(cart): add 'save for later' functionality
 2026-03-19T05:07:52: refactor(ui): split large component into smaller ones
 2026-03-19T10:27:30: chore(assets): remove unused icons
+2026-03-19T11:17:46: fix(search): handle empty queries gracefully
