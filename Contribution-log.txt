@@ -10519,3 +10519,4 @@
 2026-03-19T22:59:55: fix(api): fix incorrect status code on 404
 2026-03-20T00:36:36: feat(api): add pagination to product list
 2026-03-20T01:59:06: perf(network): enable gzip compression
+2026-03-20T03:07:24: chore(assets): remove unused icons
