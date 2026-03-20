@@ -10524,3 +10524,4 @@
 2026-03-20T05:34:20: feat(notifications): add push notification support
 2026-03-20T08:03:41: minor tweaks
 2026-03-20T08:40:59: fix(validation): allow special chars in username
+2026-03-20T09:20:29: fix(deps): update vulnerable library version
