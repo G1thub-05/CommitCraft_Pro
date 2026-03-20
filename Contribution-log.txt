@@ -10533,3 +10533,4 @@
 2026-03-20T23:54:10: chore(docker): update base image
 2026-03-21T01:28:05: feat(auth): add user registration endpoint
 2026-03-21T02:27:58: chore(config): update tailwind.config.js
+2026-03-21T02:52:02: refactor(css): migrate to CSS variables
