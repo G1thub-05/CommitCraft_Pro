@@ -10544,3 +10544,4 @@
 2026-03-21T21:51:27: refactor(service): improve dependency injection
 2026-03-21T22:10:27: quick fix
 2026-03-21T22:24:45: perf(assets): compress static images
+2026-03-21T23:48:34: perf(ui): lazy load images
