@@ -10540,3 +10540,4 @@
 2026-03-21T10:09:09: feat(chat): implement real-time message delivery
 2026-03-21T12:27:34: feat(profile): allow users to upload avatar
 2026-03-21T16:06:04: perf(code): optimize loops
+2026-03-21T17:59:52: perf(db): add index to email column
