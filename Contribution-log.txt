@@ -10561,3 +10561,4 @@
 2026-03-23T23:10:19: refactor(api): standardize error response format
 2026-03-23T23:55:31: feat(auth): add user registration endpoint
 2026-03-24T02:14:25: refactor(code): replace hardcoded constants
+2026-03-24T05:34:40: docs(config): document environment configuration
