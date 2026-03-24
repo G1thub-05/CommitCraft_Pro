@@ -10566,3 +10566,4 @@
 2026-03-24T10:45:26: fix(validation): allow special chars in username
 2026-03-24T11:39:09: refactor(auth): move auth logic to middleware
 2026-03-24T14:32:29: fix(db): prevent duplicate user insertion
+2026-03-24T15:31:42: fix(forms): fix submit button disabled state
