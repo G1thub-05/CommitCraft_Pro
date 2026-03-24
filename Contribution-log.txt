@@ -10571,3 +10571,4 @@
 2026-03-24T19:11:26: bug hunting
 2026-03-25T00:40:37: minor tweaks
 2026-03-25T01:07:18: feat(cart): add 'save for later' functionality
+2026-03-25T02:17:29: perf(network): enable gzip compression
