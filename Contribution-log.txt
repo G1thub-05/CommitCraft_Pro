@@ -10603,3 +10603,4 @@
 2026-03-25T17:06:05: chore(husky): add commit-msg linting
 2026-03-25T17:42:22: minor tweaks
 2026-03-25T18:12:31: minor tweaks
+2026-03-25T19:48:02: docs(readme): add setup instructions
