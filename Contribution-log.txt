@@ -10601,3 +10601,4 @@
 2026-03-25T16:35:10: refactor(ui): split large component into smaller ones
 2026-03-25T16:47:35: oops
 2026-03-25T17:06:05: chore(husky): add commit-msg linting
+2026-03-25T17:42:22: minor tweaks
