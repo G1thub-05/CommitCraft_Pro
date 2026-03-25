@@ -10594,3 +10594,4 @@
 2026-03-25T13:43:14: docs(style): fix typos in README
 2026-03-25T13:59:04: refactor(nav): simplify routing logic
 2026-03-25T15:41:28: oops
+2026-03-25T15:41:41: refactor(code): replace hardcoded constants
