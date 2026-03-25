@@ -10595,3 +10595,4 @@
 2026-03-25T13:59:04: refactor(nav): simplify routing logic
 2026-03-25T15:41:28: oops
 2026-03-25T15:41:41: refactor(code): replace hardcoded constants
+2026-03-25T16:27:55: refactor(ui): split large component into smaller ones
