@@ -10597,3 +10597,4 @@
 2026-03-25T15:41:41: refactor(code): replace hardcoded constants
 2026-03-25T16:27:55: refactor(ui): split large component into smaller ones
 2026-03-25T16:32:39: cleanup
+2026-03-25T16:34:41: fix(logs): suppress sensitive data in console
