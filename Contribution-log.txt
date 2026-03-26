@@ -10613,3 +10613,4 @@
 2026-03-26T08:36:17: feat(export): add CSV export for reports
 2026-03-27T00:03:42: feat(dashboard): add activity summary widget
 2026-03-27T01:12:55: docs(readme): add project badges
+2026-03-27T01:46:20: perf(deps): replace heavy library with lightweight
