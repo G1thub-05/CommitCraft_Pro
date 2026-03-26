@@ -10612,3 +10612,4 @@
 2026-03-26T06:02:23: docs(architecture): add component diagram
 2026-03-26T08:36:17: feat(export): add CSV export for reports
 2026-03-27T00:03:42: feat(dashboard): add activity summary widget
+2026-03-27T01:12:55: docs(readme): add project badges
