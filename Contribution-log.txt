@@ -10622,3 +10622,4 @@
 2026-03-27T03:22:45: feat(chat): implement real-time message delivery
 2026-03-27T04:29:34: docs(config): document environment configuration
 2026-03-27T04:59:33: fix(route): fix redirect loop after login
+2026-03-27T05:18:32: chore(husky): add commit-msg linting
