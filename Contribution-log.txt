@@ -10610,3 +10610,4 @@
 2026-03-25T21:25:38: chore(build): remove legacy scripts
 2026-03-25T23:25:08: final touch
 2026-03-26T06:02:23: docs(architecture): add component diagram
+2026-03-26T08:36:17: feat(export): add CSV export for reports
