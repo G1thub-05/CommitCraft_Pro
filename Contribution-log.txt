@@ -10648,3 +10648,4 @@
 2026-03-27T18:12:06: perf(query): reduce database fetch operations
 2026-03-27T18:45:51: refactor(db): extract repository layer
 2026-03-27T19:00:09: polishing
+2026-03-27T19:45:51: refactor(code): replace hardcoded constants
