@@ -10634,3 +10634,4 @@
 2026-03-27T12:21:37: refactor(utils): remove unused helper functions
 2026-03-27T12:21:41: minor tweaks
 2026-03-27T12:24:13: perf(query): reduce database fetch operations
+2026-03-27T12:45:25: docs(contrib): add contribution guidelines
