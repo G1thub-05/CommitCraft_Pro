@@ -10671,3 +10671,4 @@
 2026-03-28T04:37:38: chore(assets): remove unused icons
 2026-03-28T04:56:11: refactor(model): optimize data structures
 2026-03-28T05:00:54: feat(export): add CSV export for reports
+2026-03-28T05:08:16: perf(bundle): enable tree-shaking
