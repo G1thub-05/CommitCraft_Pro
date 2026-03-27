@@ -10638,3 +10638,4 @@
 2026-03-27T13:26:34: feat(export): add CSV export for reports
 2026-03-27T14:16:16: chore(build): remove legacy scripts
 2026-03-27T14:58:43: ez patch
+2026-03-27T15:17:20: fix(api): fix incorrect status code on 404
