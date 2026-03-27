@@ -10644,3 +10644,4 @@
 2026-03-27T17:01:10: feat(auth): add user registration endpoint
 2026-03-27T17:42:26: refactor(css): migrate to CSS variables
 2026-03-27T17:42:37: chore(deps): bump dependencies
+2026-03-27T17:51:01: feat(auth): add user registration endpoint
