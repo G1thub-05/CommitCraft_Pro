@@ -10629,3 +10629,4 @@
 2026-03-27T07:48:51: final touch
 2026-03-27T10:20:14: feat(auth): add user registration endpoint
 2026-03-27T10:57:11: polishing
+2026-03-27T12:01:26: fix(db): prevent duplicate user insertion
