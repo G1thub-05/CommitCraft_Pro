@@ -10649,3 +10649,4 @@
 2026-03-27T18:45:51: refactor(db): extract repository layer
 2026-03-27T19:00:09: polishing
 2026-03-27T19:45:51: refactor(code): replace hardcoded constants
+2026-03-27T20:07:44: fix(validation): allow special chars in username
