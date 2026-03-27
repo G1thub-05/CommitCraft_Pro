@@ -10667,3 +10667,4 @@
 2026-03-28T02:28:56: polishing
 2026-03-28T03:21:28: minor tweaks
 2026-03-28T03:24:57: feat(cart): add 'save for later' functionality
+2026-03-28T03:47:15: docs(architecture): add component diagram
