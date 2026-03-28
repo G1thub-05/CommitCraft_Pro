@@ -10716,3 +10716,4 @@
 2026-03-28T22:00:17: quick fix
 2026-03-28T22:07:18: refactor(ui): split large component into smaller ones
 2026-03-28T22:23:34: perf(network): enable gzip compression
+2026-03-28T23:23:16: feat(export): add CSV export for reports
