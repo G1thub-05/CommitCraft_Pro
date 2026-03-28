@@ -10688,3 +10688,4 @@
 2026-03-28T11:35:22: perf(render): memoize expensive components
 2026-03-28T11:37:32: typo
 2026-03-28T12:39:38: fix(validation): allow special chars in username
+2026-03-28T13:41:37: refactor(api): standardize error response format
