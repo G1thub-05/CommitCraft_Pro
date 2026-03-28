@@ -10691,3 +10691,4 @@
 2026-03-28T13:41:37: refactor(api): standardize error response format
 2026-03-28T13:52:11: bug hunting
 2026-03-28T13:55:42: refactor(db): extract repository layer
+2026-03-28T14:07:51: perf(bundle): enable tree-shaking
