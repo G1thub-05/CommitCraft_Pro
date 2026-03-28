@@ -10707,3 +10707,4 @@
 2026-03-28T18:08:43: ez patch
 2026-03-28T18:13:59: docs(license): update copyright year
 2026-03-28T18:59:36: feat(profile): allow users to upload avatar
+2026-03-28T19:58:21: perf(db): add index to email column
