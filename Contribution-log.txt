@@ -10673,3 +10673,4 @@
 2026-03-28T05:00:54: feat(export): add CSV export for reports
 2026-03-28T05:08:16: perf(bundle): enable tree-shaking
 2026-03-28T05:16:01: feat(cart): add 'save for later' functionality
+2026-03-28T06:15:52: chore(husky): add commit-msg linting
