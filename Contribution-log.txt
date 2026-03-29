@@ -10726,3 +10726,4 @@
 2026-03-29T12:27:41: refactor(api): standardize error response format
 2026-03-29T14:21:45: fix(logs): suppress sensitive data in console
 2026-03-29T15:14:22: refactor(css): migrate to CSS variables
+2026-03-29T15:56:23: docs(readme): add setup instructions
