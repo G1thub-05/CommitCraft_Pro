@@ -10738,3 +10738,4 @@
 2026-03-30T13:28:51: feat(settings): add password strength meter
 2026-03-30T14:21:48: ez patch
 2026-03-30T14:41:02: fix(ui): fix overflow issue on mobile
+2026-03-30T18:50:39: feat(filter): add price range filter
