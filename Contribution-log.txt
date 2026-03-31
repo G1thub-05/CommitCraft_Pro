@@ -10741,3 +10741,4 @@
 2026-03-30T18:50:39: feat(filter): add price range filter
 2026-03-30T21:55:59: docs(readme): add setup instructions
 2026-03-31T09:34:27: fix(css): fix z-index conflict in header
+2026-03-31T10:18:32: feat(map): integrate Google Maps API
