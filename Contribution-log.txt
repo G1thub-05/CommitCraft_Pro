@@ -10744,3 +10744,4 @@
 2026-03-31T10:18:32: feat(map): integrate Google Maps API
 2026-04-01T01:00:56: refactor(db): extract repository layer
 2026-04-01T01:41:45: fix(css): fix z-index conflict in header
+2026-04-01T03:21:24: chore(build): remove legacy scripts
