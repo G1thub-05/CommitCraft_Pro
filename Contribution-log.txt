@@ -10781,3 +10781,4 @@
 2026-04-01T22:01:30: fix(forms): fix submit button disabled state
 2026-04-01T22:12:27: fix(cart): resolve state mismatch
 2026-04-01T22:46:30: perf(assets): compress static images
+2026-04-01T23:03:09: feat(auth): add user registration endpoint
