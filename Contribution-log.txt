@@ -10773,3 +10773,4 @@
 2026-04-01T14:57:18: refactor(utils): remove unused helper functions
 2026-04-01T16:25:58: feat(ui): implement dark mode toggle
 2026-04-01T17:23:25: quick fix
+2026-04-01T17:40:32: perf(assets): compress static images
