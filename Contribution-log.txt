@@ -10759,3 +10759,4 @@
 2026-04-01T10:36:41: feat(cart): add 'save for later' functionality
 2026-04-01T10:38:52: polishing
 2026-04-01T10:43:22: refactor(code): replace hardcoded constants
+2026-04-01T11:08:12: feat(map): integrate Google Maps API
