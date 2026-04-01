@@ -10784,3 +10784,4 @@
 2026-04-01T23:03:09: feat(auth): add user registration endpoint
 2026-04-02T01:00:48: refactor(service): improve dependency injection
 2026-04-02T01:14:33: feat(filter): add price range filter
+2026-04-02T01:33:35: perf(ui): lazy load images
