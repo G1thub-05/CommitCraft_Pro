@@ -10753,3 +10753,4 @@
 2026-04-01T08:11:21: more stuff
 2026-04-01T08:17:18: refactor(css): migrate to CSS variables
 2026-04-01T08:32:03: just committing
+2026-04-01T08:36:20: chore(build): remove legacy scripts
