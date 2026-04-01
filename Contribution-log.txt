@@ -10763,3 +10763,4 @@
 2026-04-01T11:14:08: feat(search): implement fuzzy search
 2026-04-01T11:21:14: refactor(nav): simplify routing logic
 2026-04-01T12:02:30: feat(export): add CSV export for reports
+2026-04-01T12:24:26: docs(api): document user endpoints
