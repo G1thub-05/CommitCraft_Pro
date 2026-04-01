@@ -10791,3 +10791,4 @@
 2026-04-02T02:59:57: feat(export): add CSV export for reports
 2026-04-02T03:04:16: fix(search): handle empty queries gracefully
 2026-04-02T03:37:17: chore(docker): update base image
+2026-04-02T03:55:17: refactor(api): standardize error response format
