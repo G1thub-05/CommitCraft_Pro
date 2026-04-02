@@ -10804,3 +10804,4 @@
 2026-04-02T09:55:57: refactor(ui): split large component into smaller ones
 2026-04-02T10:59:44: oops
 2026-04-02T11:38:34: refactor(css): migrate to CSS variables
+2026-04-02T11:42:54: feat(cart): add 'save for later' functionality
