@@ -10805,3 +10805,4 @@
 2026-04-02T10:59:44: oops
 2026-04-02T11:38:34: refactor(css): migrate to CSS variables
 2026-04-02T11:42:54: feat(cart): add 'save for later' functionality
+2026-04-02T11:46:14: refactor(nav): simplify routing logic
