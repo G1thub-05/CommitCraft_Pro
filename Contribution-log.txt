@@ -10800,3 +10800,4 @@
 2026-04-02T06:55:18: docs(architecture): add component diagram
 2026-04-02T08:09:52: fix(deps): update vulnerable library version
 2026-04-02T08:50:22: feat(settings): add password strength meter
+2026-04-02T09:50:23: refactor(db): extract repository layer
