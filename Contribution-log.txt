@@ -10814,3 +10814,4 @@
 2026-04-02T15:42:22: feat(search): implement fuzzy search
 2026-04-02T15:58:01: refactor(css): migrate to CSS variables
 2026-04-02T15:59:24: docs(style): fix typos in README
+2026-04-02T16:36:24: refactor(db): extract repository layer
