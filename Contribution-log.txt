@@ -10813,3 +10813,4 @@
 2026-04-02T15:37:02: refactor(code): replace hardcoded constants
 2026-04-02T15:42:22: feat(search): implement fuzzy search
 2026-04-02T15:58:01: refactor(css): migrate to CSS variables
+2026-04-02T15:59:24: docs(style): fix typos in README
