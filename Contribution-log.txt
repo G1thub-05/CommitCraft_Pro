@@ -10820,3 +10820,4 @@
 2026-04-02T18:18:50: refactor(nav): simplify routing logic
 2026-04-02T18:29:57: feat(cart): add 'save for later' functionality
 2026-04-02T18:37:52: feat(api): add support for OAuth2 login
+2026-04-02T19:02:47: fix(db): prevent duplicate user insertion
