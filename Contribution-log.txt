@@ -10818,3 +10818,4 @@
 2026-04-02T16:45:36: chore(husky): add commit-msg linting
 2026-04-02T17:20:43: feat(email): integrate SendGrid
 2026-04-02T18:18:50: refactor(nav): simplify routing logic
+2026-04-02T18:29:57: feat(cart): add 'save for later' functionality
