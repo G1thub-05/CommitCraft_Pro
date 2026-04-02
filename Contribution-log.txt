@@ -10797,3 +10797,4 @@
 2026-04-02T05:08:25: updates
 2026-04-02T05:42:23: refactor(db): extract repository layer
 2026-04-02T06:27:37: refactor(css): migrate to CSS variables
+2026-04-02T06:55:18: docs(architecture): add component diagram
