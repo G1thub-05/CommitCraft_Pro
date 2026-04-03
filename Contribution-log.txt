@@ -10847,3 +10847,4 @@
 2026-04-03T04:41:02: fix(auth): resolve race condition in token refresh
 2026-04-03T04:47:21: feat(search): implement fuzzy search
 2026-04-03T05:38:45: more stuff
+2026-04-03T06:19:15: fix(forms): fix submit button disabled state
