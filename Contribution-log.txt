@@ -10884,3 +10884,4 @@
 2026-04-03T21:53:29: perf(network): enable gzip compression
 2026-04-03T22:22:39: typo
 2026-04-03T22:46:54: wip
+2026-04-03T22:48:03: refactor(nav): simplify routing logic
