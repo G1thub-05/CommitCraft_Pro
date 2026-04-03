@@ -10886,3 +10886,4 @@
 2026-04-03T22:46:54: wip
 2026-04-03T22:48:03: refactor(nav): simplify routing logic
 2026-04-03T23:28:20: feat(email): integrate SendGrid
+2026-04-03T23:50:06: fix(search): handle empty queries gracefully
