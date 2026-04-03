@@ -10859,3 +10859,4 @@
 2026-04-03T10:27:09: cleanup
 2026-04-03T10:40:30: ez patch
 2026-04-03T11:40:10: refactor(model): optimize data structures
+2026-04-03T12:43:11: perf(db): add index to email column
