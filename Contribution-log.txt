@@ -10864,3 +10864,4 @@
 2026-04-03T14:14:14: perf(deps): replace heavy library with lightweight
 2026-04-03T15:08:31: polishing
 2026-04-03T15:34:39: updates
+2026-04-03T16:03:30: perf(db): add index to email column
