@@ -10889,3 +10889,4 @@
 2026-04-03T23:50:06: fix(search): handle empty queries gracefully
 2026-04-04T00:20:27: docs(contrib): add contribution guidelines
 2026-04-04T11:51:10: refactor(css): migrate to CSS variables
+2026-04-04T14:02:49: fix(db): prevent duplicate user insertion
