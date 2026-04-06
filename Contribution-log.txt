@@ -10902,3 +10902,4 @@
 2026-04-06T18:33:34: polishing
 2026-04-06T21:47:31: refactor(db): extract repository layer
 2026-04-06T22:09:58: perf(db): add index to email column
+2026-04-06T22:13:08: fix(forms): fix submit button disabled state
