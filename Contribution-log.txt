@@ -10896,3 +10896,4 @@
 2026-04-06T03:12:44: ez patch
 2026-04-06T12:20:21: perf(bundle): enable tree-shaking
 2026-04-06T12:57:45: chore(husky): add commit-msg linting
+2026-04-06T14:20:14: docs(contrib): add contribution guidelines
