@@ -10910,3 +10910,4 @@
 2026-04-08T00:53:19: refactor(css): migrate to CSS variables
 2026-04-08T00:58:55: refactor(service): improve dependency injection
 2026-04-08T02:02:06: feat(filter): add price range filter
+2026-04-08T03:02:11: perf(deps): replace heavy library with lightweight
