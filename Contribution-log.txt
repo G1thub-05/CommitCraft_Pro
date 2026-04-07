@@ -10909,3 +10909,4 @@
 2026-04-08T00:31:13: chore(build): remove legacy scripts
 2026-04-08T00:53:19: refactor(css): migrate to CSS variables
 2026-04-08T00:58:55: refactor(service): improve dependency injection
+2026-04-08T02:02:06: feat(filter): add price range filter
