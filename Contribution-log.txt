@@ -10908,3 +10908,4 @@
 2026-04-08T00:30:03: refactor(api): standardize error response format
 2026-04-08T00:31:13: chore(build): remove legacy scripts
 2026-04-08T00:53:19: refactor(css): migrate to CSS variables
+2026-04-08T00:58:55: refactor(service): improve dependency injection
