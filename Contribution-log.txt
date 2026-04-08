@@ -10918,3 +10918,4 @@
 2026-04-08T05:54:35: chore(config): update tailwind.config.js
 2026-04-08T06:07:39: refactor(nav): simplify routing logic
 2026-04-08T06:37:46: docs(setup): clarify local environment variables
+2026-04-08T08:51:19: refactor(auth): move auth logic to middleware
