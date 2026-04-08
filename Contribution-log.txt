@@ -10920,3 +10920,4 @@
 2026-04-08T06:37:46: docs(setup): clarify local environment variables
 2026-04-08T08:51:19: refactor(auth): move auth logic to middleware
 2026-04-08T09:39:10: docs(api): document user endpoints
+2026-04-08T11:02:47: fix(css): fix z-index conflict in header
