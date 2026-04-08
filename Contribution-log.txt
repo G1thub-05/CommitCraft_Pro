@@ -10936,3 +10936,4 @@
 2026-04-08T16:00:54: fix(cart): resolve state mismatch
 2026-04-08T16:15:32: refactor(ui): split large component into smaller ones
 2026-04-08T16:25:19: typo
+2026-04-08T16:32:00: refactor(utils): remove unused helper functions
