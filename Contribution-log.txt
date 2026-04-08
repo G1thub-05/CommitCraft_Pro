@@ -10943,3 +10943,4 @@
 2026-04-08T19:12:25: feat(ui): implement dark mode toggle
 2026-04-08T20:15:32: oops
 2026-04-08T21:25:27: refactor(db): extract repository layer
+2026-04-08T21:39:41: docs(setup): clarify local environment variables
