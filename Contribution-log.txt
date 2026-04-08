@@ -10945,3 +10945,4 @@
 2026-04-08T21:25:27: refactor(db): extract repository layer
 2026-04-08T21:39:41: docs(setup): clarify local environment variables
 2026-04-09T00:21:58: perf(bundle): enable tree-shaking
+2026-04-09T00:22:30: feat(cart): add 'save for later' functionality
