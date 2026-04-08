@@ -10919,3 +10919,4 @@
 2026-04-08T06:07:39: refactor(nav): simplify routing logic
 2026-04-08T06:37:46: docs(setup): clarify local environment variables
 2026-04-08T08:51:19: refactor(auth): move auth logic to middleware
+2026-04-08T09:39:10: docs(api): document user endpoints
