@@ -10947,3 +10947,4 @@
 2026-04-09T00:21:58: perf(bundle): enable tree-shaking
 2026-04-09T00:22:30: feat(cart): add 'save for later' functionality
 2026-04-09T00:56:25: refactor(db): extract repository layer
+2026-04-09T01:29:23: perf(network): enable gzip compression
