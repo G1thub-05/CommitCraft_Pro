@@ -10928,3 +10928,4 @@
 2026-04-08T13:48:25: bug hunting
 2026-04-08T13:49:55: perf(db): add index to email column
 2026-04-08T13:59:54: docs(changelog): add release notes for v1.2.0
+2026-04-08T14:46:55: refactor(code): replace hardcoded constants
