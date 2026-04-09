@@ -10991,3 +10991,4 @@
 2026-04-10T01:19:00: fix(route): fix redirect loop after login
 2026-04-10T01:28:05: chore(docker): update base image
 2026-04-10T01:42:43: refactor(service): improve dependency injection
+2026-04-10T03:10:25: refactor(utils): remove unused helper functions
