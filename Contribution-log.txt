@@ -10979,3 +10979,4 @@
 2026-04-09T19:06:37: chore(ci): update build pipeline configuration
 2026-04-09T19:11:28: chore(git): update .gitignore
 2026-04-09T19:59:30: docs(setup): clarify local environment variables
+2026-04-09T21:15:00: fix(ui): fix overflow issue on mobile
