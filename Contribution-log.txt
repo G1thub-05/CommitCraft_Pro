@@ -10955,3 +10955,4 @@
 2026-04-09T07:52:18: docs(changelog): add release notes for v1.2.0
 2026-04-09T08:25:42: refactor(db): extract repository layer
 2026-04-09T08:28:21: feat(profile): allow users to upload avatar
+2026-04-09T08:30:05: feat(export): add CSV export for reports
