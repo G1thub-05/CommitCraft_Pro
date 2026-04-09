@@ -10975,3 +10975,4 @@
 2026-04-09T16:04:01: chore(deps): bump dependencies
 2026-04-09T16:48:28: refactor(ui): split large component into smaller ones
 2026-04-09T17:49:30: fix(db): prevent duplicate user insertion
+2026-04-09T19:00:24: refactor(service): improve dependency injection
