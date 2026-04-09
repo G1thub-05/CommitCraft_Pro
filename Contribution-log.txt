@@ -10953,3 +10953,4 @@
 2026-04-09T05:19:05: feat(search): implement fuzzy search
 2026-04-09T06:49:45: chore(ci): update build pipeline configuration
 2026-04-09T07:52:18: docs(changelog): add release notes for v1.2.0
+2026-04-09T08:25:42: refactor(db): extract repository layer
