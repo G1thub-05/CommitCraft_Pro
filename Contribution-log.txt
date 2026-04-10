@@ -10995,3 +10995,4 @@
 2026-04-10T03:28:22: chore(assets): remove unused icons
 2026-04-10T03:40:58: chore(husky): add commit-msg linting
 2026-04-10T03:50:29: chore(deps): bump dependencies
+2026-04-10T07:31:59: refactor(css): migrate to CSS variables
