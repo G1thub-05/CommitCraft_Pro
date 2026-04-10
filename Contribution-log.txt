@@ -11009,3 +11009,4 @@
 2026-04-10T16:02:21: minor tweaks
 2026-04-10T16:17:32: feat(dashboard): add activity summary widget
 2026-04-10T16:30:33: wip
+2026-04-10T17:09:05: perf(bundle): enable tree-shaking
