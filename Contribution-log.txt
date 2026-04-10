@@ -11013,3 +11013,4 @@
 2026-04-10T17:35:29: fix(deps): update vulnerable library version
 2026-04-10T18:18:34: refactor(service): improve dependency injection
 2026-04-10T19:04:20: polishing
+2026-04-10T19:19:29: feat(profile): allow users to upload avatar
