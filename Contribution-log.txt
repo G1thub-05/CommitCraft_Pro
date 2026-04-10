@@ -10998,3 +10998,4 @@
 2026-04-10T07:31:59: refactor(css): migrate to CSS variables
 2026-04-10T09:52:57: typo
 2026-04-10T10:23:23: chore(git): update .gitignore
+2026-04-10T10:26:18: fix(route): fix redirect loop after login
