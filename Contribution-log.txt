@@ -10999,3 +10999,4 @@
 2026-04-10T09:52:57: typo
 2026-04-10T10:23:23: chore(git): update .gitignore
 2026-04-10T10:26:18: fix(route): fix redirect loop after login
+2026-04-10T10:28:56: feat(export): add CSV export for reports
