@@ -11049,3 +11049,4 @@
 2026-04-21T01:09:32: chore(assets): remove unused icons
 2026-04-21T01:11:24: fix(api): fix incorrect status code on 404
 2026-04-21T01:46:10: docs(contrib): add contribution guidelines
+2026-04-21T02:27:39: refactor(css): migrate to CSS variables
