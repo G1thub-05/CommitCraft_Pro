@@ -11042,3 +11042,4 @@
 2026-04-20T17:00:14: refactor(utils): remove unused helper functions
 2026-04-20T18:11:29: fix(ui): fix overflow issue on mobile
 2026-04-20T21:44:19: refactor(utils): remove unused helper functions
+2026-04-20T21:53:07: docs(contrib): add contribution guidelines
