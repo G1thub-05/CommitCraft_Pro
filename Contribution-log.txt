@@ -11051,3 +11051,4 @@
 2026-04-21T01:46:10: docs(contrib): add contribution guidelines
 2026-04-21T02:27:39: refactor(css): migrate to CSS variables
 2026-04-21T02:58:38: chore(husky): add commit-msg linting
+2026-04-21T03:04:33: docs(api): document user endpoints
