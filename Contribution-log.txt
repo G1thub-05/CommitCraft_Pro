@@ -11039,3 +11039,4 @@
 2026-04-20T13:04:56: fix(auth): resolve race condition in token refresh
 2026-04-20T13:39:47: refactor(db): extract repository layer
 2026-04-20T15:45:05: perf(api): cache responses for public routes
+2026-04-20T17:00:14: refactor(utils): remove unused helper functions
