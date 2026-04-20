@@ -11038,3 +11038,4 @@
 2026-04-20T11:26:35: perf(bundle): enable tree-shaking
 2026-04-20T13:04:56: fix(auth): resolve race condition in token refresh
 2026-04-20T13:39:47: refactor(db): extract repository layer
+2026-04-20T15:45:05: perf(api): cache responses for public routes
