@@ -11037,3 +11037,4 @@
 2026-04-20T11:12:45: chore(build): remove legacy scripts
 2026-04-20T11:26:35: perf(bundle): enable tree-shaking
 2026-04-20T13:04:56: fix(auth): resolve race condition in token refresh
+2026-04-20T13:39:47: refactor(db): extract repository layer
