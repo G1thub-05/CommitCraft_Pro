@@ -11071,3 +11071,4 @@
 2026-04-21T09:54:00: more stuff
 2026-04-21T10:13:58: more stuff
 2026-04-21T10:46:03: minor tweaks
+2026-04-21T11:40:28: refactor(ui): split large component into smaller ones
