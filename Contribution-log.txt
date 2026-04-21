@@ -11062,3 +11062,4 @@
 2026-04-21T07:39:57: docs(config): document environment configuration
 2026-04-21T07:45:02: refactor(auth): move auth logic to middleware
 2026-04-21T07:57:57: polishing
+2026-04-21T08:02:15: docs(architecture): add component diagram
