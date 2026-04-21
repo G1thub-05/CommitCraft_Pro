@@ -11082,3 +11082,4 @@
 2026-04-21T14:22:24: oops
 2026-04-21T14:34:22: docs(config): document environment configuration
 2026-04-21T14:41:12: feat(search): implement fuzzy search
+2026-04-21T15:18:14: perf(network): enable gzip compression
