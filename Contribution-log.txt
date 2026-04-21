@@ -11104,3 +11104,4 @@
 2026-04-21T22:55:30: refactor(ui): split large component into smaller ones
 2026-04-21T23:30:09: docs(license): update copyright year
 2026-04-22T00:11:30: fix(validation): allow special chars in username
+2026-04-22T02:00:10: docs(changelog): add release notes for v1.2.0
