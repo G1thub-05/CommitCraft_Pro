@@ -11060,3 +11060,4 @@
 2026-04-21T05:23:03: fix(api): correct calculation error in tax module
 2026-04-21T06:07:49: docs(license): update copyright year
 2026-04-21T07:39:57: docs(config): document environment configuration
+2026-04-21T07:45:02: refactor(auth): move auth logic to middleware
