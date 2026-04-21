@@ -11098,3 +11098,4 @@
 2026-04-21T19:58:43: docs(changelog): add release notes for v1.2.0
 2026-04-21T20:27:30: feat(profile): allow users to upload avatar
 2026-04-21T20:46:30: perf(network): enable gzip compression
+2026-04-21T21:04:01: chore(assets): remove unused icons
