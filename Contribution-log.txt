@@ -11091,3 +11091,4 @@
 2026-04-21T17:58:23: oops
 2026-04-21T18:08:36: feat(api): add support for OAuth2 login
 2026-04-21T18:15:49: typo
+2026-04-21T19:16:01: feat(api): add pagination to product list
