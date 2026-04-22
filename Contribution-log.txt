@@ -11119,3 +11119,4 @@
 2026-04-22T12:04:19: oops
 2026-04-22T12:27:29: quick fix
 2026-04-22T12:53:34: fix(logs): suppress sensitive data in console
+2026-04-22T12:57:10: perf(api): cache responses for public routes
