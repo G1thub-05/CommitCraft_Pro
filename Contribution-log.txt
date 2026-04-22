@@ -11124,3 +11124,4 @@
 2026-04-22T14:13:25: fix(api): correct calculation error in tax module
 2026-04-22T14:32:06: docs(license): update copyright year
 2026-04-22T15:37:15: refactor(auth): move auth logic to middleware
+2026-04-22T15:40:07: refactor(css): migrate to CSS variables
