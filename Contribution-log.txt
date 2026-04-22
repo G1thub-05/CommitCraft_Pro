@@ -11126,3 +11126,4 @@
 2026-04-22T15:37:15: refactor(auth): move auth logic to middleware
 2026-04-22T15:40:07: refactor(css): migrate to CSS variables
 2026-04-22T15:48:52: feat(email): integrate SendGrid
+2026-04-22T18:17:14: refactor(utils): remove unused helper functions
