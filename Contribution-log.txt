@@ -11123,3 +11123,4 @@
 2026-04-22T13:02:11: chore(config): update tailwind.config.js
 2026-04-22T14:13:25: fix(api): correct calculation error in tax module
 2026-04-22T14:32:06: docs(license): update copyright year
+2026-04-22T15:37:15: refactor(auth): move auth logic to middleware
