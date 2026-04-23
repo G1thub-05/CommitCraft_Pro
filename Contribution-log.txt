@@ -11135,3 +11135,4 @@
 2026-04-22T21:09:01: perf(db): add index to email column
 2026-04-22T22:32:43: perf(code): optimize loops
 2026-04-22T22:38:07: fix(auth): resolve race condition in token refresh
+2026-04-24T01:54:01: docs(changelog): add release notes for v1.2.0
