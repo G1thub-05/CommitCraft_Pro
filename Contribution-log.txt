@@ -11147,3 +11147,4 @@
 2026-04-24T21:20:25: docs(api): document user endpoints
 2026-04-25T00:26:08: fix(validation): allow special chars in username
 2026-04-25T01:36:53: docs(api): document user endpoints
+2026-04-25T01:50:52: docs(api): document user endpoints
