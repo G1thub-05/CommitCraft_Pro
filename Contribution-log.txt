@@ -11149,3 +11149,4 @@
 2026-04-25T01:36:53: docs(api): document user endpoints
 2026-04-25T01:50:52: docs(api): document user endpoints
 2026-04-25T02:35:01: refactor(api): standardize error response format
+2026-04-25T03:31:52: refactor(db): extract repository layer
