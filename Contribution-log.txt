@@ -11159,3 +11159,4 @@
 2026-04-25T23:24:37: refactor(api): standardize error response format
 2026-05-03T13:19:50: refactor(css): migrate to CSS variables
 2026-05-03T20:00:54: fix(db): prevent duplicate user insertion
+2026-05-04T01:50:20: refactor(nav): simplify routing logic
