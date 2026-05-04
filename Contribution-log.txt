@@ -11165,3 +11165,4 @@
 2026-05-04T10:47:56: fix(search): handle empty queries gracefully
 2026-05-04T18:40:42: feat(filter): add price range filter
 2026-05-05T01:27:29: fix(validation): allow special chars in username
+2026-05-05T03:54:39: fix(cart): resolve state mismatch
