@@ -11163,3 +11163,4 @@
 2026-05-04T08:47:17: refactor(model): optimize data structures
 2026-05-04T09:26:34: docs(config): document environment configuration
 2026-05-04T10:47:56: fix(search): handle empty queries gracefully
+2026-05-04T18:40:42: feat(filter): add price range filter
