@@ -11169,3 +11169,4 @@
 2026-05-05T04:03:06: fix(css): fix z-index conflict in header
 2026-05-05T09:09:50: chore(assets): remove unused icons
 2026-05-05T09:50:53: refactor(db): extract repository layer
+2026-05-05T12:44:55: feat(cart): add 'save for later' functionality
