@@ -11178,3 +11178,4 @@
 2026-05-05T23:05:07: refactor(code): replace hardcoded constants
 2026-05-06T04:06:26: refactor(code): replace hardcoded constants
 2026-05-06T04:47:51: chore(git): update .gitignore
+2026-05-06T05:27:30: refactor(nav): simplify routing logic
