@@ -11168,3 +11168,4 @@
 2026-05-05T03:54:39: fix(cart): resolve state mismatch
 2026-05-05T04:03:06: fix(css): fix z-index conflict in header
 2026-05-05T09:09:50: chore(assets): remove unused icons
+2026-05-05T09:50:53: refactor(db): extract repository layer
