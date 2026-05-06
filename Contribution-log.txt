@@ -11187,3 +11187,4 @@
 2026-05-06T22:49:10: refactor(code): replace hardcoded constants
 2026-05-06T23:53:40: just committing
 2026-05-07T00:24:17: oops
+2026-05-07T01:02:42: chore(build): remove legacy scripts
