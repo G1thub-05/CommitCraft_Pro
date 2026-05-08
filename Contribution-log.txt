@@ -11207,3 +11207,4 @@
 2026-05-08T08:12:25: fix(validation): allow special chars in username
 2026-05-08T09:48:24: just committing
 2026-05-08T10:29:45: fix(i18n): fix broken string interpolation
+2026-05-08T19:25:20: perf(deps): replace heavy library with lightweight
