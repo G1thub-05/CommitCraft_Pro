@@ -11204,3 +11204,4 @@
 2026-05-08T06:09:55: refactor(model): optimize data structures
 2026-05-08T07:04:04: feat(email): integrate SendGrid
 2026-05-08T07:23:01: updates
+2026-05-08T08:12:25: fix(validation): allow special chars in username
