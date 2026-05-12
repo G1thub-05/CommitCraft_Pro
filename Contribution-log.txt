@@ -11220,3 +11220,4 @@
 2026-05-12T05:42:35: polishing
 2026-05-12T06:24:31: feat(filter): add price range filter
 2026-05-12T08:15:17: oops
+2026-05-12T08:51:08: perf(bundle): enable tree-shaking
