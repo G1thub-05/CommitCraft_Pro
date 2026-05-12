@@ -11229,3 +11229,4 @@
 2026-05-13T01:22:59: chore(husky): add commit-msg linting
 2026-05-13T01:52:42: updates
 2026-05-13T02:28:24: cleanup
+2026-05-13T05:25:24: refactor(nav): simplify routing logic
