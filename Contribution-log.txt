@@ -11242,3 +11242,4 @@
 2026-05-14T09:14:01: feat(cart): add 'save for later' functionality
 2026-05-14T12:10:53: wip
 2026-05-14T16:04:20: perf(render): memoize expensive components
+2026-05-14T17:25:52: refactor(css): migrate to CSS variables
