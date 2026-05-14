@@ -11245,3 +11245,4 @@
 2026-05-14T17:25:52: refactor(css): migrate to CSS variables
 2026-05-14T17:43:45: updates
 2026-05-14T17:52:39: chore(config): update tailwind.config.js
+2026-05-14T18:21:58: feat(email): integrate SendGrid
