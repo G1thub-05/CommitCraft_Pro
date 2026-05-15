@@ -11266,3 +11266,4 @@
 2026-05-15T14:45:44: perf(ui): lazy load images
 2026-05-15T14:55:26: docs(config): document environment configuration
 2026-05-15T15:14:06: refactor(db): extract repository layer
+2026-05-15T15:53:25: refactor(nav): simplify routing logic
