@@ -11272,3 +11272,4 @@
 2026-05-15T17:19:24: refactor(utils): remove unused helper functions
 2026-05-15T17:26:42: perf(bundle): enable tree-shaking
 2026-05-15T18:05:32: refactor(api): standardize error response format
+2026-05-15T19:16:56: feat(cart): add 'save for later' functionality
