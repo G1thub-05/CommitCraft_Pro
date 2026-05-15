@@ -11275,3 +11275,4 @@
 2026-05-15T19:16:56: feat(cart): add 'save for later' functionality
 2026-05-15T19:33:31: docs(readme): add project badges
 2026-05-15T20:19:55: perf(query): reduce database fetch operations
+2026-05-15T20:25:01: perf(ui): lazy load images
