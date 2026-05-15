@@ -11269,3 +11269,4 @@
 2026-05-15T15:53:25: refactor(nav): simplify routing logic
 2026-05-15T16:38:15: refactor(css): migrate to CSS variables
 2026-05-15T16:47:56: fix(forms): fix submit button disabled state
+2026-05-15T17:19:24: refactor(utils): remove unused helper functions
