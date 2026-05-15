@@ -11276,3 +11276,4 @@
 2026-05-15T19:33:31: docs(readme): add project badges
 2026-05-15T20:19:55: perf(query): reduce database fetch operations
 2026-05-15T20:25:01: perf(ui): lazy load images
+2026-05-15T21:09:58: refactor(auth): move auth logic to middleware
