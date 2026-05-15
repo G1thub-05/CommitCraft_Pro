@@ -11278,3 +11278,4 @@
 2026-05-15T20:25:01: perf(ui): lazy load images
 2026-05-15T21:09:58: refactor(auth): move auth logic to middleware
 2026-05-15T21:57:18: ez patch
+2026-05-15T22:07:35: refactor(code): replace hardcoded constants
