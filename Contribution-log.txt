@@ -11284,3 +11284,4 @@
 2026-05-15T22:59:56: feat(api): add support for OAuth2 login
 2026-05-15T23:22:37: more stuff
 2026-05-16T00:28:55: quick fix
+2026-05-16T02:48:45: chore(assets): remove unused icons
