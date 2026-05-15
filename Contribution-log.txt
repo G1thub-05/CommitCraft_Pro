@@ -11251,3 +11251,4 @@
 2026-05-14T22:38:52: docs(license): update copyright year
 2026-05-15T04:26:42: refactor(ui): split large component into smaller ones
 2026-05-15T05:09:28: docs(style): fix typos in README
+2026-05-15T05:53:11: refactor(service): improve dependency injection
