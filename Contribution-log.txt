@@ -11291,3 +11291,4 @@
 2026-05-16T10:36:04: feat(notifications): add push notification support
 2026-05-16T11:28:17: feat(chat): implement real-time message delivery
 2026-05-16T12:35:06: refactor(css): migrate to CSS variables
+2026-05-16T15:22:57: docs(config): document environment configuration
