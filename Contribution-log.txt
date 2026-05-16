@@ -11304,3 +11304,4 @@
 2026-05-17T03:00:41: feat(dashboard): add activity summary widget
 2026-05-17T03:07:41: refactor(nav): simplify routing logic
 2026-05-17T03:21:14: refactor(nav): simplify routing logic
+2026-05-17T04:45:21: refactor(utils): remove unused helper functions
