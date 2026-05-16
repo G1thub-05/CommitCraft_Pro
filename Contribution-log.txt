@@ -11300,3 +11300,4 @@
 2026-05-16T23:41:57: docs(style): fix typos in README
 2026-05-17T00:48:38: refactor(nav): simplify routing logic
 2026-05-17T01:58:50: refactor(utils): remove unused helper functions
+2026-05-17T02:04:19: docs(readme): add project badges
