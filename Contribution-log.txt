@@ -11299,3 +11299,4 @@
 2026-05-16T22:20:45: feat(cart): add 'save for later' functionality
 2026-05-16T23:41:57: docs(style): fix typos in README
 2026-05-17T00:48:38: refactor(nav): simplify routing logic
+2026-05-17T01:58:50: refactor(utils): remove unused helper functions
