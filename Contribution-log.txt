@@ -11318,3 +11318,4 @@
 2026-05-17T14:59:34: minor tweaks
 2026-05-17T15:59:16: perf(db): add index to email column
 2026-05-17T16:21:35: refactor(api): standardize error response format
+2026-05-17T16:26:59: chore(git): update .gitignore
