@@ -11317,3 +11317,4 @@
 2026-05-17T14:42:28: chore(deps-dev): update jest to latest
 2026-05-17T14:59:34: minor tweaks
 2026-05-17T15:59:16: perf(db): add index to email column
+2026-05-17T16:21:35: refactor(api): standardize error response format
