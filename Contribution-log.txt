@@ -11311,3 +11311,4 @@
 2026-05-17T07:19:32: feat(search): implement fuzzy search
 2026-05-17T08:50:24: docs(api): document user endpoints
 2026-05-17T09:11:31: refactor(service): improve dependency injection
+2026-05-17T10:14:17: perf(deps): replace heavy library with lightweight
