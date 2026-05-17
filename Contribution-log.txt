@@ -11325,3 +11325,4 @@
 2026-05-17T17:53:33: fix(logs): suppress sensitive data in console
 2026-05-17T18:08:59: wip
 2026-05-17T19:20:11: refactor(code): replace hardcoded constants
+2026-05-17T19:21:32: feat(export): add CSV export for reports
