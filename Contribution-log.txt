@@ -11328,3 +11328,4 @@
 2026-05-17T19:21:32: feat(export): add CSV export for reports
 2026-05-17T20:12:14: polishing
 2026-05-17T20:17:53: docs(api): document user endpoints
+2026-05-17T22:46:03: refactor(service): improve dependency injection
