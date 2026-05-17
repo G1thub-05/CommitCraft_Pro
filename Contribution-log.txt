@@ -11306,3 +11306,4 @@
 2026-05-17T03:21:14: refactor(nav): simplify routing logic
 2026-05-17T04:45:21: refactor(utils): remove unused helper functions
 2026-05-17T04:51:23: perf(assets): compress static images
+2026-05-17T06:04:32: feat(auth): add user registration endpoint
