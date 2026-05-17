@@ -11320,3 +11320,4 @@
 2026-05-17T16:21:35: refactor(api): standardize error response format
 2026-05-17T16:26:59: chore(git): update .gitignore
 2026-05-17T16:29:16: refactor(ui): split large component into smaller ones
+2026-05-17T16:39:45: fix(ui): fix overflow issue on mobile
