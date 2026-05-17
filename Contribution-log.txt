@@ -11319,3 +11319,4 @@
 2026-05-17T15:59:16: perf(db): add index to email column
 2026-05-17T16:21:35: refactor(api): standardize error response format
 2026-05-17T16:26:59: chore(git): update .gitignore
+2026-05-17T16:29:16: refactor(ui): split large component into smaller ones
