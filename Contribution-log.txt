@@ -11313,3 +11313,4 @@
 2026-05-17T09:11:31: refactor(service): improve dependency injection
 2026-05-17T10:14:17: perf(deps): replace heavy library with lightweight
 2026-05-17T10:15:22: feat(api): add pagination to product list
+2026-05-17T12:46:07: feat(notifications): add push notification support
