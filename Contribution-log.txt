@@ -11332,3 +11332,4 @@
 2026-05-17T23:33:30: fix(forms): fix submit button disabled state
 2026-05-17T23:43:50: final touch
 2026-05-18T01:49:57: perf(deps): replace heavy library with lightweight
+2026-05-18T02:32:19: refactor(service): improve dependency injection
