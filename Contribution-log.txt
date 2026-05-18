@@ -11339,3 +11339,4 @@
 2026-05-18T13:15:32: refactor(db): extract repository layer
 2026-05-18T14:39:26: feat(profile): allow users to upload avatar
 2026-05-18T15:35:27: chore(lint): fix pre-commit hook errors
+2026-05-18T15:50:05: docs(changelog): add release notes for v1.2.0
