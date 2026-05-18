@@ -11348,3 +11348,4 @@
 2026-05-19T00:43:03: fix(logs): suppress sensitive data in console
 2026-05-19T01:22:09: chore(ci): update build pipeline configuration
 2026-05-19T03:12:31: refactor(api): standardize error response format
+2026-05-19T03:35:30: refactor(api): standardize error response format
