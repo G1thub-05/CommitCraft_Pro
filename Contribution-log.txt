@@ -11337,3 +11337,4 @@
 2026-05-18T11:02:33: fix(ui): fix overflow issue on mobile
 2026-05-18T12:30:49: refactor(service): improve dependency injection
 2026-05-18T13:15:32: refactor(db): extract repository layer
+2026-05-18T14:39:26: feat(profile): allow users to upload avatar
