@@ -11344,3 +11344,4 @@
 2026-05-18T21:31:41: perf(code): optimize loops
 2026-05-18T22:42:33: minor tweaks
 2026-05-18T23:29:16: fix(search): handle empty queries gracefully
+2026-05-18T23:54:03: docs(config): document environment configuration
