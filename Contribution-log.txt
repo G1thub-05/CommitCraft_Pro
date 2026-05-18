@@ -11342,3 +11342,4 @@
 2026-05-18T15:50:05: docs(changelog): add release notes for v1.2.0
 2026-05-18T20:16:04: refactor(service): improve dependency injection
 2026-05-18T21:31:41: perf(code): optimize loops
+2026-05-18T22:42:33: minor tweaks
