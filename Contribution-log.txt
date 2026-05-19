@@ -11370,3 +11370,4 @@
 2026-05-19T12:43:53: docs(setup): clarify local environment variables
 2026-05-19T13:07:53: docs(api): document user endpoints
 2026-05-19T13:26:16: refactor(api): standardize error response format
+2026-05-19T13:47:26: chore(build): remove legacy scripts
