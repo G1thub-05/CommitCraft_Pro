@@ -11387,3 +11387,4 @@
 2026-05-19T19:42:30: final touch
 2026-05-19T20:04:29: cleanup
 2026-05-19T20:23:33: final touch
+2026-05-19T20:27:23: perf(bundle): enable tree-shaking
