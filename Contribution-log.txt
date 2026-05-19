@@ -11393,3 +11393,4 @@
 2026-05-19T21:17:03: refactor(model): optimize data structures
 2026-05-19T22:03:02: fix(validation): allow special chars in username
 2026-05-19T22:11:11: quick fix
+2026-05-19T22:51:33: feat(api): add support for OAuth2 login
