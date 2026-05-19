@@ -11367,3 +11367,4 @@
 2026-05-19T12:00:31: updates
 2026-05-19T12:15:55: chore(deps): bump dependencies
 2026-05-19T12:19:59: refactor(ui): split large component into smaller ones
+2026-05-19T12:43:53: docs(setup): clarify local environment variables
