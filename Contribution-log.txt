@@ -11382,3 +11382,4 @@
 2026-05-19T18:20:27: refactor(css): migrate to CSS variables
 2026-05-19T18:41:14: chore(ci): update build pipeline configuration
 2026-05-19T18:41:43: perf(ui): lazy load images
+2026-05-19T19:00:04: fix(auth): resolve race condition in token refresh
