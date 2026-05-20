@@ -11406,3 +11406,4 @@
 2026-05-20T17:29:13: refactor(api): standardize error response format
 2026-05-20T18:37:40: updates
 2026-05-20T18:49:38: feat(notifications): add push notification support
+2026-05-20T18:55:55: chore(docker): update base image
