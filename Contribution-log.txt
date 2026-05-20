@@ -11399,3 +11399,4 @@
 2026-05-20T04:17:20: chore(deps): bump dependencies
 2026-05-20T06:56:51: fix(cart): resolve state mismatch
 2026-05-20T08:14:19: more stuff
+2026-05-20T10:04:31: refactor(auth): move auth logic to middleware
