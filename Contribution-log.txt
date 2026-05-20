@@ -11401,3 +11401,4 @@
 2026-05-20T08:14:19: more stuff
 2026-05-20T10:04:31: refactor(auth): move auth logic to middleware
 2026-05-20T14:32:08: docs(readme): add setup instructions
+2026-05-20T14:43:34: fix(css): fix z-index conflict in header
