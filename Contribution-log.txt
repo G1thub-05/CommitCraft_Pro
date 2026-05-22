@@ -11420,3 +11420,4 @@
 2026-05-22T07:43:40: docs(style): fix typos in README
 2026-05-22T07:56:14: wip
 2026-05-22T08:47:31: refactor(auth): move auth logic to middleware
+2026-05-22T10:43:22: docs(architecture): add component diagram
