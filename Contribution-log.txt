@@ -11438,3 +11438,4 @@
 2026-05-22T19:01:53: ez patch
 2026-05-22T19:14:10: docs(setup): clarify local environment variables
 2026-05-22T19:20:27: updates
+2026-05-22T20:01:04: docs(changelog): add release notes for v1.2.0
