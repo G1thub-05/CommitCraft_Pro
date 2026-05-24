@@ -11454,3 +11454,4 @@
 2026-05-25T00:53:17: more stuff
 2026-05-25T00:55:06: chore(config): update tailwind.config.js
 2026-05-25T01:54:09: fix(api): fix incorrect status code on 404
+2026-05-25T02:10:52: refactor(utils): remove unused helper functions
