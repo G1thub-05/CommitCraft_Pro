@@ -11452,3 +11452,4 @@
 2026-05-25T00:04:13: fix(route): fix redirect loop after login
 2026-05-25T00:18:17: perf(deps): replace heavy library with lightweight
 2026-05-25T00:53:17: more stuff
+2026-05-25T00:55:06: chore(config): update tailwind.config.js
