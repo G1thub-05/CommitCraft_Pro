@@ -11456,3 +11456,4 @@
 2026-05-25T01:54:09: fix(api): fix incorrect status code on 404
 2026-05-25T02:10:52: refactor(utils): remove unused helper functions
 2026-05-25T02:35:42: refactor(nav): simplify routing logic
+2026-05-25T02:46:45: chore(docker): update base image
