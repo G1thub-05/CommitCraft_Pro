@@ -11479,3 +11479,4 @@
 2026-05-25T10:41:28: bug hunting
 2026-05-25T12:08:00: oops
 2026-05-25T12:20:59: fix(auth): resolve race condition in token refresh
+2026-05-25T12:55:07: feat(api): add support for OAuth2 login
