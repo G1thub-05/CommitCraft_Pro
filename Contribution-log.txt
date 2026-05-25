@@ -11486,3 +11486,4 @@
 2026-05-25T14:30:26: just committing
 2026-05-25T14:36:28: chore(docker): update base image
 2026-05-25T14:42:29: chore(config): update tailwind.config.js
+2026-05-25T15:25:16: docs(setup): clarify local environment variables
