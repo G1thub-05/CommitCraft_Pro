@@ -11509,3 +11509,4 @@
 2026-05-25T23:30:53: cleanup
 2026-05-25T23:32:06: docs(api): document user endpoints
 2026-05-25T23:53:30: docs(setup): clarify local environment variables
+2026-05-26T00:14:42: refactor(code): replace hardcoded constants
