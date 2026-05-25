@@ -11466,3 +11466,4 @@
 2026-05-25T04:04:18: refactor(css): migrate to CSS variables
 2026-05-25T04:31:30: more stuff
 2026-05-25T04:59:04: refactor(code): replace hardcoded constants
+2026-05-25T05:36:45: docs(architecture): add component diagram
