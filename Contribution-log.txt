@@ -11515,3 +11515,4 @@
 2026-05-26T01:14:01: minor tweaks
 2026-05-26T01:25:04: feat(notifications): add push notification support
 2026-05-26T01:53:11: just committing
+2026-05-26T02:02:13: perf(network): enable gzip compression
