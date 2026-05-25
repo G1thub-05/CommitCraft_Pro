@@ -11469,3 +11469,4 @@
 2026-05-25T05:36:45: docs(architecture): add component diagram
 2026-05-25T05:50:12: updates
 2026-05-25T06:14:29: feat(settings): add password strength meter
+2026-05-25T06:55:07: fix(ui): fix overflow issue on mobile
