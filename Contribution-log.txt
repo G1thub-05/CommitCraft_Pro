@@ -11475,3 +11475,4 @@
 2026-05-25T09:05:54: docs(changelog): add release notes for v1.2.0
 2026-05-25T09:38:39: updates
 2026-05-25T09:58:05: refactor(db): extract repository layer
+2026-05-25T10:16:58: refactor(code): replace hardcoded constants
