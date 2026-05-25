@@ -11488,3 +11488,4 @@
 2026-05-25T14:42:29: chore(config): update tailwind.config.js
 2026-05-25T15:25:16: docs(setup): clarify local environment variables
 2026-05-25T15:27:23: minor tweaks
+2026-05-25T15:37:13: fix(db): prevent duplicate user insertion
