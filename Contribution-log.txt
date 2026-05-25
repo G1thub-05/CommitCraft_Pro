@@ -11495,3 +11495,4 @@
 2026-05-25T17:52:55: feat(chat): implement real-time message delivery
 2026-05-25T17:53:20: feat(chat): implement real-time message delivery
 2026-05-25T17:56:45: refactor(css): migrate to CSS variables
+2026-05-25T17:57:36: perf(db): add index to email column
