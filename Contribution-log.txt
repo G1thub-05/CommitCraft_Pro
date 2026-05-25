@@ -11472,3 +11472,4 @@
 2026-05-25T06:55:07: fix(ui): fix overflow issue on mobile
 2026-05-25T08:50:57: docs(config): document environment configuration
 2026-05-25T08:54:43: fix(route): fix redirect loop after login
+2026-05-25T09:05:54: docs(changelog): add release notes for v1.2.0
