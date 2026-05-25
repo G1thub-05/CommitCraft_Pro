@@ -11503,3 +11503,4 @@
 2026-05-25T20:16:49: fix(db): prevent duplicate user insertion
 2026-05-25T20:24:11: wip
 2026-05-25T21:22:04: more stuff
+2026-05-25T21:26:09: feat(notifications): add push notification support
