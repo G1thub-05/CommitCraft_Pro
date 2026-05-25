@@ -11498,3 +11498,4 @@
 2026-05-25T17:57:36: perf(db): add index to email column
 2026-05-25T18:11:58: more stuff
 2026-05-25T19:03:07: final touch
+2026-05-25T20:00:57: docs(style): fix typos in README
