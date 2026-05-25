@@ -11512,3 +11512,4 @@
 2026-05-26T00:14:42: refactor(code): replace hardcoded constants
 2026-05-26T00:43:37: refactor(nav): simplify routing logic
 2026-05-26T00:49:25: feat(search): implement fuzzy search
+2026-05-26T01:14:01: minor tweaks
