@@ -11530,3 +11530,4 @@
 2026-05-26T07:00:30: fix(validation): allow special chars in username
 2026-05-26T07:47:14: fix(logs): suppress sensitive data in console
 2026-05-26T08:10:24: perf(api): cache responses for public routes
+2026-05-26T08:54:40: docs(setup): clarify local environment variables
