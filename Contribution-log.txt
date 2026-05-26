@@ -11536,3 +11536,4 @@
 2026-05-26T09:33:17: fix(api): correct calculation error in tax module
 2026-05-26T09:48:27: refactor(nav): simplify routing logic
 2026-05-26T10:04:02: docs(setup): clarify local environment variables
+2026-05-26T10:22:05: refactor(code): replace hardcoded constants
