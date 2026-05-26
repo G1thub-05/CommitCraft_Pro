@@ -11566,3 +11566,4 @@
 2026-05-26T22:41:44: fix(auth): resolve race condition in token refresh
 2026-05-26T23:03:38: chore(deps): bump dependencies
 2026-05-26T23:12:42: perf(network): enable gzip compression
+2026-05-26T23:27:10: chore(docker): update base image
