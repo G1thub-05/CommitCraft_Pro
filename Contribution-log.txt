@@ -11537,3 +11537,4 @@
 2026-05-26T09:48:27: refactor(nav): simplify routing logic
 2026-05-26T10:04:02: docs(setup): clarify local environment variables
 2026-05-26T10:22:05: refactor(code): replace hardcoded constants
+2026-05-26T11:01:32: refactor(db): extract repository layer
