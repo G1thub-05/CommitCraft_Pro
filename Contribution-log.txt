@@ -11548,3 +11548,4 @@
 2026-05-26T13:40:14: refactor(nav): simplify routing logic
 2026-05-26T14:31:18: refactor(api): standardize error response format
 2026-05-26T14:38:36: updates
+2026-05-26T16:04:52: fix(forms): fix submit button disabled state
