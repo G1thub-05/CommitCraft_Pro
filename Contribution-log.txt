@@ -11563,3 +11563,4 @@
 2026-05-26T22:11:49: feat(settings): add password strength meter
 2026-05-26T22:38:23: perf(api): cache responses for public routes
 2026-05-26T22:40:23: refactor(nav): simplify routing logic
+2026-05-26T22:41:44: fix(auth): resolve race condition in token refresh
