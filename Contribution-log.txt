@@ -11540,3 +11540,4 @@
 2026-05-26T11:01:32: refactor(db): extract repository layer
 2026-05-26T11:07:43: perf(db): add index to email column
 2026-05-26T11:07:53: chore(lint): fix pre-commit hook errors
+2026-05-26T11:20:19: feat(api): add support for OAuth2 login
