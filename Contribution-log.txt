@@ -11532,3 +11532,4 @@
 2026-05-26T08:10:24: perf(api): cache responses for public routes
 2026-05-26T08:54:40: docs(setup): clarify local environment variables
 2026-05-26T08:56:58: refactor(ui): split large component into smaller ones
+2026-05-26T09:12:46: chore(git): update .gitignore
