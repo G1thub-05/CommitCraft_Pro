@@ -11559,3 +11559,4 @@
 2026-05-26T21:04:21: feat(cart): add 'save for later' functionality
 2026-05-26T21:07:09: refactor(css): migrate to CSS variables
 2026-05-26T21:32:16: perf(api): cache responses for public routes
+2026-05-26T21:57:05: docs(contrib): add contribution guidelines
