@@ -11528,3 +11528,4 @@
 2026-05-26T05:45:18: refactor(service): improve dependency injection
 2026-05-26T05:45:30: feat(settings): add password strength meter
 2026-05-26T07:00:30: fix(validation): allow special chars in username
+2026-05-26T07:47:14: fix(logs): suppress sensitive data in console
