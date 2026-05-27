@@ -11580,3 +11580,4 @@
 2026-05-28T00:00:20: perf(render): memoize expensive components
 2026-05-28T00:10:49: fix(perf): resolve memory leak in data stream
 2026-05-28T00:12:30: feat(profile): allow users to upload avatar
+2026-05-28T00:20:22: perf(assets): compress static images
