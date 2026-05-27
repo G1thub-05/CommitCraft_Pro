@@ -11578,3 +11578,4 @@
 2026-05-27T16:45:47: refactor(utils): remove unused helper functions
 2026-05-27T22:02:30: chore(deps): bump dependencies
 2026-05-28T00:00:20: perf(render): memoize expensive components
+2026-05-28T00:10:49: fix(perf): resolve memory leak in data stream
