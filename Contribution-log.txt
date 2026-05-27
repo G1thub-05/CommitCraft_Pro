@@ -11575,3 +11575,4 @@
 2026-05-27T07:17:56: feat(api): add pagination to product list
 2026-05-27T13:52:17: oops
 2026-05-27T15:09:13: perf(deps): replace heavy library with lightweight
+2026-05-27T16:45:47: refactor(utils): remove unused helper functions
