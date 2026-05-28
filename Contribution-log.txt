@@ -11595,3 +11595,4 @@
 2026-05-28T08:28:04: final touch
 2026-05-28T08:30:57: minor tweaks
 2026-05-28T09:25:52: more stuff
+2026-05-28T10:08:09: fix(ui): fix overflow issue on mobile
