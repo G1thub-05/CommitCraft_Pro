@@ -11616,3 +11616,4 @@
 2026-05-28T21:54:20: bug hunting
 2026-05-28T23:03:24: final touch
 2026-05-28T23:08:47: just committing
+2026-05-28T23:13:46: refactor(db): extract repository layer
