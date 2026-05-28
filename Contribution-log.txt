@@ -11589,3 +11589,4 @@
 2026-05-28T03:30:43: docs(changelog): add release notes for v1.2.0
 2026-05-28T03:54:49: fix(css): fix z-index conflict in header
 2026-05-28T04:59:46: just committing
+2026-05-28T06:33:25: feat(ui): implement dark mode toggle
