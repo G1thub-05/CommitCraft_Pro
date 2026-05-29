@@ -11628,3 +11628,4 @@
 2026-05-29T14:07:22: chore(lint): fix pre-commit hook errors
 2026-05-29T16:11:59: feat(export): add CSV export for reports
 2026-05-29T17:58:51: quick fix
+2026-05-29T19:59:51: perf(query): reduce database fetch operations
