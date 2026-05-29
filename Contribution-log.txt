@@ -11624,3 +11624,4 @@
 2026-05-29T05:59:33: perf(code): optimize loops
 2026-05-29T09:48:02: cleanup
 2026-05-29T12:53:21: wip
+2026-05-29T13:04:23: perf(bundle): enable tree-shaking
