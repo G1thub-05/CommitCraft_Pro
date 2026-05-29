@@ -11626,3 +11626,4 @@
 2026-05-29T12:53:21: wip
 2026-05-29T13:04:23: perf(bundle): enable tree-shaking
 2026-05-29T14:07:22: chore(lint): fix pre-commit hook errors
+2026-05-29T16:11:59: feat(export): add CSV export for reports
