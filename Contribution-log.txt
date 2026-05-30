@@ -11640,3 +11640,4 @@
 2026-05-30T10:43:42: feat(export): add CSV export for reports
 2026-05-30T12:23:28: refactor(db): extract repository layer
 2026-05-30T15:54:45: feat(auth): add user registration endpoint
+2026-05-30T16:33:14: refactor(utils): remove unused helper functions
