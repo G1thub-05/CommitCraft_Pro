@@ -11638,3 +11638,4 @@
 2026-05-30T05:42:02: final touch
 2026-05-30T06:01:24: fix(validation): allow special chars in username
 2026-05-30T10:43:42: feat(export): add CSV export for reports
+2026-05-30T12:23:28: refactor(db): extract repository layer
