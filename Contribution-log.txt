@@ -11649,3 +11649,4 @@
 2026-06-01T00:47:28: fix(route): fix redirect loop after login
 2026-06-01T01:13:28: docs(contrib): add contribution guidelines
 2026-06-01T01:49:04: cleanup
+2026-06-01T01:57:38: refactor(api): standardize error response format
