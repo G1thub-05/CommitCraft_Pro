@@ -11646,3 +11646,4 @@
 2026-06-01T00:29:16: ez patch
 2026-06-01T00:38:36: feat(map): integrate Google Maps API
 2026-06-01T00:42:33: refactor(css): migrate to CSS variables
+2026-06-01T00:47:28: fix(route): fix redirect loop after login
