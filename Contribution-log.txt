@@ -11657,3 +11657,4 @@
 2026-06-01T03:36:39: minor tweaks
 2026-06-01T03:56:49: perf(db): add index to email column
 2026-06-01T04:23:22: refactor(utils): remove unused helper functions
+2026-06-01T04:45:17: feat(search): implement fuzzy search
