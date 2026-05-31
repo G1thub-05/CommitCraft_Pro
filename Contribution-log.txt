@@ -11660,3 +11660,4 @@
 2026-06-01T04:45:17: feat(search): implement fuzzy search
 2026-06-01T04:51:12: quick fix
 2026-06-01T05:06:03: perf(network): enable gzip compression
+2026-06-01T05:07:50: perf(db): add index to email column
