@@ -11672,3 +11672,4 @@
 2026-06-01T10:02:58: refactor(ui): split large component into smaller ones
 2026-06-01T10:04:34: more stuff
 2026-06-01T10:51:26: chore(deps): bump dependencies
+2026-06-01T11:14:39: refactor(utils): remove unused helper functions
