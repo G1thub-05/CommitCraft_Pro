@@ -11680,3 +11680,4 @@
 2026-06-01T13:20:30: more stuff
 2026-06-01T13:29:49: docs(config): document environment configuration
 2026-06-01T14:07:17: perf(api): cache responses for public routes
+2026-06-01T16:13:17: feat(auth): add user registration endpoint
