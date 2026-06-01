@@ -11683,3 +11683,4 @@
 2026-06-01T16:13:17: feat(auth): add user registration endpoint
 2026-06-01T16:51:20: refactor(nav): simplify routing logic
 2026-06-01T17:57:07: perf(bundle): enable tree-shaking
+2026-06-01T18:01:36: fix(css): fix z-index conflict in header
