@@ -11691,3 +11691,4 @@
 2026-06-01T21:55:36: refactor(nav): simplify routing logic
 2026-06-01T22:11:20: refactor(nav): simplify routing logic
 2026-06-01T22:45:04: feat(profile): allow users to upload avatar
+2026-06-01T22:47:17: refactor(auth): move auth logic to middleware
