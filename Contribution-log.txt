@@ -11688,3 +11688,4 @@
 2026-06-01T19:42:44: fix(deps): update vulnerable library version
 2026-06-01T19:58:08: refactor(code): replace hardcoded constants
 2026-06-01T21:01:59: refactor(auth): move auth logic to middleware
+2026-06-01T21:55:36: refactor(nav): simplify routing logic
