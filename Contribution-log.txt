@@ -11686,3 +11686,4 @@
 2026-06-01T18:01:36: fix(css): fix z-index conflict in header
 2026-06-01T18:21:20: feat(search): implement fuzzy search
 2026-06-01T19:42:44: fix(deps): update vulnerable library version
+2026-06-01T19:58:08: refactor(code): replace hardcoded constants
