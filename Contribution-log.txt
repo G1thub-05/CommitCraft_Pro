@@ -11702,3 +11702,4 @@
 2026-06-02T07:06:07: minor tweaks
 2026-06-02T07:24:34: fix(validation): allow special chars in username
 2026-06-02T08:18:30: feat(export): add CSV export for reports
+2026-06-02T08:53:27: refactor(auth): move auth logic to middleware
