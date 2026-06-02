@@ -11708,3 +11708,4 @@
 2026-06-02T13:53:55: docs(style): fix typos in README
 2026-06-02T17:46:39: refactor(service): improve dependency injection
 2026-06-02T18:45:56: refactor(auth): move auth logic to middleware
+2026-06-03T00:05:08: perf(db): add index to email column
