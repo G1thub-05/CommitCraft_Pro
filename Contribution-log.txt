@@ -11709,3 +11709,4 @@
 2026-06-02T17:46:39: refactor(service): improve dependency injection
 2026-06-02T18:45:56: refactor(auth): move auth logic to middleware
 2026-06-03T00:05:08: perf(db): add index to email column
+2026-06-03T00:37:32: perf(db): add index to email column
