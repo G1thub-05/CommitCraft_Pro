@@ -11704,3 +11704,4 @@
 2026-06-02T08:18:30: feat(export): add CSV export for reports
 2026-06-02T08:53:27: refactor(auth): move auth logic to middleware
 2026-06-02T10:01:35: refactor(code): replace hardcoded constants
+2026-06-02T13:14:19: refactor(code): replace hardcoded constants
