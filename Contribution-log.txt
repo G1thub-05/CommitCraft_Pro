@@ -11711,3 +11711,4 @@
 2026-06-03T00:05:08: perf(db): add index to email column
 2026-06-03T00:37:32: perf(db): add index to email column
 2026-06-03T01:52:37: perf(assets): compress static images
+2026-06-03T05:40:47: feat(filter): add price range filter
