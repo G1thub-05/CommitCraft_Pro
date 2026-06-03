@@ -11713,3 +11713,4 @@
 2026-06-03T01:52:37: perf(assets): compress static images
 2026-06-03T05:40:47: feat(filter): add price range filter
 2026-06-03T06:37:55: perf(render): memoize expensive components
+2026-06-03T07:59:38: chore(ci): update build pipeline configuration
