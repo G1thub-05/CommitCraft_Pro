@@ -11724,3 +11724,4 @@
 2026-06-05T02:37:28: chore(docker): update base image
 2026-06-05T02:43:00: fix(cart): resolve state mismatch
 2026-06-05T04:16:30: fix(search): handle empty queries gracefully
+2026-06-05T07:47:17: feat(profile): allow users to upload avatar
