@@ -11730,3 +11730,4 @@
 2026-06-05T15:51:48: perf(db): add index to email column
 2026-06-05T16:20:10: refactor(code): replace hardcoded constants
 2026-06-05T16:47:51: wip
+2026-06-05T17:42:28: feat(api): add support for OAuth2 login
