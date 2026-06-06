@@ -11734,3 +11734,4 @@
 2026-06-05T23:37:54: fix(api): correct calculation error in tax module
 2026-06-06T08:43:54: perf(code): optimize loops
 2026-06-06T10:05:00: fix(validation): allow special chars in username
+2026-06-07T00:22:15: chore(build): remove legacy scripts
