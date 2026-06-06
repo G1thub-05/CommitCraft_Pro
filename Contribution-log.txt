@@ -11738,3 +11738,4 @@
 2026-06-07T01:43:28: chore(git): update .gitignore
 2026-06-07T01:53:29: refactor(utils): remove unused helper functions
 2026-06-07T02:29:38: chore(husky): add commit-msg linting
+2026-06-07T03:39:54: feat(filter): add price range filter
