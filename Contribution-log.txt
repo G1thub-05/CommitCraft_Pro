@@ -11737,3 +11737,4 @@
 2026-06-07T00:22:15: chore(build): remove legacy scripts
 2026-06-07T01:43:28: chore(git): update .gitignore
 2026-06-07T01:53:29: refactor(utils): remove unused helper functions
+2026-06-07T02:29:38: chore(husky): add commit-msg linting
