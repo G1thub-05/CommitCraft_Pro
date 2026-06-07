@@ -11760,3 +11760,4 @@
 2026-06-07T18:12:51: feat(cart): add 'save for later' functionality
 2026-06-07T18:13:34: refactor(ui): split large component into smaller ones
 2026-06-07T19:00:22: bug hunting
+2026-06-07T19:00:23: refactor(service): improve dependency injection
