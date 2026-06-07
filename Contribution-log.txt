@@ -11767,3 +11767,4 @@
 2026-06-07T20:22:28: refactor(ui): split large component into smaller ones
 2026-06-07T20:30:32: refactor(utils): remove unused helper functions
 2026-06-07T20:32:40: just committing
+2026-06-07T20:48:23: minor tweaks
