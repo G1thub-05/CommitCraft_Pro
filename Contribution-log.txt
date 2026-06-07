@@ -11768,3 +11768,4 @@
 2026-06-07T20:30:32: refactor(utils): remove unused helper functions
 2026-06-07T20:32:40: just committing
 2026-06-07T20:48:23: minor tweaks
+2026-06-07T20:55:18: refactor(auth): move auth logic to middleware
