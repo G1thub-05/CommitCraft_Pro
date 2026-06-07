@@ -11773,3 +11773,4 @@
 2026-06-07T22:42:05: perf(render): memoize expensive components
 2026-06-08T00:37:50: quick fix
 2026-06-08T01:00:45: chore(assets): remove unused icons
+2026-06-08T02:05:23: refactor(db): extract repository layer
