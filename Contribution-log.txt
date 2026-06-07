@@ -11765,3 +11765,4 @@
 2026-06-07T19:27:40: typo
 2026-06-07T20:22:16: more stuff
 2026-06-07T20:22:28: refactor(ui): split large component into smaller ones
+2026-06-07T20:30:32: refactor(utils): remove unused helper functions
