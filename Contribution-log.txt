@@ -11764,3 +11764,4 @@
 2026-06-07T19:20:53: oops
 2026-06-07T19:27:40: typo
 2026-06-07T20:22:16: more stuff
+2026-06-07T20:22:28: refactor(ui): split large component into smaller ones
