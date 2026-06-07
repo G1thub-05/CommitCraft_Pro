@@ -11751,3 +11751,4 @@
 2026-06-07T11:10:17: perf(network): enable gzip compression
 2026-06-07T11:28:25: fix(api): fix incorrect status code on 404
 2026-06-07T12:06:02: just committing
+2026-06-07T14:45:22: feat(search): implement fuzzy search
