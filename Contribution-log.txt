@@ -11741,3 +11741,4 @@
 2026-06-07T03:39:54: feat(filter): add price range filter
 2026-06-07T04:33:33: bug hunting
 2026-06-07T05:11:18: refactor(ui): split large component into smaller ones
+2026-06-07T05:53:18: refactor(css): migrate to CSS variables
