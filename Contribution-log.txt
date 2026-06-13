@@ -11833,3 +11833,4 @@
 2026-06-14T03:04:31: fix(auth): resolve race condition in token refresh
 2026-06-14T03:05:59: fix(api): correct calculation error in tax module
 2026-06-14T03:10:27: docs(config): document environment configuration
+2026-06-14T03:17:56: fix(logs): suppress sensitive data in console
