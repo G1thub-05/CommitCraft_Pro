@@ -11836,3 +11836,4 @@
 2026-06-14T03:17:56: fix(logs): suppress sensitive data in console
 2026-06-14T03:19:36: chore(build): remove legacy scripts
 2026-06-14T03:53:45: perf(api): cache responses for public routes
+2026-06-14T04:16:21: perf(db): add index to email column
