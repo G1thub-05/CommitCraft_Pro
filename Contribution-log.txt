@@ -11825,3 +11825,4 @@
 2026-06-13T21:16:52: feat(dashboard): add activity summary widget
 2026-06-13T23:17:08: refactor(db): extract repository layer
 2026-06-13T23:29:19: refactor(model): optimize data structures
+2026-06-14T00:42:20: feat(api): add support for OAuth2 login
