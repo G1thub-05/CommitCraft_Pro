@@ -11821,3 +11821,4 @@
 2026-06-13T10:22:31: feat(profile): allow users to upload avatar
 2026-06-13T10:50:59: fix(ui): fix overflow issue on mobile
 2026-06-13T10:58:34: perf(bundle): enable tree-shaking
+2026-06-13T15:51:40: perf(query): reduce database fetch operations
