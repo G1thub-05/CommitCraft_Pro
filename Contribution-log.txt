@@ -11838,3 +11838,4 @@
 2026-06-14T03:53:45: perf(api): cache responses for public routes
 2026-06-14T04:16:21: perf(db): add index to email column
 2026-06-14T04:34:10: minor tweaks
+2026-06-14T04:40:52: docs(changelog): add release notes for v1.2.0
