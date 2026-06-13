@@ -11817,3 +11817,4 @@
 2026-06-13T03:57:27: feat(api): add pagination to product list
 2026-06-13T05:14:46: refactor(service): improve dependency injection
 2026-06-13T05:30:51: chore(config): update tailwind.config.js
+2026-06-13T07:37:37: perf(deps): replace heavy library with lightweight
