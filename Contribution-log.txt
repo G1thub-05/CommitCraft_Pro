@@ -11835,3 +11835,4 @@
 2026-06-14T03:10:27: docs(config): document environment configuration
 2026-06-14T03:17:56: fix(logs): suppress sensitive data in console
 2026-06-14T03:19:36: chore(build): remove legacy scripts
+2026-06-14T03:53:45: perf(api): cache responses for public routes
