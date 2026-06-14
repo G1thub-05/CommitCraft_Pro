@@ -11871,3 +11871,4 @@
 2026-06-14T18:58:57: fix(i18n): fix broken string interpolation
 2026-06-14T19:13:43: feat(settings): add password strength meter
 2026-06-14T20:28:14: docs(contrib): add contribution guidelines
+2026-06-14T21:07:34: perf(bundle): enable tree-shaking
