@@ -11874,3 +11874,4 @@
 2026-06-14T21:07:34: perf(bundle): enable tree-shaking
 2026-06-14T21:36:59: fix(search): handle empty queries gracefully
 2026-06-14T21:42:36: refactor(auth): move auth logic to middleware
+2026-06-14T21:53:11: refactor(utils): remove unused helper functions
