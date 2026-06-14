@@ -11854,3 +11854,4 @@
 2026-06-14T11:01:05: feat(notifications): add push notification support
 2026-06-14T11:35:25: perf(deps): replace heavy library with lightweight
 2026-06-14T12:12:55: more stuff
+2026-06-14T12:14:25: fix(search): handle empty queries gracefully
