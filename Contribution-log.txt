@@ -11878,3 +11878,4 @@
 2026-06-14T22:01:55: feat(ui): implement dark mode toggle
 2026-06-14T23:00:19: refactor(ui): split large component into smaller ones
 2026-06-14T23:27:44: polishing
+2026-06-14T23:42:43: refactor(code): replace hardcoded constants
