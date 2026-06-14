@@ -11873,3 +11873,4 @@
 2026-06-14T20:28:14: docs(contrib): add contribution guidelines
 2026-06-14T21:07:34: perf(bundle): enable tree-shaking
 2026-06-14T21:36:59: fix(search): handle empty queries gracefully
+2026-06-14T21:42:36: refactor(auth): move auth logic to middleware
