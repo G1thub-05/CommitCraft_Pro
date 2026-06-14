@@ -11843,3 +11843,4 @@
 2026-06-14T06:12:50: feat(cart): add 'save for later' functionality
 2026-06-14T06:22:01: feat(email): integrate SendGrid
 2026-06-14T06:40:50: refactor(ui): split large component into smaller ones
+2026-06-14T06:46:18: docs(contrib): add contribution guidelines
