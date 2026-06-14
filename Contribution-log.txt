@@ -11841,3 +11841,4 @@
 2026-06-14T04:40:52: docs(changelog): add release notes for v1.2.0
 2026-06-14T05:55:05: wip
 2026-06-14T06:12:50: feat(cart): add 'save for later' functionality
+2026-06-14T06:22:01: feat(email): integrate SendGrid
