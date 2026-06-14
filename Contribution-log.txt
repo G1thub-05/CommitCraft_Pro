@@ -11862,3 +11862,4 @@
 2026-06-14T15:06:29: docs(style): fix typos in README
 2026-06-14T15:07:36: chore(assets): remove unused icons
 2026-06-14T15:12:34: ez patch
+2026-06-14T15:31:34: docs(readme): add project badges
