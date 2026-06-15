@@ -11883,3 +11883,4 @@
 2026-06-15T05:18:37: fix(cart): resolve state mismatch
 2026-06-15T07:34:14: refactor(db): extract repository layer
 2026-06-15T10:17:36: fix(css): fix z-index conflict in header
+2026-06-15T11:27:22: refactor(code): replace hardcoded constants
