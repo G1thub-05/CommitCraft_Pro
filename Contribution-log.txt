@@ -11885,3 +11885,4 @@
 2026-06-15T10:17:36: fix(css): fix z-index conflict in header
 2026-06-15T11:27:22: refactor(code): replace hardcoded constants
 2026-06-15T12:16:28: typo
+2026-06-15T14:20:55: fix(auth): resolve race condition in token refresh
