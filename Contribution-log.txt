@@ -11894,3 +11894,4 @@
 2026-06-16T01:33:53: fix(logs): suppress sensitive data in console
 2026-06-16T02:56:04: refactor(db): extract repository layer
 2026-06-16T06:40:02: chore(lint): fix pre-commit hook errors
+2026-06-16T08:34:27: refactor(auth): move auth logic to middleware
