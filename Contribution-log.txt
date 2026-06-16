@@ -11905,3 +11905,4 @@
 2026-06-16T23:02:32: more stuff
 2026-06-16T23:25:43: perf(render): memoize expensive components
 2026-06-16T23:27:51: fix(api): correct calculation error in tax module
+2026-06-17T01:06:33: docs(changelog): add release notes for v1.2.0
