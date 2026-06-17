@@ -11914,3 +11914,4 @@
 2026-06-17T20:02:11: docs(readme): add setup instructions
 2026-06-17T20:35:10: polishing
 2026-06-17T20:52:54: oops
+2026-06-18T01:00:43: fix(ui): fix overflow issue on mobile
