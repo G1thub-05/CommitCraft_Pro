@@ -11908,3 +11908,4 @@
 2026-06-17T01:06:33: docs(changelog): add release notes for v1.2.0
 2026-06-17T02:55:00: refactor(nav): simplify routing logic
 2026-06-17T03:36:21: perf(network): enable gzip compression
+2026-06-17T13:15:10: perf(render): memoize expensive components
