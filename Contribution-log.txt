@@ -11921,3 +11921,4 @@
 2026-06-18T06:55:27: fix(api): fix incorrect status code on 404
 2026-06-18T08:42:34: docs(readme): add setup instructions
 2026-06-18T12:51:11: more stuff
+2026-06-18T15:50:45: fix(db): prevent duplicate user insertion
