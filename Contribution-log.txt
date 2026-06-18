@@ -11925,3 +11925,4 @@
 2026-06-18T17:19:59: feat(map): integrate Google Maps API
 2026-06-18T20:39:32: docs(changelog): add release notes for v1.2.0
 2026-06-18T22:11:43: perf(render): memoize expensive components
+2026-06-19T00:20:25: refactor(db): extract repository layer
