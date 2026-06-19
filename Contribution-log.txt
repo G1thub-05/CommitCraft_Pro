@@ -11945,3 +11945,4 @@
 2026-06-19T12:17:37: refactor(db): extract repository layer
 2026-06-19T13:10:34: perf(assets): compress static images
 2026-06-19T15:16:08: wip
+2026-06-19T16:15:14: refactor(nav): simplify routing logic
