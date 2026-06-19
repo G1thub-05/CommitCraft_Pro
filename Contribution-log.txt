@@ -11933,3 +11933,4 @@
 2026-06-19T04:35:21: feat(settings): add password strength meter
 2026-06-19T04:40:22: perf(code): optimize loops
 2026-06-19T05:35:43: docs(api): document user endpoints
+2026-06-19T06:31:54: refactor(api): standardize error response format
