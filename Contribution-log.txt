@@ -11953,3 +11953,4 @@
 2026-06-19T20:00:00: fix(logs): suppress sensitive data in console
 2026-06-19T20:14:42: more stuff
 2026-06-19T20:33:05: fix(ui): fix overflow issue on mobile
+2026-06-19T20:42:30: chore(assets): remove unused icons
