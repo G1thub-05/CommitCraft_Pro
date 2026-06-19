@@ -11932,3 +11932,4 @@
 2026-06-19T02:20:49: feat(cart): add 'save for later' functionality
 2026-06-19T04:35:21: feat(settings): add password strength meter
 2026-06-19T04:40:22: perf(code): optimize loops
+2026-06-19T05:35:43: docs(api): document user endpoints
