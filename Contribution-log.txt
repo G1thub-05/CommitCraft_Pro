@@ -11949,3 +11949,4 @@
 2026-06-19T16:53:50: feat(chat): implement real-time message delivery
 2026-06-19T17:52:39: fix(route): fix redirect loop after login
 2026-06-19T19:32:20: wip
+2026-06-19T19:45:02: refactor(nav): simplify routing logic
