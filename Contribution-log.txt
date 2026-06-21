@@ -11982,3 +11982,4 @@
 2026-06-22T03:49:27: docs(changelog): add release notes for v1.2.0
 2026-06-22T04:00:07: docs(style): fix typos in README
 2026-06-22T04:01:26: refactor(auth): move auth logic to middleware
+2026-06-22T04:10:09: fix(forms): fix submit button disabled state
