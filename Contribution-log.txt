@@ -11966,3 +11966,4 @@
 2026-06-21T07:09:03: typo
 2026-06-21T07:48:51: docs(readme): add setup instructions
 2026-06-21T08:49:50: feat(filter): add price range filter
+2026-06-21T10:43:01: perf(query): reduce database fetch operations
