@@ -11979,3 +11979,4 @@
 2026-06-22T02:34:54: refactor(model): optimize data structures
 2026-06-22T02:58:24: refactor(nav): simplify routing logic
 2026-06-22T03:14:09: refactor(model): optimize data structures
+2026-06-22T03:49:27: docs(changelog): add release notes for v1.2.0
