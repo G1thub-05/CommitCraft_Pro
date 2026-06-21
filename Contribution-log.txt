@@ -11964,3 +11964,4 @@
 2026-06-21T05:21:58: docs(contrib): add contribution guidelines
 2026-06-21T06:35:40: fix(api): fix incorrect status code on 404
 2026-06-21T07:09:03: typo
+2026-06-21T07:48:51: docs(readme): add setup instructions
