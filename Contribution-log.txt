@@ -11973,3 +11973,4 @@
 2026-06-21T23:46:33: fix(css): fix z-index conflict in header
 2026-06-22T00:50:11: docs(config): document environment configuration
 2026-06-22T01:03:29: refactor(db): extract repository layer
+2026-06-22T01:29:33: feat(profile): allow users to upload avatar
