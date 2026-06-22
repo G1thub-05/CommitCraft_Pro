@@ -12023,3 +12023,4 @@
 2026-06-22T22:19:47: feat(notifications): add push notification support
 2026-06-22T22:30:18: polishing
 2026-06-23T00:42:39: final touch
+2026-06-23T03:28:05: fix(validation): allow special chars in username
