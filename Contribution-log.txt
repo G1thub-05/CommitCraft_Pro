@@ -11987,3 +11987,4 @@
 2026-06-22T06:09:34: fix(route): fix redirect loop after login
 2026-06-22T07:08:35: feat(ui): implement dark mode toggle
 2026-06-22T08:04:45: feat(api): add support for OAuth2 login
+2026-06-22T08:07:02: fix(route): fix redirect loop after login
