@@ -12010,3 +12010,4 @@
 2026-06-22T15:11:43: chore(husky): add commit-msg linting
 2026-06-22T15:13:26: feat(export): add CSV export for reports
 2026-06-22T16:15:08: minor tweaks
+2026-06-22T16:21:56: perf(api): cache responses for public routes
