@@ -12006,3 +12006,4 @@
 2026-06-22T13:41:05: refactor(db): extract repository layer
 2026-06-22T14:10:22: refactor(css): migrate to CSS variables
 2026-06-22T14:33:22: refactor(css): migrate to CSS variables
+2026-06-22T14:33:28: feat(api): add support for OAuth2 login
