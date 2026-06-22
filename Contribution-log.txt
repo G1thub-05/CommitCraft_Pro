@@ -12012,3 +12012,4 @@
 2026-06-22T16:15:08: minor tweaks
 2026-06-22T16:21:56: perf(api): cache responses for public routes
 2026-06-22T16:55:21: docs(setup): clarify local environment variables
+2026-06-22T17:32:27: refactor(ui): split large component into smaller ones
