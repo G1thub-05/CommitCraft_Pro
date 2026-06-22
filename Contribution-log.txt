@@ -11984,3 +11984,4 @@
 2026-06-22T04:01:26: refactor(auth): move auth logic to middleware
 2026-06-22T04:10:09: fix(forms): fix submit button disabled state
 2026-06-22T04:18:57: more stuff
+2026-06-22T06:09:34: fix(route): fix redirect loop after login
