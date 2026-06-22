@@ -12008,3 +12008,4 @@
 2026-06-22T14:33:22: refactor(css): migrate to CSS variables
 2026-06-22T14:33:28: feat(api): add support for OAuth2 login
 2026-06-22T15:11:43: chore(husky): add commit-msg linting
+2026-06-22T15:13:26: feat(export): add CSV export for reports
