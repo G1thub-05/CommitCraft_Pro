@@ -12014,3 +12014,4 @@
 2026-06-22T16:55:21: docs(setup): clarify local environment variables
 2026-06-22T17:32:27: refactor(ui): split large component into smaller ones
 2026-06-22T17:39:02: docs(changelog): add release notes for v1.2.0
+2026-06-22T19:10:39: refactor(ui): split large component into smaller ones
