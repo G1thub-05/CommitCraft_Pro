@@ -12030,3 +12030,4 @@
 2026-06-23T15:34:51: chore(build): remove legacy scripts
 2026-06-23T18:32:31: feat(api): add support for OAuth2 login
 2026-06-23T18:46:21: docs(setup): clarify local environment variables
+2026-06-23T19:28:03: feat(api): add support for OAuth2 login
