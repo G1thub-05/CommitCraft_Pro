@@ -12047,3 +12047,4 @@
 2026-06-25T12:36:20: cleanup
 2026-06-25T15:25:12: perf(render): memoize expensive components
 2026-06-25T15:33:26: feat(api): add support for OAuth2 login
+2026-06-25T16:32:57: refactor(css): migrate to CSS variables
