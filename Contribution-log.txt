@@ -12051,3 +12051,4 @@
 2026-06-25T23:33:57: perf(assets): compress static images
 2026-06-26T04:42:44: updates
 2026-06-26T15:32:28: chore(config): update tailwind.config.js
+2026-06-27T01:10:47: fix(i18n): fix broken string interpolation
