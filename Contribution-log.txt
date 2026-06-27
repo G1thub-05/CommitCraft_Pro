@@ -12078,3 +12078,4 @@
 2026-06-27T13:39:23: cleanup
 2026-06-27T14:19:37: fix(forms): fix submit button disabled state
 2026-06-27T14:24:21: quick fix
+2026-06-27T14:35:43: perf(network): enable gzip compression
