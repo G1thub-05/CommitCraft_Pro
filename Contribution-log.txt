@@ -12065,3 +12065,4 @@
 2026-06-27T06:52:17: docs(config): document environment configuration
 2026-06-27T07:36:40: refactor(utils): remove unused helper functions
 2026-06-27T08:15:57: chore(lint): fix pre-commit hook errors
+2026-06-27T08:27:55: fix(search): handle empty queries gracefully
