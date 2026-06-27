@@ -12061,3 +12061,4 @@
 2026-06-27T05:57:55: perf(deps): replace heavy library with lightweight
 2026-06-27T06:03:53: docs(style): fix typos in README
 2026-06-27T06:07:11: feat(api): add support for OAuth2 login
+2026-06-27T06:25:54: feat(cart): add 'save for later' functionality
