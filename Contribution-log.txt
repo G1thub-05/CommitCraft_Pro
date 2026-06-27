@@ -12067,3 +12067,4 @@
 2026-06-27T08:15:57: chore(lint): fix pre-commit hook errors
 2026-06-27T08:27:55: fix(search): handle empty queries gracefully
 2026-06-27T08:28:45: chore(lint): fix pre-commit hook errors
+2026-06-27T08:38:51: perf(assets): compress static images
