@@ -12076,3 +12076,4 @@
 2026-06-27T12:45:46: feat(api): add support for OAuth2 login
 2026-06-27T13:12:31: refactor(code): replace hardcoded constants
 2026-06-27T13:39:23: cleanup
+2026-06-27T14:19:37: fix(forms): fix submit button disabled state
