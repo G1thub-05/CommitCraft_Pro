@@ -12072,3 +12072,4 @@
 2026-06-27T09:40:41: more stuff
 2026-06-27T10:03:33: just committing
 2026-06-27T10:25:27: refactor(model): optimize data structures
+2026-06-27T11:21:36: docs(changelog): add release notes for v1.2.0
