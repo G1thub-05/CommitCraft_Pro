@@ -12075,3 +12075,4 @@
 2026-06-27T11:21:36: docs(changelog): add release notes for v1.2.0
 2026-06-27T12:45:46: feat(api): add support for OAuth2 login
 2026-06-27T13:12:31: refactor(code): replace hardcoded constants
+2026-06-27T13:39:23: cleanup
