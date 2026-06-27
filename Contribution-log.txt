@@ -12073,3 +12073,4 @@
 2026-06-27T10:03:33: just committing
 2026-06-27T10:25:27: refactor(model): optimize data structures
 2026-06-27T11:21:36: docs(changelog): add release notes for v1.2.0
+2026-06-27T12:45:46: feat(api): add support for OAuth2 login
