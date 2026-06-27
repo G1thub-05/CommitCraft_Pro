@@ -12092,3 +12092,4 @@
 2026-06-27T19:56:16: perf(db): add index to email column
 2026-06-27T19:56:17: perf(bundle): enable tree-shaking
 2026-06-27T19:56:25: chore(config): update tailwind.config.js
+2026-06-27T20:08:57: perf(bundle): enable tree-shaking
