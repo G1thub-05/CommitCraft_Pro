@@ -12096,3 +12096,4 @@
 2026-06-27T20:57:02: refactor(api): standardize error response format
 2026-06-27T21:02:07: bug hunting
 2026-06-27T21:13:07: bug hunting
+2026-06-27T22:03:44: chore(husky): add commit-msg linting
