@@ -12103,3 +12103,4 @@
 2026-06-28T14:38:03: refactor(api): standardize error response format
 2026-06-28T21:57:39: ez patch
 2026-06-28T22:49:56: fix(css): fix z-index conflict in header
+2026-06-29T09:20:03: perf(ui): lazy load images
