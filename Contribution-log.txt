@@ -12134,3 +12134,4 @@
 2026-07-01T12:28:08: minor tweaks
 2026-07-01T13:07:55: perf(deps): replace heavy library with lightweight
 2026-07-01T13:49:16: docs(setup): clarify local environment variables
+2026-07-01T14:34:42: fix(logs): suppress sensitive data in console
