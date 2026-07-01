@@ -12130,3 +12130,4 @@
 2026-07-01T11:21:58: feat(map): integrate Google Maps API
 2026-07-01T11:46:55: wip
 2026-07-01T11:56:25: perf(api): cache responses for public routes
+2026-07-01T12:17:28: fix(css): fix z-index conflict in header
