@@ -12145,3 +12145,4 @@
 2026-07-01T19:08:45: fix(i18n): fix broken string interpolation
 2026-07-01T19:13:01: perf(api): cache responses for public routes
 2026-07-01T19:30:10: feat(filter): add price range filter
+2026-07-01T19:34:11: chore(lint): fix pre-commit hook errors
