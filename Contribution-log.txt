@@ -12129,3 +12129,4 @@
 2026-07-01T10:17:15: ez patch
 2026-07-01T11:21:58: feat(map): integrate Google Maps API
 2026-07-01T11:46:55: wip
+2026-07-01T11:56:25: perf(api): cache responses for public routes
