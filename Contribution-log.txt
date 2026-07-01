@@ -12146,3 +12146,4 @@
 2026-07-01T19:13:01: perf(api): cache responses for public routes
 2026-07-01T19:30:10: feat(filter): add price range filter
 2026-07-01T19:34:11: chore(lint): fix pre-commit hook errors
+2026-07-01T21:50:05: docs(readme): add setup instructions
