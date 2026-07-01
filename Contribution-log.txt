@@ -12137,3 +12137,4 @@
 2026-07-01T14:34:42: fix(logs): suppress sensitive data in console
 2026-07-01T15:56:09: refactor(utils): remove unused helper functions
 2026-07-01T15:58:12: refactor(nav): simplify routing logic
+2026-07-01T15:58:25: feat(export): add CSV export for reports
