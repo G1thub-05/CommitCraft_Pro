@@ -12160,3 +12160,4 @@
 2026-07-02T02:12:40: feat(email): integrate SendGrid
 2026-07-02T02:44:32: perf(query): reduce database fetch operations
 2026-07-02T03:02:22: refactor(css): migrate to CSS variables
+2026-07-02T03:29:24: refactor(db): extract repository layer
