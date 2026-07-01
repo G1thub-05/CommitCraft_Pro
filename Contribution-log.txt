@@ -12149,3 +12149,4 @@
 2026-07-01T21:50:05: docs(readme): add setup instructions
 2026-07-01T22:08:05: refactor(api): standardize error response format
 2026-07-01T22:36:50: perf(render): memoize expensive components
+2026-07-01T22:45:08: docs(api): document user endpoints
