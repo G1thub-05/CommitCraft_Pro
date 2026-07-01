@@ -12121,3 +12121,4 @@
 2026-07-01T05:00:31: docs(architecture): add component diagram
 2026-07-01T06:30:44: polishing
 2026-07-01T07:12:04: perf(deps): replace heavy library with lightweight
+2026-07-01T07:15:18: perf(db): add index to email column
