@@ -12162,3 +12162,4 @@
 2026-07-02T03:02:22: refactor(css): migrate to CSS variables
 2026-07-02T03:29:24: refactor(db): extract repository layer
 2026-07-02T05:25:02: chore(husky): add commit-msg linting
+2026-07-02T05:39:15: feat(api): add support for OAuth2 login
