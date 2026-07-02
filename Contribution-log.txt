@@ -12197,3 +12197,4 @@
 2026-07-02T20:03:23: oops
 2026-07-02T20:45:19: oops
 2026-07-02T21:17:24: just committing
+2026-07-02T22:16:59: refactor(db): extract repository layer
