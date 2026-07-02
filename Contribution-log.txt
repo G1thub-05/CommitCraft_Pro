@@ -12201,3 +12201,4 @@
 2026-07-02T22:20:56: refactor(code): replace hardcoded constants
 2026-07-02T22:27:16: feat(api): add support for OAuth2 login
 2026-07-02T22:34:43: more stuff
+2026-07-02T22:44:48: feat(profile): allow users to upload avatar
