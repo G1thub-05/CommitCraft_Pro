@@ -12174,3 +12174,4 @@
 2026-07-02T09:25:05: polishing
 2026-07-02T09:39:33: docs(readme): add project badges
 2026-07-02T10:20:24: more stuff
+2026-07-02T10:49:18: perf(ui): lazy load images
