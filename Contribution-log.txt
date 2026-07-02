@@ -12179,3 +12179,4 @@
 2026-07-02T11:11:02: fix(api): correct calculation error in tax module
 2026-07-02T11:59:42: chore(git): update .gitignore
 2026-07-02T13:08:26: fix(deps): update vulnerable library version
+2026-07-02T13:11:12: refactor(nav): simplify routing logic
