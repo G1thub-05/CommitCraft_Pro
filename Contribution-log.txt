@@ -12229,3 +12229,4 @@
 2026-07-06T00:32:33: fix(search): handle empty queries gracefully
 2026-07-06T01:55:08: updates
 2026-07-06T02:08:50: refactor(db): extract repository layer
+2026-07-06T03:13:11: perf(bundle): enable tree-shaking
