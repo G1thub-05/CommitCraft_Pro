@@ -12224,3 +12224,4 @@
 2026-07-04T20:00:12: refactor(db): extract repository layer
 2026-07-05T12:33:53: perf(network): enable gzip compression
 2026-07-05T18:51:50: cleanup
+2026-07-05T20:46:12: docs(style): fix typos in README
