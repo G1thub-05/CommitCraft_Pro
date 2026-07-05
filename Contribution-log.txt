@@ -12232,3 +12232,4 @@
 2026-07-06T03:13:11: perf(bundle): enable tree-shaking
 2026-07-06T03:40:03: perf(ui): lazy load images
 2026-07-06T04:11:53: feat(notifications): add push notification support
+2026-07-06T04:51:47: docs(setup): clarify local environment variables
