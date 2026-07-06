@@ -12257,3 +12257,4 @@
 2026-07-06T20:48:48: refactor(model): optimize data structures
 2026-07-06T21:09:07: perf(ui): lazy load images
 2026-07-06T21:52:23: docs(api): document user endpoints
+2026-07-06T22:09:02: feat(cart): add 'save for later' functionality
