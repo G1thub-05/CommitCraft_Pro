@@ -12258,3 +12258,4 @@
 2026-07-06T21:09:07: perf(ui): lazy load images
 2026-07-06T21:52:23: docs(api): document user endpoints
 2026-07-06T22:09:02: feat(cart): add 'save for later' functionality
+2026-07-06T22:55:17: perf(db): add index to email column
