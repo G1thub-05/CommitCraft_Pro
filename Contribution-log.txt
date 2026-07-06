@@ -12235,3 +12235,4 @@
 2026-07-06T04:51:47: docs(setup): clarify local environment variables
 2026-07-06T05:30:34: more stuff
 2026-07-06T05:51:04: chore(build): remove legacy scripts
+2026-07-06T05:55:09: fix(logs): suppress sensitive data in console
