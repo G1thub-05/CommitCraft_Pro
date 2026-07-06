@@ -12240,3 +12240,4 @@
 2026-07-06T07:42:00: typo
 2026-07-06T08:02:41: final touch
 2026-07-06T08:04:32: docs(changelog): add release notes for v1.2.0
+2026-07-06T08:05:21: chore(git): update .gitignore
