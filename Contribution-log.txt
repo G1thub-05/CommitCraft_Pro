@@ -12267,3 +12267,4 @@
 2026-07-07T04:48:54: fix(auth): resolve race condition in token refresh
 2026-07-07T07:17:12: docs(readme): add project badges
 2026-07-07T09:06:21: chore(assets): remove unused icons
+2026-07-07T10:49:41: refactor(utils): remove unused helper functions
