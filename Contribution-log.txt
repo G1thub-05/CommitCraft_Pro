@@ -12279,3 +12279,4 @@
 2026-07-09T02:21:08: wip
 2026-07-09T03:41:26: ez patch
 2026-07-09T05:28:56: fix(api): fix incorrect status code on 404
+2026-07-09T07:44:43: perf(network): enable gzip compression
