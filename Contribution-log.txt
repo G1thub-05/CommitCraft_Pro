@@ -12285,3 +12285,4 @@
 2026-07-09T14:14:46: feat(profile): allow users to upload avatar
 2026-07-09T14:33:56: fix(api): correct calculation error in tax module
 2026-07-09T15:29:15: refactor(ui): split large component into smaller ones
+2026-07-09T20:06:57: fix(db): prevent duplicate user insertion
