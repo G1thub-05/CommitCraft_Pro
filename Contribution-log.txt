@@ -12300,3 +12300,4 @@
 2026-07-10T17:19:37: refactor(db): extract repository layer
 2026-07-10T19:57:55: fix(css): fix z-index conflict in header
 2026-07-10T22:30:26: perf(ui): lazy load images
+2026-07-10T23:05:14: docs(changelog): add release notes for v1.2.0
