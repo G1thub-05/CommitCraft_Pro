@@ -12303,3 +12303,4 @@
 2026-07-10T23:05:14: docs(changelog): add release notes for v1.2.0
 2026-07-10T23:26:55: fix(i18n): fix broken string interpolation
 2026-07-11T01:42:30: feat(settings): add password strength meter
+2026-07-11T02:57:57: perf(db): add index to email column
