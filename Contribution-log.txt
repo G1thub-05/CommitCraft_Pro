@@ -12306,3 +12306,4 @@
 2026-07-11T02:57:57: perf(db): add index to email column
 2026-07-11T04:02:21: feat(chat): implement real-time message delivery
 2026-07-11T04:14:43: fix(validation): allow special chars in username
+2026-07-11T12:29:45: docs(style): fix typos in README
