@@ -12320,3 +12320,4 @@
 2026-07-12T00:58:26: final touch
 2026-07-12T01:57:46: feat(ui): implement dark mode toggle
 2026-07-12T02:29:19: fix(forms): fix submit button disabled state
+2026-07-12T02:29:59: feat(export): add CSV export for reports
