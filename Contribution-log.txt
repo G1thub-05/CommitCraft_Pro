@@ -12308,3 +12308,4 @@
 2026-07-11T04:14:43: fix(validation): allow special chars in username
 2026-07-11T12:29:45: docs(style): fix typos in README
 2026-07-11T13:47:20: wip
+2026-07-11T14:20:09: fix(route): fix redirect loop after login
