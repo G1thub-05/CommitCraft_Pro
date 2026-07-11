@@ -12310,3 +12310,4 @@
 2026-07-11T13:47:20: wip
 2026-07-11T14:20:09: fix(route): fix redirect loop after login
 2026-07-11T14:54:44: refactor(db): extract repository layer
+2026-07-11T15:40:58: minor tweaks
