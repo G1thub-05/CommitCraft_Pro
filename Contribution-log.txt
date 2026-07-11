@@ -12313,3 +12313,4 @@
 2026-07-11T15:40:58: minor tweaks
 2026-07-11T18:53:04: minor tweaks
 2026-07-11T19:17:24: refactor(utils): remove unused helper functions
+2026-07-11T23:52:08: chore(husky): add commit-msg linting
