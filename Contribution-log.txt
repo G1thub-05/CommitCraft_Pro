@@ -12326,3 +12326,4 @@
 2026-07-12T03:17:49: refactor(utils): remove unused helper functions
 2026-07-12T03:44:21: wip
 2026-07-12T03:47:43: docs(license): update copyright year
+2026-07-12T04:06:40: feat(filter): add price range filter
