@@ -12343,3 +12343,4 @@
 2026-07-12T09:07:19: final touch
 2026-07-12T10:28:10: more stuff
 2026-07-12T10:40:35: feat(dashboard): add activity summary widget
+2026-07-12T11:14:23: fix(validation): allow special chars in username
