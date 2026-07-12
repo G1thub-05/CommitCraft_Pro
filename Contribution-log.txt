@@ -12332,3 +12332,4 @@
 2026-07-12T05:15:56: docs(style): fix typos in README
 2026-07-12T05:35:35: cleanup
 2026-07-12T05:38:51: perf(render): memoize expensive components
+2026-07-12T06:43:05: perf(bundle): enable tree-shaking
