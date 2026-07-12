@@ -12367,3 +12367,4 @@
 2026-07-12T20:43:01: just committing
 2026-07-12T21:47:58: cleanup
 2026-07-12T22:14:21: final touch
+2026-07-12T23:03:08: perf(render): memoize expensive components
