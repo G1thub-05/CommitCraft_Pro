@@ -12356,3 +12356,4 @@
 2026-07-12T14:40:21: perf(ui): lazy load images
 2026-07-12T15:31:52: docs(readme): add setup instructions
 2026-07-12T15:33:57: fix(api): fix incorrect status code on 404
+2026-07-12T16:22:56: refactor(db): extract repository layer
