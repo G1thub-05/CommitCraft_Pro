@@ -12331,3 +12331,4 @@
 2026-07-12T05:11:40: feat(search): implement fuzzy search
 2026-07-12T05:15:56: docs(style): fix typos in README
 2026-07-12T05:35:35: cleanup
+2026-07-12T05:38:51: perf(render): memoize expensive components
