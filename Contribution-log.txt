@@ -12351,3 +12351,4 @@
 2026-07-12T13:04:34: typo
 2026-07-12T13:04:36: refactor(css): migrate to CSS variables
 2026-07-12T13:18:16: docs(setup): clarify local environment variables
+2026-07-12T14:03:59: feat(dashboard): add activity summary widget
