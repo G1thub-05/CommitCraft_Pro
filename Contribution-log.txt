@@ -12383,3 +12383,4 @@
 2026-07-14T15:02:25: refactor(api): standardize error response format
 2026-07-14T16:58:54: fix(api): fix incorrect status code on 404
 2026-07-14T19:05:07: feat(export): add CSV export for reports
+2026-07-14T21:24:51: fix(css): fix z-index conflict in header
