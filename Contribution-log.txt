@@ -12380,3 +12380,4 @@
 2026-07-14T09:20:13: perf(api): cache responses for public routes
 2026-07-14T11:56:06: feat(filter): add price range filter
 2026-07-14T12:10:55: docs(architecture): add component diagram
+2026-07-14T15:02:25: refactor(api): standardize error response format
