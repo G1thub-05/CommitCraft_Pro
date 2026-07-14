@@ -12381,3 +12381,4 @@
 2026-07-14T11:56:06: feat(filter): add price range filter
 2026-07-14T12:10:55: docs(architecture): add component diagram
 2026-07-14T15:02:25: refactor(api): standardize error response format
+2026-07-14T16:58:54: fix(api): fix incorrect status code on 404
