@@ -12386,3 +12386,4 @@
 2026-07-14T21:24:51: fix(css): fix z-index conflict in header
 2026-07-14T23:43:17: perf(db): add index to email column
 2026-07-15T01:06:39: feat(notifications): add push notification support
+2026-07-15T01:32:32: docs(style): fix typos in README
