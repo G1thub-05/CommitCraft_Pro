@@ -12393,3 +12393,4 @@
 2026-07-15T08:13:21: feat(profile): allow users to upload avatar
 2026-07-15T11:04:41: docs(readme): add setup instructions
 2026-07-15T14:11:34: perf(query): reduce database fetch operations
+2026-07-15T17:02:35: refactor(css): migrate to CSS variables
