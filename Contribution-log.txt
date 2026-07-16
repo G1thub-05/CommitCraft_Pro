@@ -12406,3 +12406,4 @@
 2026-07-16T17:02:18: refactor(auth): move auth logic to middleware
 2026-07-16T17:54:26: bug hunting
 2026-07-16T20:35:06: feat(notifications): add push notification support
+2026-07-16T21:25:46: fix(api): fix incorrect status code on 404
