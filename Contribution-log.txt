@@ -12411,3 +12411,4 @@
 2026-07-17T02:46:12: minor tweaks
 2026-07-17T03:40:01: fix(css): fix z-index conflict in header
 2026-07-17T03:47:54: docs(style): fix typos in README
+2026-07-17T03:52:35: refactor(db): extract repository layer
