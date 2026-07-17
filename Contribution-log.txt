@@ -12419,3 +12419,4 @@
 2026-07-17T06:34:42: feat(dashboard): add activity summary widget
 2026-07-17T06:36:57: refactor(db): extract repository layer
 2026-07-17T06:55:39: feat(cart): add 'save for later' functionality
+2026-07-17T07:48:06: perf(db): add index to email column
