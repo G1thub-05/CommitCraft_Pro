@@ -12431,3 +12431,4 @@
 2026-07-17T11:52:38: refactor(nav): simplify routing logic
 2026-07-17T11:55:45: perf(network): enable gzip compression
 2026-07-17T12:08:53: typo
+2026-07-17T12:34:44: perf(bundle): enable tree-shaking
