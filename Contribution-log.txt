@@ -12429,3 +12429,4 @@
 2026-07-17T11:30:41: refactor(css): migrate to CSS variables
 2026-07-17T11:39:32: refactor(code): replace hardcoded constants
 2026-07-17T11:52:38: refactor(nav): simplify routing logic
+2026-07-17T11:55:45: perf(network): enable gzip compression
