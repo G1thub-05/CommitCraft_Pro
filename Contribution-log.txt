@@ -12428,3 +12428,4 @@
 2026-07-17T10:19:42: refactor(model): optimize data structures
 2026-07-17T11:30:41: refactor(css): migrate to CSS variables
 2026-07-17T11:39:32: refactor(code): replace hardcoded constants
+2026-07-17T11:52:38: refactor(nav): simplify routing logic
