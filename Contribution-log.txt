@@ -12433,3 +12433,4 @@
 2026-07-17T12:08:53: typo
 2026-07-17T12:34:44: perf(bundle): enable tree-shaking
 2026-07-17T12:39:45: chore(deps-dev): update jest to latest
+2026-07-17T12:55:05: docs(license): update copyright year
