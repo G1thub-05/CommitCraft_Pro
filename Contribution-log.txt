@@ -12454,3 +12454,4 @@
 2026-07-17T23:31:32: feat(ui): implement dark mode toggle
 2026-07-18T00:17:20: docs(setup): clarify local environment variables
 2026-07-18T08:55:30: fix(perf): resolve memory leak in data stream
+2026-07-18T15:38:03: refactor(auth): move auth logic to middleware
