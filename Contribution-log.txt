@@ -12472,3 +12472,4 @@
 2026-07-20T20:14:52: docs(style): fix typos in README
 2026-07-20T21:18:38: fix(i18n): fix broken string interpolation
 2026-07-20T21:48:36: refactor(model): optimize data structures
+2026-07-21T00:23:12: refactor(nav): simplify routing logic
