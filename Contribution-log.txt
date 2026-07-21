@@ -12487,3 +12487,4 @@
 2026-07-22T00:52:54: feat(email): integrate SendGrid
 2026-07-22T01:11:00: fix(perf): resolve memory leak in data stream
 2026-07-22T01:13:33: refactor(api): standardize error response format
+2026-07-22T01:23:35: refactor(db): extract repository layer
