@@ -12491,3 +12491,4 @@
 2026-07-22T01:29:15: chore(config): update tailwind.config.js
 2026-07-22T01:46:47: feat(email): integrate SendGrid
 2026-07-22T02:12:41: minor tweaks
+2026-07-22T02:20:04: fix(db): prevent duplicate user insertion
