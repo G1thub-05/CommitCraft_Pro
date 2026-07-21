@@ -12484,3 +12484,4 @@
 2026-07-21T21:52:16: chore(ci): update build pipeline configuration
 2026-07-22T00:21:29: refactor(db): extract repository layer
 2026-07-22T00:29:55: perf(network): enable gzip compression
+2026-07-22T00:52:54: feat(email): integrate SendGrid
