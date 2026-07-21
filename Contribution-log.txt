@@ -12495,3 +12495,4 @@
 2026-07-22T02:49:45: chore(git): update .gitignore
 2026-07-22T03:16:16: perf(bundle): enable tree-shaking
 2026-07-22T04:29:59: feat(search): implement fuzzy search
+2026-07-22T04:38:24: perf(ui): lazy load images
