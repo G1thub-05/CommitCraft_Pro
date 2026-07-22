@@ -12518,3 +12518,4 @@
 2026-07-22T14:28:35: docs(architecture): add component diagram
 2026-07-22T14:29:51: fix(api): fix incorrect status code on 404
 2026-07-22T14:43:26: refactor(code): replace hardcoded constants
+2026-07-22T14:57:43: refactor(code): replace hardcoded constants
