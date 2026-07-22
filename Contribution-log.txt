@@ -12501,3 +12501,4 @@
 2026-07-22T05:27:01: fix(route): fix redirect loop after login
 2026-07-22T07:14:07: perf(bundle): enable tree-shaking
 2026-07-22T07:28:02: refactor(utils): remove unused helper functions
+2026-07-22T07:43:15: feat(profile): allow users to upload avatar
