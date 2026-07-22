@@ -12507,3 +12507,4 @@
 2026-07-22T08:39:26: docs(architecture): add component diagram
 2026-07-22T09:44:31: quick fix
 2026-07-22T11:01:08: oops
+2026-07-22T11:21:46: refactor(api): standardize error response format
