@@ -12509,3 +12509,4 @@
 2026-07-22T11:01:08: oops
 2026-07-22T11:21:46: refactor(api): standardize error response format
 2026-07-22T11:22:17: perf(query): reduce database fetch operations
+2026-07-22T11:52:02: fix(auth): resolve race condition in token refresh
