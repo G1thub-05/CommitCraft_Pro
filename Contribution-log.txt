@@ -12515,3 +12515,4 @@
 2026-07-22T13:07:31: refactor(auth): move auth logic to middleware
 2026-07-22T13:26:05: fix(i18n): fix broken string interpolation
 2026-07-22T13:43:50: bug hunting
+2026-07-22T14:28:35: docs(architecture): add component diagram
