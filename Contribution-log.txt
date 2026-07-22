@@ -12521,3 +12521,4 @@
 2026-07-22T14:57:43: refactor(code): replace hardcoded constants
 2026-07-22T14:58:32: chore(docker): update base image
 2026-07-22T16:09:09: fix(ui): fix overflow issue on mobile
+2026-07-22T16:14:59: fix(ui): fix overflow issue on mobile
