@@ -12556,3 +12556,4 @@
 2026-07-24T14:47:12: perf(db): add index to email column
 2026-07-24T15:15:46: bug hunting
 2026-07-24T20:10:04: typo
+2026-07-24T22:50:12: chore(husky): add commit-msg linting
