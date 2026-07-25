@@ -12590,3 +12590,4 @@
 2026-07-25T17:52:44: ez patch
 2026-07-25T18:54:49: refactor(service): improve dependency injection
 2026-07-25T19:02:12: perf(code): optimize loops
+2026-07-25T19:41:02: docs(contrib): add contribution guidelines
