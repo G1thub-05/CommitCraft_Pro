@@ -12583,3 +12583,4 @@
 2026-07-25T13:56:05: fix(auth): resolve race condition in token refresh
 2026-07-25T13:59:57: docs(api): document user endpoints
 2026-07-25T14:21:44: wip
+2026-07-25T14:51:28: perf(query): reduce database fetch operations
