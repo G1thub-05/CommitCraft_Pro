@@ -12571,3 +12571,4 @@
 2026-07-25T09:38:37: feat(auth): add user registration endpoint
 2026-07-25T09:44:24: oops
 2026-07-25T09:44:54: refactor(utils): remove unused helper functions
+2026-07-25T10:05:36: docs(changelog): add release notes for v1.2.0
