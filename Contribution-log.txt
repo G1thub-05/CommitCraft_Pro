@@ -12585,3 +12585,4 @@
 2026-07-25T14:21:44: wip
 2026-07-25T14:51:28: perf(query): reduce database fetch operations
 2026-07-25T16:32:13: ez patch
+2026-07-25T17:20:22: fix(i18n): fix broken string interpolation
