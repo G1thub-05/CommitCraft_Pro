@@ -12578,3 +12578,4 @@
 2026-07-25T12:06:17: feat(email): integrate SendGrid
 2026-07-25T12:13:42: refactor(css): migrate to CSS variables
 2026-07-25T13:26:52: feat(settings): add password strength meter
+2026-07-25T13:46:16: feat(dashboard): add activity summary widget
