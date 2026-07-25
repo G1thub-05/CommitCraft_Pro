@@ -12587,3 +12587,4 @@
 2026-07-25T16:32:13: ez patch
 2026-07-25T17:20:22: fix(i18n): fix broken string interpolation
 2026-07-25T17:31:28: fix(logs): suppress sensitive data in console
+2026-07-25T17:52:44: ez patch
