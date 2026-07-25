@@ -12581,3 +12581,4 @@
 2026-07-25T13:46:16: feat(dashboard): add activity summary widget
 2026-07-25T13:55:33: docs(architecture): add component diagram
 2026-07-25T13:56:05: fix(auth): resolve race condition in token refresh
+2026-07-25T13:59:57: docs(api): document user endpoints
