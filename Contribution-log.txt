@@ -12605,3 +12605,4 @@
 2026-07-26T08:02:48: docs(readme): add setup instructions
 2026-07-26T09:23:38: fix(search): handle empty queries gracefully
 2026-07-26T10:34:23: feat(chat): implement real-time message delivery
+2026-07-26T14:01:03: refactor(db): extract repository layer
