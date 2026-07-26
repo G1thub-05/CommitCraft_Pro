@@ -12616,3 +12616,4 @@
 2026-07-27T00:27:34: fix(search): handle empty queries gracefully
 2026-07-27T02:50:22: chore(deps): bump dependencies
 2026-07-27T04:02:11: docs(setup): clarify local environment variables
+2026-07-27T04:05:26: refactor(service): improve dependency injection
