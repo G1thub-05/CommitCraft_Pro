@@ -12611,3 +12611,4 @@
 2026-07-26T15:08:38: feat(dashboard): add activity summary widget
 2026-07-26T17:35:18: chore(deps-dev): update jest to latest
 2026-07-26T20:24:54: feat(cart): add 'save for later' functionality
+2026-07-26T23:06:07: refactor(nav): simplify routing logic
