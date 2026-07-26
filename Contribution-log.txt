@@ -12601,3 +12601,4 @@
 2026-07-26T02:14:25: refactor(auth): move auth logic to middleware
 2026-07-26T03:55:43: ez patch
 2026-07-26T04:51:58: updates
+2026-07-26T07:42:29: docs(readme): add project badges
