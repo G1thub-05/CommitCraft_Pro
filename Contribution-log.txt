@@ -12625,3 +12625,4 @@
 2026-07-27T18:52:57: refactor(service): improve dependency injection
 2026-07-27T21:05:11: fix(db): prevent duplicate user insertion
 2026-07-27T21:24:16: refactor(model): optimize data structures
+2026-07-27T22:56:45: perf(api): cache responses for public routes
