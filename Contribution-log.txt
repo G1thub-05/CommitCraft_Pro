@@ -12617,3 +12617,4 @@
 2026-07-27T02:50:22: chore(deps): bump dependencies
 2026-07-27T04:02:11: docs(setup): clarify local environment variables
 2026-07-27T04:05:26: refactor(service): improve dependency injection
+2026-07-27T06:19:08: refactor(ui): split large component into smaller ones
