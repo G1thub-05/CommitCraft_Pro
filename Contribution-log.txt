@@ -12618,3 +12618,4 @@
 2026-07-27T04:02:11: docs(setup): clarify local environment variables
 2026-07-27T04:05:26: refactor(service): improve dependency injection
 2026-07-27T06:19:08: refactor(ui): split large component into smaller ones
+2026-07-27T10:45:34: refactor(code): replace hardcoded constants
