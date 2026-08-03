@@ -12634,3 +12634,4 @@
 2026-08-03T04:03:24: quick fix
 2026-08-03T04:31:56: fix(perf): resolve memory leak in data stream
 2026-08-03T04:44:26: refactor(auth): move auth logic to middleware
+2026-08-03T10:26:21: fix(search): handle empty queries gracefully
