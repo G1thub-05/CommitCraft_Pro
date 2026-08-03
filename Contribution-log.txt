@@ -12636,3 +12636,4 @@
 2026-08-03T04:44:26: refactor(auth): move auth logic to middleware
 2026-08-03T10:26:21: fix(search): handle empty queries gracefully
 2026-08-03T10:33:56: docs(changelog): add release notes for v1.2.0
+2026-08-03T16:35:34: feat(search): implement fuzzy search
