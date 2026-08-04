@@ -12667,3 +12667,4 @@
 2026-08-04T20:12:02: fix(validation): allow special chars in username
 2026-08-04T20:33:43: cleanup
 2026-08-04T21:01:35: fix(forms): fix submit button disabled state
+2026-08-04T21:25:39: typo
