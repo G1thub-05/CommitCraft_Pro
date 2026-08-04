@@ -12674,3 +12674,4 @@
 2026-08-04T23:41:39: refactor(css): migrate to CSS variables
 2026-08-05T00:16:44: fix(api): fix incorrect status code on 404
 2026-08-05T00:25:01: ez patch
+2026-08-05T00:55:52: chore(husky): add commit-msg linting
