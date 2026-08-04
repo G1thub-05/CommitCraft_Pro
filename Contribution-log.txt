@@ -12682,3 +12682,4 @@
 2026-08-05T01:59:08: feat(map): integrate Google Maps API
 2026-08-05T02:17:16: refactor(css): migrate to CSS variables
 2026-08-05T02:18:08: refactor(api): standardize error response format
+2026-08-05T02:30:03: perf(api): cache responses for public routes
