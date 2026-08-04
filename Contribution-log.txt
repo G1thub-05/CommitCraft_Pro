@@ -12655,3 +12655,4 @@
 2026-08-04T09:43:29: fix(css): fix z-index conflict in header
 2026-08-04T10:17:45: fix(ui): fix overflow issue on mobile
 2026-08-04T10:17:56: feat(filter): add price range filter
+2026-08-04T11:36:19: refactor(service): improve dependency injection
