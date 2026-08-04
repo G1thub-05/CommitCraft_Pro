@@ -12672,3 +12672,4 @@
 2026-08-04T23:02:58: minor tweaks
 2026-08-04T23:16:25: refactor(utils): remove unused helper functions
 2026-08-04T23:41:39: refactor(css): migrate to CSS variables
+2026-08-05T00:16:44: fix(api): fix incorrect status code on 404
