@@ -12647,3 +12647,4 @@
 2026-08-04T05:56:11: refactor(code): replace hardcoded constants
 2026-08-04T06:05:28: refactor(db): extract repository layer
 2026-08-04T06:34:27: final touch
+2026-08-04T06:45:34: perf(api): cache responses for public routes
