@@ -12658,3 +12658,4 @@
 2026-08-04T11:36:19: refactor(service): improve dependency injection
 2026-08-04T11:44:22: chore(docker): update base image
 2026-08-04T12:07:28: perf(assets): compress static images
+2026-08-04T15:48:09: refactor(auth): move auth logic to middleware
