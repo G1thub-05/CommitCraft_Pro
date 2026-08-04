@@ -12670,3 +12670,4 @@
 2026-08-04T21:25:39: typo
 2026-08-04T22:36:33: refactor(code): replace hardcoded constants
 2026-08-04T23:02:58: minor tweaks
+2026-08-04T23:16:25: refactor(utils): remove unused helper functions
