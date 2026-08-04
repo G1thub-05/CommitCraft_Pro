@@ -12683,3 +12683,4 @@
 2026-08-05T02:17:16: refactor(css): migrate to CSS variables
 2026-08-05T02:18:08: refactor(api): standardize error response format
 2026-08-05T02:30:03: perf(api): cache responses for public routes
+2026-08-05T03:41:16: refactor(auth): move auth logic to middleware
