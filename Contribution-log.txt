@@ -12716,3 +12716,4 @@
 2026-08-05T17:01:34: feat(cart): add 'save for later' functionality
 2026-08-05T17:12:28: perf(deps): replace heavy library with lightweight
 2026-08-05T17:23:58: oops
+2026-08-05T17:41:08: refactor(code): replace hardcoded constants
