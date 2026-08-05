@@ -12719,3 +12719,4 @@
 2026-08-05T17:41:08: refactor(code): replace hardcoded constants
 2026-08-05T17:53:50: fix(forms): fix submit button disabled state
 2026-08-05T18:01:35: refactor(code): replace hardcoded constants
+2026-08-05T19:50:47: refactor(css): migrate to CSS variables
