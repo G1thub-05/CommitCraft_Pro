@@ -12704,3 +12704,4 @@
 2026-08-05T10:38:32: feat(settings): add password strength meter
 2026-08-05T10:39:48: feat(cart): add 'save for later' functionality
 2026-08-05T10:56:16: fix(ui): fix overflow issue on mobile
+2026-08-05T11:05:38: refactor(db): extract repository layer
