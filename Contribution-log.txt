@@ -12711,3 +12711,4 @@
 2026-08-05T14:19:39: chore(lint): fix pre-commit hook errors
 2026-08-05T15:32:36: just committing
 2026-08-05T15:33:56: perf(assets): compress static images
+2026-08-05T15:56:53: docs(api): document user endpoints
