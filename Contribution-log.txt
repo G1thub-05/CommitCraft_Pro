@@ -12691,3 +12691,4 @@
 2026-08-05T05:52:57: feat(api): add support for OAuth2 login
 2026-08-05T06:02:54: fix(api): correct calculation error in tax module
 2026-08-05T06:04:22: feat(profile): allow users to upload avatar
+2026-08-05T06:14:30: feat(dashboard): add activity summary widget
