@@ -12687,3 +12687,4 @@
 2026-08-05T04:02:10: feat(chat): implement real-time message delivery
 2026-08-05T05:03:37: refactor(api): standardize error response format
 2026-08-05T05:16:02: fix(api): fix incorrect status code on 404
+2026-08-05T05:30:28: fix(search): handle empty queries gracefully
