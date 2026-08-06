@@ -12741,3 +12741,4 @@
 2026-08-06T21:22:13: refactor(code): replace hardcoded constants
 2026-08-06T22:41:25: fix(search): handle empty queries gracefully
 2026-08-06T22:59:36: docs(setup): clarify local environment variables
+2026-08-06T23:52:53: perf(bundle): enable tree-shaking
