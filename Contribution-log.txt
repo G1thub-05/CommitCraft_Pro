@@ -12733,3 +12733,4 @@
 2026-08-06T05:01:40: docs(changelog): add release notes for v1.2.0
 2026-08-06T05:26:23: perf(api): cache responses for public routes
 2026-08-06T07:53:54: fix(i18n): fix broken string interpolation
+2026-08-06T08:13:02: chore(docker): update base image
