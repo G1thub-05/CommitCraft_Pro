@@ -12753,3 +12753,4 @@
 2026-08-07T07:51:57: chore(assets): remove unused icons
 2026-08-07T08:30:50: docs(architecture): add component diagram
 2026-08-07T09:34:16: refactor(nav): simplify routing logic
+2026-08-07T09:36:24: feat(map): integrate Google Maps API
