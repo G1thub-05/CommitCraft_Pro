@@ -12762,3 +12762,4 @@
 2026-08-07T12:59:09: final touch
 2026-08-07T13:24:25: perf(bundle): enable tree-shaking
 2026-08-07T13:34:23: docs(setup): clarify local environment variables
+2026-08-07T13:34:29: chore(ci): update build pipeline configuration
