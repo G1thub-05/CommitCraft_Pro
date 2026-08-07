@@ -12772,3 +12772,4 @@
 2026-08-07T18:32:54: perf(api): cache responses for public routes
 2026-08-07T18:35:01: chore(git): update .gitignore
 2026-08-07T18:52:17: more stuff
+2026-08-07T19:00:40: perf(render): memoize expensive components
