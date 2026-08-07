@@ -12755,3 +12755,4 @@
 2026-08-07T09:34:16: refactor(nav): simplify routing logic
 2026-08-07T09:36:24: feat(map): integrate Google Maps API
 2026-08-07T11:04:48: docs(style): fix typos in README
+2026-08-07T11:05:16: chore(config): update tailwind.config.js
