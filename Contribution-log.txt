@@ -12780,3 +12780,4 @@
 2026-08-07T21:14:46: fix(forms): fix submit button disabled state
 2026-08-07T21:46:25: docs(setup): clarify local environment variables
 2026-08-07T22:34:50: refactor(ui): split large component into smaller ones
+2026-08-07T22:45:15: fix(css): fix z-index conflict in header
