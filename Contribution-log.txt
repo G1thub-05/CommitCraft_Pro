@@ -12790,3 +12790,4 @@
 2026-08-08T02:32:29: feat(notifications): add push notification support
 2026-08-08T03:02:09: docs(api): document user endpoints
 2026-08-08T03:53:50: perf(bundle): enable tree-shaking
+2026-08-08T04:00:58: fix(route): fix redirect loop after login
