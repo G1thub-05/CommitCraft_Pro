@@ -12778,3 +12778,4 @@
 2026-08-07T19:54:20: perf(db): add index to email column
 2026-08-07T20:29:44: perf(bundle): enable tree-shaking
 2026-08-07T21:14:46: fix(forms): fix submit button disabled state
+2026-08-07T21:46:25: docs(setup): clarify local environment variables
