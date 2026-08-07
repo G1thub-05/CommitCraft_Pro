@@ -12782,3 +12782,4 @@
 2026-08-07T22:34:50: refactor(ui): split large component into smaller ones
 2026-08-07T22:45:15: fix(css): fix z-index conflict in header
 2026-08-08T00:00:33: perf(network): enable gzip compression
+2026-08-08T00:03:11: perf(db): add index to email column
