@@ -12812,3 +12812,4 @@
 2026-08-08T12:04:40: feat(map): integrate Google Maps API
 2026-08-08T13:18:29: docs(setup): clarify local environment variables
 2026-08-08T13:40:29: fix(deps): update vulnerable library version
+2026-08-08T13:46:15: refactor(service): improve dependency injection
