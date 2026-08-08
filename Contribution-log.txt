@@ -12796,3 +12796,4 @@
 2026-08-08T04:43:13: refactor(api): standardize error response format
 2026-08-08T04:46:11: perf(assets): compress static images
 2026-08-08T05:47:55: refactor(auth): move auth logic to middleware
+2026-08-08T06:07:43: fix(api): correct calculation error in tax module
