@@ -12805,3 +12805,4 @@
 2026-08-08T09:25:50: fix(css): fix z-index conflict in header
 2026-08-08T10:36:06: just committing
 2026-08-08T10:39:56: chore(ci): update build pipeline configuration
+2026-08-08T10:41:53: fix(search): handle empty queries gracefully
