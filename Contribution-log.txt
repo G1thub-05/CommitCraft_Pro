@@ -12809,3 +12809,4 @@
 2026-08-08T11:25:54: docs(architecture): add component diagram
 2026-08-08T11:58:05: refactor(utils): remove unused helper functions
 2026-08-08T12:01:49: feat(auth): add user registration endpoint
+2026-08-08T12:04:40: feat(map): integrate Google Maps API
