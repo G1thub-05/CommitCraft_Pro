@@ -12795,3 +12795,4 @@
 2026-08-08T04:17:31: final touch
 2026-08-08T04:43:13: refactor(api): standardize error response format
 2026-08-08T04:46:11: perf(assets): compress static images
+2026-08-08T05:47:55: refactor(auth): move auth logic to middleware
