@@ -12810,3 +12810,4 @@
 2026-08-08T11:58:05: refactor(utils): remove unused helper functions
 2026-08-08T12:01:49: feat(auth): add user registration endpoint
 2026-08-08T12:04:40: feat(map): integrate Google Maps API
+2026-08-08T13:18:29: docs(setup): clarify local environment variables
