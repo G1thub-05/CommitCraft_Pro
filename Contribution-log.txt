@@ -12824,3 +12824,4 @@
 2026-08-08T18:05:31: refactor(db): extract repository layer
 2026-08-08T18:37:10: oops
 2026-08-08T19:44:41: refactor(css): migrate to CSS variables
+2026-08-08T20:04:26: fix(logs): suppress sensitive data in console
