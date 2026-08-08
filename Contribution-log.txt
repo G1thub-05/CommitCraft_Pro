@@ -12808,3 +12808,4 @@
 2026-08-08T10:41:53: fix(search): handle empty queries gracefully
 2026-08-08T11:25:54: docs(architecture): add component diagram
 2026-08-08T11:58:05: refactor(utils): remove unused helper functions
+2026-08-08T12:01:49: feat(auth): add user registration endpoint
