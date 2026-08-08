@@ -12817,3 +12817,4 @@
 2026-08-08T15:51:14: final touch
 2026-08-08T16:08:17: more stuff
 2026-08-08T16:29:36: fix(route): fix redirect loop after login
+2026-08-08T17:28:41: perf(network): enable gzip compression
