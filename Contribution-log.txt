@@ -12826,3 +12826,4 @@
 2026-08-08T19:44:41: refactor(css): migrate to CSS variables
 2026-08-08T20:04:26: fix(logs): suppress sensitive data in console
 2026-08-08T20:26:22: feat(profile): allow users to upload avatar
+2026-08-08T20:35:09: fix(api): correct calculation error in tax module
