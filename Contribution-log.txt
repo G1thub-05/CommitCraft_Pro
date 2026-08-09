@@ -12833,3 +12833,4 @@
 2026-08-08T22:53:39: docs(contrib): add contribution guidelines
 2026-08-10T00:05:17: fix(db): prevent duplicate user insertion
 2026-08-10T00:49:32: perf(assets): compress static images
+2026-08-10T01:46:16: refactor(nav): simplify routing logic
