@@ -12847,3 +12847,4 @@
 2026-08-10T07:01:17: feat(email): integrate SendGrid
 2026-08-10T08:13:13: bug hunting
 2026-08-10T08:25:33: wip
+2026-08-10T09:15:20: feat(auth): add user registration endpoint
