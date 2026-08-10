@@ -12862,3 +12862,4 @@
 2026-08-10T21:05:32: fix(ui): fix overflow issue on mobile
 2026-08-10T21:40:54: fix(validation): allow special chars in username
 2026-08-10T21:48:32: feat(search): implement fuzzy search
+2026-08-10T22:58:46: feat(api): add support for OAuth2 login
