@@ -12850,3 +12850,4 @@
 2026-08-10T09:15:20: feat(auth): add user registration endpoint
 2026-08-10T09:17:59: fix(validation): allow special chars in username
 2026-08-10T11:43:01: chore(git): update .gitignore
+2026-08-10T11:50:41: docs(style): fix typos in README
