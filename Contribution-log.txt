@@ -12844,3 +12844,4 @@
 2026-08-10T04:57:15: just committing
 2026-08-10T05:06:50: fix(auth): resolve race condition in token refresh
 2026-08-10T06:52:08: feat(filter): add price range filter
+2026-08-10T07:01:17: feat(email): integrate SendGrid
