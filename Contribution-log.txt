@@ -12852,3 +12852,4 @@
 2026-08-10T11:43:01: chore(git): update .gitignore
 2026-08-10T11:50:41: docs(style): fix typos in README
 2026-08-10T13:57:19: refactor(api): standardize error response format
+2026-08-10T14:59:34: docs(contrib): add contribution guidelines
