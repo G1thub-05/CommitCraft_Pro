@@ -12856,3 +12856,4 @@
 2026-08-10T16:19:08: feat(api): add pagination to product list
 2026-08-10T19:30:47: docs(architecture): add component diagram
 2026-08-10T19:38:38: feat(api): add support for OAuth2 login
+2026-08-10T20:26:47: refactor(utils): remove unused helper functions
