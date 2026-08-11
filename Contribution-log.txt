@@ -12877,3 +12877,4 @@
 2026-08-11T06:56:12: docs(config): document environment configuration
 2026-08-11T07:36:14: refactor(auth): move auth logic to middleware
 2026-08-11T07:43:23: final touch
+2026-08-11T09:07:45: chore(husky): add commit-msg linting
