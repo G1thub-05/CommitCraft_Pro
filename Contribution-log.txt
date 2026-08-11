@@ -12895,3 +12895,4 @@
 2026-08-11T20:08:49: fix(api): correct calculation error in tax module
 2026-08-11T20:20:22: feat(filter): add price range filter
 2026-08-11T21:18:46: feat(notifications): add push notification support
+2026-08-11T22:04:39: feat(email): integrate SendGrid
