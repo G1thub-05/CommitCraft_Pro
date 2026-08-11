@@ -12875,3 +12875,4 @@
 2026-08-11T05:44:04: chore(ci): update build pipeline configuration
 2026-08-11T06:29:43: updates
 2026-08-11T06:56:12: docs(config): document environment configuration
+2026-08-11T07:36:14: refactor(auth): move auth logic to middleware
