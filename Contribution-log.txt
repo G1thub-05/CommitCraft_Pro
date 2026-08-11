@@ -12889,3 +12889,4 @@
 2026-08-11T14:38:24: refactor(ui): split large component into smaller ones
 2026-08-11T15:22:12: feat(ui): implement dark mode toggle
 2026-08-11T15:52:37: polishing
+2026-08-11T15:53:22: chore(build): remove legacy scripts
