@@ -12908,3 +12908,4 @@
 2026-08-12T10:21:19: feat(api): add support for OAuth2 login
 2026-08-12T10:21:23: fix(logs): suppress sensitive data in console
 2026-08-12T11:16:20: typo
+2026-08-12T13:48:48: refactor(db): extract repository layer
