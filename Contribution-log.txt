@@ -12959,3 +12959,4 @@
 2026-08-14T01:04:19: fix(deps): update vulnerable library version
 2026-08-14T01:28:34: refactor(ui): split large component into smaller ones
 2026-08-14T01:34:25: docs(readme): add project badges
+2026-08-14T03:23:53: refactor(utils): remove unused helper functions
