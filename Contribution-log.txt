@@ -12941,3 +12941,4 @@
 2026-08-13T11:58:17: typo
 2026-08-13T13:07:22: chore(deps-dev): update jest to latest
 2026-08-13T14:02:20: docs(api): document user endpoints
+2026-08-13T15:22:19: perf(api): cache responses for public routes
