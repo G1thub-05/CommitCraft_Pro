@@ -12923,3 +12923,4 @@
 2026-08-13T04:08:53: perf(code): optimize loops
 2026-08-13T04:10:57: perf(render): memoize expensive components
 2026-08-13T05:19:34: feat(profile): allow users to upload avatar
+2026-08-13T05:45:11: refactor(auth): move auth logic to middleware
