@@ -12925,3 +12925,4 @@
 2026-08-13T05:19:34: feat(profile): allow users to upload avatar
 2026-08-13T05:45:11: refactor(auth): move auth logic to middleware
 2026-08-13T05:53:51: docs(api): document user endpoints
+2026-08-13T06:40:36: ez patch
