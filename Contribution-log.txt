@@ -12926,3 +12926,4 @@
 2026-08-13T05:45:11: refactor(auth): move auth logic to middleware
 2026-08-13T05:53:51: docs(api): document user endpoints
 2026-08-13T06:40:36: ez patch
+2026-08-13T06:59:26: refactor(ui): split large component into smaller ones
