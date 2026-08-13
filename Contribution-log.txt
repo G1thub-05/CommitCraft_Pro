@@ -12943,3 +12943,4 @@
 2026-08-13T14:02:20: docs(api): document user endpoints
 2026-08-13T15:22:19: perf(api): cache responses for public routes
 2026-08-13T16:07:24: polishing
+2026-08-13T16:08:32: perf(query): reduce database fetch operations
