@@ -12951,3 +12951,4 @@
 2026-08-13T17:44:16: perf(deps): replace heavy library with lightweight
 2026-08-13T18:13:28: feat(settings): add password strength meter
 2026-08-13T18:21:36: feat(filter): add price range filter
+2026-08-13T19:43:39: feat(filter): add price range filter
