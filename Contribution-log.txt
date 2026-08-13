@@ -12954,3 +12954,4 @@
 2026-08-13T19:43:39: feat(filter): add price range filter
 2026-08-13T19:50:50: docs(architecture): add component diagram
 2026-08-13T20:28:56: fix(api): correct calculation error in tax module
+2026-08-13T21:47:00: refactor(auth): move auth logic to middleware
