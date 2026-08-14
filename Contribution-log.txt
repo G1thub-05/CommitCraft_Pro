@@ -12964,3 +12964,4 @@
 2026-08-14T05:47:55: chore(lint): fix pre-commit hook errors
 2026-08-14T07:40:27: refactor(service): improve dependency injection
 2026-08-14T08:16:57: feat(api): add support for OAuth2 login
+2026-08-14T18:11:18: feat(api): add pagination to product list
