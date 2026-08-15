@@ -12968,3 +12968,4 @@
 2026-08-14T23:48:41: refactor(css): migrate to CSS variables
 2026-08-15T09:46:00: fix(cart): resolve state mismatch
 2026-08-15T14:15:17: more stuff
+2026-08-15T16:24:18: refactor(api): standardize error response format
