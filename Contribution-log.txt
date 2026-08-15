@@ -12966,3 +12966,4 @@
 2026-08-14T08:16:57: feat(api): add support for OAuth2 login
 2026-08-14T18:11:18: feat(api): add pagination to product list
 2026-08-14T23:48:41: refactor(css): migrate to CSS variables
+2026-08-15T09:46:00: fix(cart): resolve state mismatch
