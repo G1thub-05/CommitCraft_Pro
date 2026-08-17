@@ -12981,3 +12981,4 @@
 2026-08-17T15:26:52: minor tweaks
 2026-08-17T17:55:35: perf(assets): compress static images
 2026-08-17T22:08:05: feat(settings): add password strength meter
+2026-08-17T23:13:35: feat(api): add pagination to product list
