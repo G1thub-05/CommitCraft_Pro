@@ -12980,3 +12980,4 @@
 2026-08-17T14:03:43: refactor(service): improve dependency injection
 2026-08-17T15:26:52: minor tweaks
 2026-08-17T17:55:35: perf(assets): compress static images
+2026-08-17T22:08:05: feat(settings): add password strength meter
