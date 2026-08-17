@@ -12978,3 +12978,4 @@
 2026-08-17T10:53:33: chore(build): remove legacy scripts
 2026-08-17T11:36:38: chore(build): remove legacy scripts
 2026-08-17T14:03:43: refactor(service): improve dependency injection
+2026-08-17T15:26:52: minor tweaks
