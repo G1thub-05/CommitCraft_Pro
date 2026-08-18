@@ -12992,3 +12992,4 @@
 2026-08-18T20:20:21: refactor(auth): move auth logic to middleware
 2026-08-18T23:22:59: ez patch
 2026-08-19T01:02:59: chore(husky): add commit-msg linting
+2026-08-19T05:26:43: fix(route): fix redirect loop after login
