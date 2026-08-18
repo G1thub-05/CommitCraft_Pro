@@ -12987,3 +12987,4 @@
 2026-08-18T05:32:27: fix(perf): resolve memory leak in data stream
 2026-08-18T10:37:26: just committing
 2026-08-18T11:08:27: docs(setup): clarify local environment variables
+2026-08-18T16:58:01: chore(docker): update base image
