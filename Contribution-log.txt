@@ -12994,3 +12994,4 @@
 2026-08-19T01:02:59: chore(husky): add commit-msg linting
 2026-08-19T05:26:43: fix(route): fix redirect loop after login
 2026-08-19T05:31:17: chore(build): remove legacy scripts
+2026-08-19T05:40:15: refactor(css): migrate to CSS variables
