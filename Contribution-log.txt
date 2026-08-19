@@ -13007,3 +13007,4 @@
 2026-08-19T20:12:40: refactor(api): standardize error response format
 2026-08-19T22:03:45: chore(lint): fix pre-commit hook errors
 2026-08-20T01:35:15: feat(notifications): add push notification support
+2026-08-20T03:21:09: refactor(code): replace hardcoded constants
