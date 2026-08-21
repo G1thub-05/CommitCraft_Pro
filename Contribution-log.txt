@@ -13025,3 +13025,4 @@
 2026-08-21T05:48:06: feat(auth): add user registration endpoint
 2026-08-21T07:26:25: refactor(nav): simplify routing logic
 2026-08-21T10:04:28: feat(dashboard): add activity summary widget
+2026-08-21T10:31:15: chore(husky): add commit-msg linting
