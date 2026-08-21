@@ -13026,3 +13026,4 @@
 2026-08-21T07:26:25: refactor(nav): simplify routing logic
 2026-08-21T10:04:28: feat(dashboard): add activity summary widget
 2026-08-21T10:31:15: chore(husky): add commit-msg linting
+2026-08-21T14:10:22: fix(db): prevent duplicate user insertion
