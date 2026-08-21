@@ -13030,3 +13030,4 @@
 2026-08-21T14:57:21: fix(logs): suppress sensitive data in console
 2026-08-21T16:10:56: fix(deps): update vulnerable library version
 2026-08-21T18:49:11: chore(build): remove legacy scripts
+2026-08-21T20:52:20: perf(bundle): enable tree-shaking
