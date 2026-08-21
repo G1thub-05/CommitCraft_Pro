@@ -13022,3 +13022,4 @@
 2026-08-20T21:06:11: fix(api): correct calculation error in tax module
 2026-08-20T21:29:57: more stuff
 2026-08-21T00:18:18: minor tweaks
+2026-08-21T05:48:06: feat(auth): add user registration endpoint
