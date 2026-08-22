@@ -13048,3 +13048,4 @@
 2026-08-22T18:02:37: refactor(service): improve dependency injection
 2026-08-22T18:06:52: perf(assets): compress static images
 2026-08-22T18:26:50: docs(changelog): add release notes for v1.2.0
+2026-08-22T20:40:37: fix(perf): resolve memory leak in data stream
