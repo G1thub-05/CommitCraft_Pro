@@ -13038,3 +13038,4 @@
 2026-08-22T00:03:56: fix(db): prevent duplicate user insertion
 2026-08-22T00:48:40: fix(logs): suppress sensitive data in console
 2026-08-22T01:19:21: chore(lint): fix pre-commit hook errors
+2026-08-22T06:15:12: refactor(db): extract repository layer
