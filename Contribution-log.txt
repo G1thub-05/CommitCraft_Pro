@@ -13046,3 +13046,4 @@
 2026-08-22T11:31:34: polishing
 2026-08-22T15:39:05: refactor(auth): move auth logic to middleware
 2026-08-22T18:02:37: refactor(service): improve dependency injection
+2026-08-22T18:06:52: perf(assets): compress static images
