@@ -13044,3 +13044,4 @@
 2026-08-22T09:19:51: chore(assets): remove unused icons
 2026-08-22T11:01:00: feat(export): add CSV export for reports
 2026-08-22T11:31:34: polishing
+2026-08-22T15:39:05: refactor(auth): move auth logic to middleware
