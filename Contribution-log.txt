@@ -13050,3 +13050,4 @@
 2026-08-22T18:26:50: docs(changelog): add release notes for v1.2.0
 2026-08-22T20:40:37: fix(perf): resolve memory leak in data stream
 2026-08-22T22:14:23: feat(notifications): add push notification support
+2026-08-24T01:09:05: docs(architecture): add component diagram
