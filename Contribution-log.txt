@@ -13071,3 +13071,4 @@
 2026-08-25T02:22:14: fix(css): fix z-index conflict in header
 2026-08-25T03:53:15: refactor(ui): split large component into smaller ones
 2026-08-25T03:55:57: fix(deps): update vulnerable library version
+2026-08-25T03:58:40: fix(i18n): fix broken string interpolation
