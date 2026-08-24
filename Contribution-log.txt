@@ -13058,3 +13058,4 @@
 2026-08-24T14:39:38: feat(export): add CSV export for reports
 2026-08-24T14:57:50: final touch
 2026-08-24T15:46:48: docs(readme): add setup instructions
+2026-08-24T16:01:45: perf(bundle): enable tree-shaking
