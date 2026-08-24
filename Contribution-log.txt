@@ -13059,3 +13059,4 @@
 2026-08-24T14:57:50: final touch
 2026-08-24T15:46:48: docs(readme): add setup instructions
 2026-08-24T16:01:45: perf(bundle): enable tree-shaking
+2026-08-24T17:55:46: fix(api): fix incorrect status code on 404
