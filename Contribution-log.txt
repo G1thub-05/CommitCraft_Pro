@@ -13084,3 +13084,4 @@
 2026-08-25T08:13:07: typo
 2026-08-25T08:55:03: chore(lint): fix pre-commit hook errors
 2026-08-25T08:56:49: feat(notifications): add push notification support
+2026-08-25T09:26:51: refactor(utils): remove unused helper functions
