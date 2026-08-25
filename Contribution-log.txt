@@ -13086,3 +13086,4 @@
 2026-08-25T08:56:49: feat(notifications): add push notification support
 2026-08-25T09:26:51: refactor(utils): remove unused helper functions
 2026-08-25T10:01:44: fix(db): prevent duplicate user insertion
+2026-08-25T10:02:03: docs(changelog): add release notes for v1.2.0
