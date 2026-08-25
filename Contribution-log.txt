@@ -13109,3 +13109,4 @@
 2026-08-25T20:43:15: refactor(service): improve dependency injection
 2026-08-25T20:51:24: perf(assets): compress static images
 2026-08-25T20:59:00: docs(changelog): add release notes for v1.2.0
+2026-08-25T21:13:47: feat(map): integrate Google Maps API
