@@ -13107,3 +13107,4 @@
 2026-08-25T19:41:43: minor tweaks
 2026-08-25T19:58:00: refactor(code): replace hardcoded constants
 2026-08-25T20:43:15: refactor(service): improve dependency injection
+2026-08-25T20:51:24: perf(assets): compress static images
