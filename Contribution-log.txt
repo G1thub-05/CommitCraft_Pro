@@ -13106,3 +13106,4 @@
 2026-08-25T18:53:48: docs(setup): clarify local environment variables
 2026-08-25T19:41:43: minor tweaks
 2026-08-25T19:58:00: refactor(code): replace hardcoded constants
+2026-08-25T20:43:15: refactor(service): improve dependency injection
