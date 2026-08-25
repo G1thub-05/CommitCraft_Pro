@@ -13088,3 +13088,4 @@
 2026-08-25T10:01:44: fix(db): prevent duplicate user insertion
 2026-08-25T10:02:03: docs(changelog): add release notes for v1.2.0
 2026-08-25T10:13:18: chore(deps-dev): update jest to latest
+2026-08-25T10:53:53: perf(render): memoize expensive components
