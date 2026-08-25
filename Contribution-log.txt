@@ -13095,3 +13095,4 @@
 2026-08-25T13:42:41: chore(docker): update base image
 2026-08-25T14:01:06: refactor(ui): split large component into smaller ones
 2026-08-25T15:01:27: fix(api): correct calculation error in tax module
+2026-08-25T15:05:19: chore(ci): update build pipeline configuration
