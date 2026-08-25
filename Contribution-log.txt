@@ -13099,3 +13099,4 @@
 2026-08-25T15:20:55: refactor(css): migrate to CSS variables
 2026-08-25T16:25:03: perf(bundle): enable tree-shaking
 2026-08-25T16:27:11: refactor(api): standardize error response format
+2026-08-25T17:43:30: fix(forms): fix submit button disabled state
