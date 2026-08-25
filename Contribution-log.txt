@@ -13079,3 +13079,4 @@
 2026-08-25T05:59:58: feat(email): integrate SendGrid
 2026-08-25T06:03:51: feat(api): add support for OAuth2 login
 2026-08-25T06:10:51: ez patch
+2026-08-25T06:42:58: refactor(css): migrate to CSS variables
