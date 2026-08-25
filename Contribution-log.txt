@@ -13104,3 +13104,4 @@
 2026-08-25T18:06:37: feat(api): add support for OAuth2 login
 2026-08-25T18:11:59: perf(deps): replace heavy library with lightweight
 2026-08-25T18:53:48: docs(setup): clarify local environment variables
+2026-08-25T19:41:43: minor tweaks
