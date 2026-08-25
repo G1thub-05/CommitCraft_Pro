@@ -13125,3 +13125,4 @@
 2026-08-26T01:12:10: chore(lint): fix pre-commit hook errors
 2026-08-26T01:51:40: docs(api): document user endpoints
 2026-08-26T01:58:44: perf(query): reduce database fetch operations
+2026-08-26T02:05:36: feat(profile): allow users to upload avatar
