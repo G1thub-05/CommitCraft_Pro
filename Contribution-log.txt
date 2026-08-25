@@ -13077,3 +13077,4 @@
 2026-08-25T05:26:09: fix(db): prevent duplicate user insertion
 2026-08-25T05:29:29: refactor(utils): remove unused helper functions
 2026-08-25T05:59:58: feat(email): integrate SendGrid
+2026-08-25T06:03:51: feat(api): add support for OAuth2 login
