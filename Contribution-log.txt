@@ -13159,3 +13159,4 @@
 2026-08-26T18:50:29: feat(notifications): add push notification support
 2026-08-26T19:48:29: perf(bundle): enable tree-shaking
 2026-08-26T21:38:24: refactor(utils): remove unused helper functions
+2026-08-26T21:38:57: refactor(service): improve dependency injection
