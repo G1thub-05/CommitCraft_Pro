@@ -13157,3 +13157,4 @@
 2026-08-26T18:13:06: refactor(model): optimize data structures
 2026-08-26T18:46:37: docs(license): update copyright year
 2026-08-26T18:50:29: feat(notifications): add push notification support
+2026-08-26T19:48:29: perf(bundle): enable tree-shaking
