@@ -13140,3 +13140,4 @@
 2026-08-26T10:15:27: docs(readme): add project badges
 2026-08-26T10:27:40: fix(perf): resolve memory leak in data stream
 2026-08-26T10:28:59: refactor(db): extract repository layer
+2026-08-26T10:52:02: feat(export): add CSV export for reports
