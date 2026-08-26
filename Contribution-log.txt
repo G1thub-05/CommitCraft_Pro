@@ -13129,3 +13129,4 @@
 2026-08-26T03:36:24: refactor(nav): simplify routing logic
 2026-08-26T03:52:48: ez patch
 2026-08-26T05:32:49: refactor(ui): split large component into smaller ones
+2026-08-26T05:43:34: docs(api): document user endpoints
