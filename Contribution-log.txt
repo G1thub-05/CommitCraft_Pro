@@ -13152,3 +13152,4 @@
 2026-08-26T16:30:53: docs(readme): add project badges
 2026-08-26T16:54:21: refactor(code): replace hardcoded constants
 2026-08-26T17:31:25: perf(deps): replace heavy library with lightweight
+2026-08-26T17:38:26: fix(i18n): fix broken string interpolation
