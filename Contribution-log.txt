@@ -13144,3 +13144,4 @@
 2026-08-26T11:58:02: refactor(utils): remove unused helper functions
 2026-08-26T12:21:10: perf(render): memoize expensive components
 2026-08-26T13:01:59: quick fix
+2026-08-26T13:44:04: docs(config): document environment configuration
