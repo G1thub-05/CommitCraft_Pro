@@ -13137,3 +13137,4 @@
 2026-08-26T08:22:00: fix(auth): resolve race condition in token refresh
 2026-08-26T08:54:05: perf(bundle): enable tree-shaking
 2026-08-26T09:23:09: perf(db): add index to email column
+2026-08-26T10:15:27: docs(readme): add project badges
