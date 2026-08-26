@@ -13161,3 +13161,4 @@
 2026-08-26T21:38:24: refactor(utils): remove unused helper functions
 2026-08-26T21:38:57: refactor(service): improve dependency injection
 2026-08-26T22:43:29: ez patch
+2026-08-26T23:59:15: refactor(api): standardize error response format
