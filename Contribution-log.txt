@@ -13148,3 +13148,4 @@
 2026-08-26T14:43:04: feat(map): integrate Google Maps API
 2026-08-26T15:06:24: refactor(ui): split large component into smaller ones
 2026-08-26T16:09:08: minor tweaks
+2026-08-26T16:16:24: refactor(db): extract repository layer
