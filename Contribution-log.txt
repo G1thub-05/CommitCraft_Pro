@@ -13170,3 +13170,4 @@
 2026-08-27T05:42:56: fix(cart): resolve state mismatch
 2026-08-27T05:59:21: refactor(ui): split large component into smaller ones
 2026-08-27T09:41:28: refactor(db): extract repository layer
+2026-08-27T10:41:11: perf(bundle): enable tree-shaking
