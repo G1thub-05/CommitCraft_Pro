@@ -13173,3 +13173,4 @@
 2026-08-27T10:41:11: perf(bundle): enable tree-shaking
 2026-08-27T11:53:00: chore(deps-dev): update jest to latest
 2026-08-27T13:05:22: docs(readme): add setup instructions
+2026-08-27T20:24:33: bug hunting
