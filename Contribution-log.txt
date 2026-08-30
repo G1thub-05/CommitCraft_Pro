@@ -13178,3 +13178,4 @@
 2026-08-29T11:44:24: updates
 2026-08-29T12:14:25: feat(filter): add price range filter
 2026-08-30T02:55:32: feat(api): add support for OAuth2 login
+2026-08-30T07:43:08: docs(changelog): add release notes for v1.2.0
