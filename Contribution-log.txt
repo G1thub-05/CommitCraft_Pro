@@ -13182,3 +13182,4 @@
 2026-08-30T08:19:45: fix(validation): allow special chars in username
 2026-08-30T12:59:23: fix(route): fix redirect loop after login
 2026-08-30T16:34:20: docs(setup): clarify local environment variables
+2026-08-31T20:33:33: feat(email): integrate SendGrid
