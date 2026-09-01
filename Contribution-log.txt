@@ -13191,3 +13191,4 @@
 2026-09-01T15:28:23: fix(forms): fix submit button disabled state
 2026-09-01T16:13:41: fix(cart): resolve state mismatch
 2026-09-01T16:34:40: refactor(nav): simplify routing logic
+2026-09-01T18:22:58: chore(git): update .gitignore
