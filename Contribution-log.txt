@@ -13210,3 +13210,4 @@
 2026-09-03T04:04:35: chore(husky): add commit-msg linting
 2026-09-03T04:08:21: final touch
 2026-09-03T04:14:04: perf(db): add index to email column
+2026-09-03T04:16:41: fix(auth): resolve race condition in token refresh
