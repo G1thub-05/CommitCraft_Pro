@@ -13212,3 +13212,4 @@
 2026-09-03T04:14:04: perf(db): add index to email column
 2026-09-03T04:16:41: fix(auth): resolve race condition in token refresh
 2026-09-03T04:42:10: docs(config): document environment configuration
+2026-09-03T04:58:50: chore(husky): add commit-msg linting
