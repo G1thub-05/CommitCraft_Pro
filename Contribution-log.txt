@@ -13198,3 +13198,4 @@
 2026-09-02T04:03:40: just committing
 2026-09-02T17:31:53: quick fix
 2026-09-03T00:00:43: docs(readme): add project badges
+2026-09-03T00:47:18: docs(readme): add setup instructions
