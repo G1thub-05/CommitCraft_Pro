@@ -13227,3 +13227,4 @@
 2026-09-03T08:43:02: fix(css): fix z-index conflict in header
 2026-09-03T09:03:41: docs(readme): add setup instructions
 2026-09-03T10:01:57: docs(readme): add setup instructions
+2026-09-03T10:39:20: chore(config): update tailwind.config.js
