@@ -13221,3 +13221,4 @@
 2026-09-03T07:09:05: ez patch
 2026-09-03T07:15:35: chore(docker): update base image
 2026-09-03T07:48:03: refactor(db): extract repository layer
+2026-09-03T07:53:46: docs(config): document environment configuration
