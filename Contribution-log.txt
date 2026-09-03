@@ -13247,3 +13247,4 @@
 2026-09-03T18:38:31: feat(notifications): add push notification support
 2026-09-03T18:42:36: feat(notifications): add push notification support
 2026-09-03T19:30:45: docs(api): document user endpoints
+2026-09-03T19:57:04: chore(docker): update base image
