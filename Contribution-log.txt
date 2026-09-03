@@ -13226,3 +13226,4 @@
 2026-09-03T08:41:08: docs(readme): add project badges
 2026-09-03T08:43:02: fix(css): fix z-index conflict in header
 2026-09-03T09:03:41: docs(readme): add setup instructions
+2026-09-03T10:01:57: docs(readme): add setup instructions
