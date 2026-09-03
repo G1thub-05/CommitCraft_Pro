@@ -13228,3 +13228,4 @@
 2026-09-03T09:03:41: docs(readme): add setup instructions
 2026-09-03T10:01:57: docs(readme): add setup instructions
 2026-09-03T10:39:20: chore(config): update tailwind.config.js
+2026-09-03T10:41:01: fix(api): fix incorrect status code on 404
