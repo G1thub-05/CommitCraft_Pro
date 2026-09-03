@@ -13237,3 +13237,4 @@
 2026-09-03T14:09:56: feat(api): add pagination to product list
 2026-09-03T14:25:00: just committing
 2026-09-03T14:51:07: polishing
+2026-09-03T14:55:06: perf(network): enable gzip compression
