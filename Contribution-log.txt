@@ -13224,3 +13224,4 @@
 2026-09-03T07:53:46: docs(config): document environment configuration
 2026-09-03T08:11:41: final touch
 2026-09-03T08:41:08: docs(readme): add project badges
+2026-09-03T08:43:02: fix(css): fix z-index conflict in header
