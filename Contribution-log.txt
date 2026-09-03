@@ -13246,3 +13246,4 @@
 2026-09-03T18:36:47: refactor(model): optimize data structures
 2026-09-03T18:38:31: feat(notifications): add push notification support
 2026-09-03T18:42:36: feat(notifications): add push notification support
+2026-09-03T19:30:45: docs(api): document user endpoints
