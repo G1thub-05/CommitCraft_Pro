@@ -13257,3 +13257,4 @@
 2026-09-04T04:27:27: perf(db): add index to email column
 2026-09-04T06:19:02: final touch
 2026-09-04T08:04:29: docs(architecture): add component diagram
+2026-09-04T11:13:40: refactor(nav): simplify routing logic
