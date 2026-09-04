@@ -13259,3 +13259,4 @@
 2026-09-04T08:04:29: docs(architecture): add component diagram
 2026-09-04T11:13:40: refactor(nav): simplify routing logic
 2026-09-04T11:49:30: refactor(ui): split large component into smaller ones
+2026-09-04T15:21:20: feat(notifications): add push notification support
