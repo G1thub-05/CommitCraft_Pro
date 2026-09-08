@@ -13313,3 +13313,4 @@
 2026-09-08T20:05:14: feat(email): integrate SendGrid
 2026-09-08T21:23:56: quick fix
 2026-09-08T21:26:53: fix(css): fix z-index conflict in header
+2026-09-08T23:07:25: docs(contrib): add contribution guidelines
