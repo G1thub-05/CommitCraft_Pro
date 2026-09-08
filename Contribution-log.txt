@@ -13302,3 +13302,4 @@
 2026-09-08T14:01:37: just committing
 2026-09-08T14:26:34: refactor(css): migrate to CSS variables
 2026-09-08T14:50:00: feat(settings): add password strength meter
+2026-09-08T15:43:48: fix(auth): resolve race condition in token refresh
