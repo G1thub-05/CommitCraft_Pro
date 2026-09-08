@@ -13300,3 +13300,4 @@
 2026-09-08T13:36:56: final touch
 2026-09-08T13:56:31: feat(settings): add password strength meter
 2026-09-08T14:01:37: just committing
+2026-09-08T14:26:34: refactor(css): migrate to CSS variables
