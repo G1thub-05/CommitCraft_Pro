@@ -13308,3 +13308,4 @@
 2026-09-08T17:38:19: fix(forms): fix submit button disabled state
 2026-09-08T17:38:24: chore(husky): add commit-msg linting
 2026-09-08T18:27:12: refactor(auth): move auth logic to middleware
+2026-09-08T18:52:12: chore(config): update tailwind.config.js
