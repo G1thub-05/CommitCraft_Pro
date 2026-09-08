@@ -13304,3 +13304,4 @@
 2026-09-08T14:50:00: feat(settings): add password strength meter
 2026-09-08T15:43:48: fix(auth): resolve race condition in token refresh
 2026-09-08T15:44:09: more stuff
+2026-09-08T16:02:53: feat(email): integrate SendGrid
