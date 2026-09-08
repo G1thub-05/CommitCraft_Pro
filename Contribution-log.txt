@@ -13286,3 +13286,4 @@
 2026-09-08T07:19:49: feat(auth): add user registration endpoint
 2026-09-08T07:48:15: chore(ci): update build pipeline configuration
 2026-09-08T07:56:39: updates
+2026-09-08T08:01:58: docs(setup): clarify local environment variables
