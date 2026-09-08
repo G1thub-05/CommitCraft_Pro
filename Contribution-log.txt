@@ -13309,3 +13309,4 @@
 2026-09-08T17:38:24: chore(husky): add commit-msg linting
 2026-09-08T18:27:12: refactor(auth): move auth logic to middleware
 2026-09-08T18:52:12: chore(config): update tailwind.config.js
+2026-09-08T19:31:17: refactor(api): standardize error response format
