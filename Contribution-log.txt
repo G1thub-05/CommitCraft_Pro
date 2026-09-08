@@ -13283,3 +13283,4 @@
 2026-09-08T06:31:23: docs(architecture): add component diagram
 2026-09-08T07:10:27: feat(notifications): add push notification support
 2026-09-08T07:11:31: feat(notifications): add push notification support
+2026-09-08T07:19:49: feat(auth): add user registration endpoint
