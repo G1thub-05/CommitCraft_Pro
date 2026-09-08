@@ -13294,3 +13294,4 @@
 2026-09-08T09:47:31: feat(ui): implement dark mode toggle
 2026-09-08T10:23:15: refactor(code): replace hardcoded constants
 2026-09-08T10:48:56: docs(style): fix typos in README
+2026-09-08T12:06:14: refactor(api): standardize error response format
