@@ -13318,3 +13318,4 @@
 2026-09-08T23:42:16: ez patch
 2026-09-09T09:36:44: feat(profile): allow users to upload avatar
 2026-09-09T16:04:08: feat(cart): add 'save for later' functionality
+2026-09-09T20:08:16: fix(db): prevent duplicate user insertion
