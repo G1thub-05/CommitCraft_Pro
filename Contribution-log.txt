@@ -13326,3 +13326,4 @@
 2026-09-10T10:28:25: refactor(auth): move auth logic to middleware
 2026-09-10T13:26:31: feat(cart): add 'save for later' functionality
 2026-09-10T18:57:04: perf(ui): lazy load images
+2026-09-10T18:59:21: fix(i18n): fix broken string interpolation
