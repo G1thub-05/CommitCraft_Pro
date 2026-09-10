@@ -13329,3 +13329,4 @@
 2026-09-10T18:59:21: fix(i18n): fix broken string interpolation
 2026-09-10T21:39:48: feat(api): add support for OAuth2 login
 2026-09-10T22:02:28: ez patch
+2026-09-10T23:06:57: fix(search): handle empty queries gracefully
