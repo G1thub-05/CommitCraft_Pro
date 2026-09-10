@@ -13332,3 +13332,4 @@
 2026-09-10T23:06:57: fix(search): handle empty queries gracefully
 2026-09-11T02:23:06: chore(git): update .gitignore
 2026-09-11T04:44:36: fix(db): prevent duplicate user insertion
+2026-09-11T05:07:27: refactor(api): standardize error response format
