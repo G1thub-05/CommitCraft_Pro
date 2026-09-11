@@ -13335,3 +13335,4 @@
 2026-09-11T05:07:27: refactor(api): standardize error response format
 2026-09-11T07:44:23: feat(cart): add 'save for later' functionality
 2026-09-11T08:33:25: fix(css): fix z-index conflict in header
+2026-09-11T08:44:40: fix(search): handle empty queries gracefully
