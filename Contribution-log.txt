@@ -13339,3 +13339,4 @@
 2026-09-11T10:06:55: docs(contrib): add contribution guidelines
 2026-09-11T12:43:17: refactor(api): standardize error response format
 2026-09-11T12:49:02: polishing
+2026-09-11T14:35:29: refactor(auth): move auth logic to middleware
