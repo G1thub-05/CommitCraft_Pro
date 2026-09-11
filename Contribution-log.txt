@@ -13341,3 +13341,4 @@
 2026-09-11T12:49:02: polishing
 2026-09-11T14:35:29: refactor(auth): move auth logic to middleware
 2026-09-11T18:41:49: minor tweaks
+2026-09-11T21:57:23: fix(logs): suppress sensitive data in console
