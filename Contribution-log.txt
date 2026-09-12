@@ -13349,3 +13349,4 @@
 2026-09-12T10:43:06: wip
 2026-09-12T12:46:25: refactor(code): replace hardcoded constants
 2026-09-12T17:11:17: perf(assets): compress static images
+2026-09-12T18:16:25: feat(api): add pagination to product list
