@@ -13352,3 +13352,4 @@
 2026-09-12T18:16:25: feat(api): add pagination to product list
 2026-09-12T20:26:40: fix(route): fix redirect loop after login
 2026-09-12T22:11:37: oops
+2026-09-14T01:06:55: fix(route): fix redirect loop after login
