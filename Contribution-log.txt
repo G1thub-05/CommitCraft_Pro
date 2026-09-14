@@ -13358,3 +13358,4 @@
 2026-09-14T09:07:14: ez patch
 2026-09-14T13:54:14: docs(changelog): add release notes for v1.2.0
 2026-09-14T14:37:23: perf(code): optimize loops
+2026-09-14T16:37:32: docs(config): document environment configuration
