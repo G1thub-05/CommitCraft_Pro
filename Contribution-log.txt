@@ -13375,3 +13375,4 @@
 2026-09-15T11:28:59: typo
 2026-09-15T13:43:21: fix(i18n): fix broken string interpolation
 2026-09-15T14:45:52: docs(setup): clarify local environment variables
+2026-09-15T16:49:54: fix(ui): fix overflow issue on mobile
