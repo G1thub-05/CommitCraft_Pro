@@ -13378,3 +13378,4 @@
 2026-09-15T16:49:54: fix(ui): fix overflow issue on mobile
 2026-09-15T16:58:04: ez patch
 2026-09-15T18:29:00: perf(api): cache responses for public routes
+2026-09-16T08:28:15: refactor(code): replace hardcoded constants
