@@ -13388,3 +13388,4 @@
 2026-09-16T22:57:08: refactor(db): extract repository layer
 2026-09-20T01:38:33: feat(filter): add price range filter
 2026-09-20T03:44:10: more stuff
+2026-09-20T03:48:39: feat(api): add pagination to product list
