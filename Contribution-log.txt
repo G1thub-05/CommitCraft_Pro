@@ -13386,3 +13386,4 @@
 2026-09-16T20:05:14: refactor(service): improve dependency injection
 2026-09-16T21:46:24: refactor(code): replace hardcoded constants
 2026-09-16T22:57:08: refactor(db): extract repository layer
+2026-09-20T01:38:33: feat(filter): add price range filter
