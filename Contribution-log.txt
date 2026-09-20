@@ -13420,3 +13420,4 @@
 2026-09-20T19:04:17: docs(architecture): add component diagram
 2026-09-20T20:15:53: chore(deps-dev): update jest to latest
 2026-09-20T20:50:22: fix(validation): allow special chars in username
+2026-09-20T21:45:42: fix(db): prevent duplicate user insertion
