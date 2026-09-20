@@ -13414,3 +13414,4 @@
 2026-09-20T13:53:32: perf(assets): compress static images
 2026-09-20T14:09:23: refactor(utils): remove unused helper functions
 2026-09-20T14:17:58: fix(cart): resolve state mismatch
+2026-09-20T17:29:35: docs(api): document user endpoints
