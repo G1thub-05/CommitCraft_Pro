@@ -13412,3 +13412,4 @@
 2026-09-20T13:24:42: refactor(service): improve dependency injection
 2026-09-20T13:44:48: fix(forms): fix submit button disabled state
 2026-09-20T13:53:32: perf(assets): compress static images
+2026-09-20T14:09:23: refactor(utils): remove unused helper functions
