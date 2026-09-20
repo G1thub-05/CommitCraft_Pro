@@ -13397,3 +13397,4 @@
 2026-09-20T07:21:03: perf(network): enable gzip compression
 2026-09-20T07:26:58: chore(assets): remove unused icons
 2026-09-20T08:12:36: perf(assets): compress static images
+2026-09-20T08:38:48: refactor(code): replace hardcoded constants
