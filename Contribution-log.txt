@@ -13417,3 +13417,4 @@
 2026-09-20T17:29:35: docs(api): document user endpoints
 2026-09-20T17:43:05: chore(husky): add commit-msg linting
 2026-09-20T17:46:55: perf(render): memoize expensive components
+2026-09-20T19:04:17: docs(architecture): add component diagram
