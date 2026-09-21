@@ -13441,3 +13441,4 @@
 2026-09-21T08:55:05: perf(render): memoize expensive components
 2026-09-21T08:58:37: refactor(db): extract repository layer
 2026-09-21T09:00:29: feat(map): integrate Google Maps API
+2026-09-21T09:41:14: refactor(api): standardize error response format
