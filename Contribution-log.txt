@@ -13449,3 +13449,4 @@
 2026-09-21T12:41:23: chore(ci): update build pipeline configuration
 2026-09-21T13:04:15: ez patch
 2026-09-21T13:24:39: refactor(db): extract repository layer
+2026-09-21T13:42:32: docs(architecture): add component diagram
