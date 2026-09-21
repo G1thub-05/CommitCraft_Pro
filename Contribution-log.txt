@@ -13453,3 +13453,4 @@
 2026-09-21T14:03:57: docs(api): document user endpoints
 2026-09-21T14:06:40: chore(git): update .gitignore
 2026-09-21T14:50:55: fix(perf): resolve memory leak in data stream
+2026-09-21T15:06:33: fix(ui): fix overflow issue on mobile
