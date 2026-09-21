@@ -13462,3 +13462,4 @@
 2026-09-21T18:58:20: feat(email): integrate SendGrid
 2026-09-21T21:17:58: docs(contrib): add contribution guidelines
 2026-09-21T22:32:58: refactor(api): standardize error response format
+2026-09-21T22:55:36: refactor(service): improve dependency injection
