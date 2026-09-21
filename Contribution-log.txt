@@ -13452,3 +13452,4 @@
 2026-09-21T13:42:32: docs(architecture): add component diagram
 2026-09-21T14:03:57: docs(api): document user endpoints
 2026-09-21T14:06:40: chore(git): update .gitignore
+2026-09-21T14:50:55: fix(perf): resolve memory leak in data stream
