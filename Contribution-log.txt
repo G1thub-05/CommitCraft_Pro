@@ -13459,3 +13459,4 @@
 2026-09-21T17:19:07: perf(db): add index to email column
 2026-09-21T18:06:02: fix(route): fix redirect loop after login
 2026-09-21T18:39:20: chore(git): update .gitignore
+2026-09-21T18:58:20: feat(email): integrate SendGrid
