@@ -13470,3 +13470,4 @@
 2026-09-22T02:02:08: feat(notifications): add push notification support
 2026-09-22T02:28:37: refactor(service): improve dependency injection
 2026-09-22T02:30:25: docs(api): document user endpoints
+2026-09-22T02:39:54: feat(filter): add price range filter
