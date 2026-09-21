@@ -13457,3 +13457,4 @@
 2026-09-21T16:11:56: feat(email): integrate SendGrid
 2026-09-21T16:41:51: docs(license): update copyright year
 2026-09-21T17:19:07: perf(db): add index to email column
+2026-09-21T18:06:02: fix(route): fix redirect loop after login
