@@ -13507,3 +13507,4 @@
 2026-09-22T23:30:39: perf(deps): replace heavy library with lightweight
 2026-09-23T00:00:18: chore(deps-dev): update jest to latest
 2026-09-23T02:28:12: minor tweaks
+2026-09-23T02:50:46: docs(api): document user endpoints
