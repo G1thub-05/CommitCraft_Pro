@@ -13481,3 +13481,4 @@
 2026-09-22T07:34:58: refactor(code): replace hardcoded constants
 2026-09-22T07:37:31: quick fix
 2026-09-22T08:21:59: final touch
+2026-09-22T09:22:23: docs(architecture): add component diagram
