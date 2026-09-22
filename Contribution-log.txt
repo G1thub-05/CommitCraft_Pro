@@ -13504,3 +13504,4 @@
 2026-09-22T22:17:05: ez patch
 2026-09-22T23:16:31: fix(api): correct calculation error in tax module
 2026-09-22T23:17:59: polishing
+2026-09-22T23:30:39: perf(deps): replace heavy library with lightweight
