@@ -13486,3 +13486,4 @@
 2026-09-22T10:04:07: docs(style): fix typos in README
 2026-09-22T10:18:23: fix(api): correct calculation error in tax module
 2026-09-22T11:13:21: oops
+2026-09-22T11:38:32: docs(changelog): add release notes for v1.2.0
