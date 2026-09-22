@@ -13508,3 +13508,4 @@
 2026-09-23T00:00:18: chore(deps-dev): update jest to latest
 2026-09-23T02:28:12: minor tweaks
 2026-09-23T02:50:46: docs(api): document user endpoints
+2026-09-23T05:12:29: docs(api): document user endpoints
