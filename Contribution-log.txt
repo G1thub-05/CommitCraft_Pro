@@ -13493,3 +13493,4 @@
 2026-09-22T15:13:24: feat(profile): allow users to upload avatar
 2026-09-22T16:40:18: refactor(ui): split large component into smaller ones
 2026-09-22T17:00:40: refactor(nav): simplify routing logic
+2026-09-22T17:10:22: docs(contrib): add contribution guidelines
