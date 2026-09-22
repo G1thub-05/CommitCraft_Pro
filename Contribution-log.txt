@@ -13488,3 +13488,4 @@
 2026-09-22T11:13:21: oops
 2026-09-22T11:38:32: docs(changelog): add release notes for v1.2.0
 2026-09-22T12:41:45: perf(render): memoize expensive components
+2026-09-22T13:45:29: cleanup
