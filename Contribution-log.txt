@@ -13476,3 +13476,4 @@
 2026-09-22T04:35:12: refactor(model): optimize data structures
 2026-09-22T04:38:34: refactor(utils): remove unused helper functions
 2026-09-22T06:03:14: wip
+2026-09-22T06:14:50: docs(setup): clarify local environment variables
