@@ -13526,3 +13526,4 @@
 2026-09-24T06:41:51: docs(setup): clarify local environment variables
 2026-09-24T08:06:59: feat(email): integrate SendGrid
 2026-09-24T09:19:50: refactor(auth): move auth logic to middleware
+2026-09-24T10:25:28: refactor(css): migrate to CSS variables
