@@ -13572,3 +13572,4 @@
 2026-09-27T03:50:58: feat(export): add CSV export for reports
 2026-09-27T04:49:38: feat(email): integrate SendGrid
 2026-09-27T04:58:21: feat(profile): allow users to upload avatar
+2026-09-27T05:06:25: docs(setup): clarify local environment variables
