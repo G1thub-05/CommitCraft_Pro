@@ -13564,3 +13564,4 @@
 2026-09-26T22:00:06: docs(architecture): add component diagram
 2026-09-26T22:26:01: chore(deps-dev): update jest to latest
 2026-09-26T22:38:24: feat(export): add CSV export for reports
+2026-09-26T23:36:32: fix(validation): allow special chars in username
