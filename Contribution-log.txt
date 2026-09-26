@@ -13538,3 +13538,4 @@
 2026-09-26T06:34:12: chore(deps): bump dependencies
 2026-09-26T08:54:11: feat(email): integrate SendGrid
 2026-09-26T09:37:15: cleanup
+2026-09-26T10:26:56: refactor(css): migrate to CSS variables
