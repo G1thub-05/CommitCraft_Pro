@@ -13570,3 +13570,4 @@
 2026-09-27T02:54:00: chore(config): update tailwind.config.js
 2026-09-27T03:44:20: refactor(auth): move auth logic to middleware
 2026-09-27T03:50:58: feat(export): add CSV export for reports
+2026-09-27T04:49:38: feat(email): integrate SendGrid
