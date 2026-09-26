@@ -13569,3 +13569,4 @@
 2026-09-27T00:56:50: perf(assets): compress static images
 2026-09-27T02:54:00: chore(config): update tailwind.config.js
 2026-09-27T03:44:20: refactor(auth): move auth logic to middleware
+2026-09-27T03:50:58: feat(export): add CSV export for reports
