@@ -13554,3 +13554,4 @@
 2026-09-26T18:00:54: refactor(ui): split large component into smaller ones
 2026-09-26T18:49:21: fix(api): correct calculation error in tax module
 2026-09-26T19:15:58: docs(style): fix typos in README
+2026-09-26T19:17:40: refactor(auth): move auth logic to middleware
