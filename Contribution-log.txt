@@ -13548,3 +13548,4 @@
 2026-09-26T14:33:47: refactor(code): replace hardcoded constants
 2026-09-26T14:41:37: chore(docker): update base image
 2026-09-26T15:20:24: fix(logs): suppress sensitive data in console
+2026-09-26T15:28:45: docs(contrib): add contribution guidelines
