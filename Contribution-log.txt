@@ -13607,3 +13607,4 @@
 2026-09-27T19:22:20: feat(settings): add password strength meter
 2026-09-27T20:57:56: refactor(service): improve dependency injection
 2026-09-27T20:59:13: quick fix
+2026-09-27T21:42:25: feat(api): add pagination to product list
