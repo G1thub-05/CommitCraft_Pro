@@ -13583,3 +13583,4 @@
 2026-09-27T09:06:40: ez patch
 2026-09-27T09:36:31: just committing
 2026-09-27T10:01:14: refactor(nav): simplify routing logic
+2026-09-27T10:13:04: refactor(css): migrate to CSS variables
