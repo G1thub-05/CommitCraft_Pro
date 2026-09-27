@@ -13579,3 +13579,4 @@
 2026-09-27T07:49:02: chore(deps): bump dependencies
 2026-09-27T08:11:26: feat(api): add pagination to product list
 2026-09-27T08:27:20: refactor(auth): move auth logic to middleware
+2026-09-27T08:39:56: feat(export): add CSV export for reports
