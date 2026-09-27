@@ -13596,3 +13596,4 @@
 2026-09-27T14:08:50: fix(css): fix z-index conflict in header
 2026-09-27T16:01:47: feat(api): add support for OAuth2 login
 2026-09-27T16:09:47: docs(contrib): add contribution guidelines
+2026-09-27T16:30:59: feat(export): add CSV export for reports
