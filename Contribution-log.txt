@@ -13616,3 +13616,4 @@
 2026-09-28T01:16:30: fix(css): fix z-index conflict in header
 2026-09-28T02:08:44: refactor(db): extract repository layer
 2026-09-28T02:20:52: polishing
+2026-09-28T03:44:14: refactor(nav): simplify routing logic
