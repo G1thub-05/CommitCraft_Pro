@@ -13585,3 +13585,4 @@
 2026-09-27T10:01:14: refactor(nav): simplify routing logic
 2026-09-27T10:13:04: refactor(css): migrate to CSS variables
 2026-09-27T10:16:35: wip
+2026-09-27T11:17:46: feat(map): integrate Google Maps API
