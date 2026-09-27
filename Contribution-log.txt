@@ -13612,3 +13612,4 @@
 2026-09-27T22:22:04: feat(email): integrate SendGrid
 2026-09-27T23:07:07: refactor(api): standardize error response format
 2026-09-27T23:08:52: just committing
+2026-09-27T23:34:43: docs(contrib): add contribution guidelines
