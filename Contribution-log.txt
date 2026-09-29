@@ -13628,3 +13628,4 @@
 2026-09-28T17:00:18: feat(notifications): add push notification support
 2026-09-28T20:00:42: fix(api): fix incorrect status code on 404
 2026-09-28T21:57:16: feat(search): implement fuzzy search
+2026-09-30T00:18:14: chore(config): update tailwind.config.js
