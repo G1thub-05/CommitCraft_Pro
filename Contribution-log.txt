@@ -13629,3 +13629,4 @@
 2026-09-28T20:00:42: fix(api): fix incorrect status code on 404
 2026-09-28T21:57:16: feat(search): implement fuzzy search
 2026-09-30T00:18:14: chore(config): update tailwind.config.js
+2026-09-30T02:21:27: fix(route): fix redirect loop after login
