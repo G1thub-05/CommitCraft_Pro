@@ -13650,3 +13650,4 @@
 2026-09-30T11:49:51: perf(assets): compress static images
 2026-09-30T13:34:01: perf(db): add index to email column
 2026-09-30T16:32:07: chore(build): remove legacy scripts
+2026-09-30T17:22:36: refactor(db): extract repository layer
