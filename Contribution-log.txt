@@ -13636,3 +13636,4 @@
 2026-09-30T05:51:22: refactor(service): improve dependency injection
 2026-09-30T06:26:48: feat(api): add support for OAuth2 login
 2026-09-30T06:55:39: chore(build): remove legacy scripts
+2026-09-30T07:22:32: feat(email): integrate SendGrid
