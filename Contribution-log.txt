@@ -13635,3 +13635,4 @@
 2026-09-30T04:29:27: docs(changelog): add release notes for v1.2.0
 2026-09-30T05:51:22: refactor(service): improve dependency injection
 2026-09-30T06:26:48: feat(api): add support for OAuth2 login
+2026-09-30T06:55:39: chore(build): remove legacy scripts
