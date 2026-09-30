@@ -13657,3 +13657,4 @@
 2026-09-30T19:21:30: perf(api): cache responses for public routes
 2026-09-30T20:00:51: perf(db): add index to email column
 2026-09-30T21:03:29: refactor(css): migrate to CSS variables
+2026-09-30T21:10:06: refactor(code): replace hardcoded constants
