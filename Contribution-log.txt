@@ -13652,3 +13652,4 @@
 2026-09-30T16:32:07: chore(build): remove legacy scripts
 2026-09-30T17:22:36: refactor(db): extract repository layer
 2026-09-30T17:30:13: feat(dashboard): add activity summary widget
+2026-09-30T17:52:49: refactor(ui): split large component into smaller ones
