@@ -13639,3 +13639,4 @@
 2026-09-30T07:22:32: feat(email): integrate SendGrid
 2026-09-30T07:23:32: chore(ci): update build pipeline configuration
 2026-09-30T07:40:57: typo
+2026-09-30T08:37:02: refactor(auth): move auth logic to middleware
