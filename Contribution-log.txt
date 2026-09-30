@@ -13655,3 +13655,4 @@
 2026-09-30T17:52:49: refactor(ui): split large component into smaller ones
 2026-09-30T18:30:15: chore(git): update .gitignore
 2026-09-30T19:21:30: perf(api): cache responses for public routes
+2026-09-30T20:00:51: perf(db): add index to email column
