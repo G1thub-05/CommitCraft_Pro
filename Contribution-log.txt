@@ -13684,3 +13684,4 @@
 2026-10-03T03:32:27: perf(api): cache responses for public routes
 2026-10-03T05:38:53: feat(api): add pagination to product list
 2026-10-03T06:15:23: typo
+2026-10-03T06:23:08: perf(assets): compress static images
