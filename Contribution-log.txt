@@ -13692,3 +13692,4 @@
 2026-10-03T08:49:18: oops
 2026-10-03T10:17:22: refactor(code): replace hardcoded constants
 2026-10-03T11:11:50: feat(dashboard): add activity summary widget
+2026-10-03T11:37:07: feat(export): add CSV export for reports
