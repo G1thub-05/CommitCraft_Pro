@@ -13705,3 +13705,4 @@
 2026-10-03T20:15:40: perf(deps): replace heavy library with lightweight
 2026-10-03T20:17:27: refactor(model): optimize data structures
 2026-10-03T21:45:35: feat(settings): add password strength meter
+2026-10-03T22:06:07: docs(changelog): add release notes for v1.2.0
