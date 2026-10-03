@@ -13690,3 +13690,4 @@
 2026-10-03T07:08:43: chore(deps): bump dependencies
 2026-10-03T08:16:03: refactor(ui): split large component into smaller ones
 2026-10-03T08:49:18: oops
+2026-10-03T10:17:22: refactor(code): replace hardcoded constants
