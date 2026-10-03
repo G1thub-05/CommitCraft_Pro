@@ -13703,3 +13703,4 @@
 2026-10-03T17:33:43: feat(notifications): add push notification support
 2026-10-03T18:01:20: ez patch
 2026-10-03T20:15:40: perf(deps): replace heavy library with lightweight
+2026-10-03T20:17:27: refactor(model): optimize data structures
