@@ -13718,3 +13718,4 @@
 2026-10-05T12:56:43: final touch
 2026-10-05T14:53:11: chore(docker): update base image
 2026-10-05T19:59:00: perf(db): add index to email column
+2026-10-05T20:46:53: minor tweaks
