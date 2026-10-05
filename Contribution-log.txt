@@ -13719,3 +13719,4 @@
 2026-10-05T14:53:11: chore(docker): update base image
 2026-10-05T19:59:00: perf(db): add index to email column
 2026-10-05T20:46:53: minor tweaks
+2026-10-05T21:30:57: fix(auth): resolve race condition in token refresh
