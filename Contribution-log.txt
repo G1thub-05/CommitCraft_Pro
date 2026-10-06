@@ -13722,3 +13722,4 @@
 2026-10-05T21:30:57: fix(auth): resolve race condition in token refresh
 2026-10-05T22:23:45: feat(email): integrate SendGrid
 2026-10-06T08:11:47: feat(api): add support for OAuth2 login
+2026-10-06T11:35:05: refactor(db): extract repository layer
