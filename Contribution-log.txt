@@ -13732,3 +13732,4 @@
 2026-10-10T01:20:45: feat(auth): add user registration endpoint
 2026-10-10T03:15:36: refactor(nav): simplify routing logic
 2026-10-10T05:06:39: refactor(ui): split large component into smaller ones
+2026-10-10T05:29:28: refactor(utils): remove unused helper functions
