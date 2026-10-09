@@ -13730,3 +13730,4 @@
 2026-10-08T15:43:35: more stuff
 2026-10-08T16:16:50: feat(dashboard): add activity summary widget
 2026-10-10T01:20:45: feat(auth): add user registration endpoint
+2026-10-10T03:15:36: refactor(nav): simplify routing logic
