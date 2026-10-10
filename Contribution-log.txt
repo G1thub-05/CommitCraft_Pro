@@ -13737,3 +13737,4 @@
 2026-10-10T10:04:16: chore(ci): update build pipeline configuration
 2026-10-10T10:31:23: refactor(code): replace hardcoded constants
 2026-10-10T13:10:58: chore(ci): update build pipeline configuration
+2026-10-10T13:29:28: fix(validation): allow special chars in username
