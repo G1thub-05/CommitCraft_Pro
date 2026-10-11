@@ -13745,3 +13745,4 @@
 2026-10-10T22:37:46: refactor(model): optimize data structures
 2026-10-10T22:48:34: refactor(db): extract repository layer
 2026-10-11T01:50:13: feat(search): implement fuzzy search
+2026-10-11T15:04:32: docs(changelog): add release notes for v1.2.0
