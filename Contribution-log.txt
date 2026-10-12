@@ -13798,3 +13798,4 @@
 2026-10-12T22:04:14: perf(bundle): enable tree-shaking
 2026-10-12T22:20:52: refactor(css): migrate to CSS variables
 2026-10-12T22:41:28: perf(db): add index to email column
+2026-10-12T22:53:21: refactor(css): migrate to CSS variables
