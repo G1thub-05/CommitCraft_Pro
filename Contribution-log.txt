@@ -13774,3 +13774,4 @@
 2026-10-12T12:59:33: perf(api): cache responses for public routes
 2026-10-12T14:53:43: perf(code): optimize loops
 2026-10-12T15:15:53: fix(logs): suppress sensitive data in console
+2026-10-12T15:37:57: refactor(auth): move auth logic to middleware
