@@ -13764,3 +13764,4 @@
 2026-10-12T10:18:27: fix(auth): resolve race condition in token refresh
 2026-10-12T10:39:03: feat(export): add CSV export for reports
 2026-10-12T10:50:41: perf(api): cache responses for public routes
+2026-10-12T11:01:21: fix(forms): fix submit button disabled state
