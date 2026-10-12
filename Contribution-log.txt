@@ -13802,3 +13802,4 @@
 2026-10-12T23:10:10: bug hunting
 2026-10-12T23:23:55: refactor(api): standardize error response format
 2026-10-13T01:35:45: feat(profile): allow users to upload avatar
+2026-10-13T01:48:14: feat(filter): add price range filter
