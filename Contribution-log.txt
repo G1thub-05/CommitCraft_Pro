@@ -13800,3 +13800,4 @@
 2026-10-12T22:41:28: perf(db): add index to email column
 2026-10-12T22:53:21: refactor(css): migrate to CSS variables
 2026-10-12T23:10:10: bug hunting
+2026-10-12T23:23:55: refactor(api): standardize error response format
