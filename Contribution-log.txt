@@ -13797,3 +13797,4 @@
 2026-10-12T21:54:37: refactor(ui): split large component into smaller ones
 2026-10-12T22:04:14: perf(bundle): enable tree-shaking
 2026-10-12T22:20:52: refactor(css): migrate to CSS variables
+2026-10-12T22:41:28: perf(db): add index to email column
