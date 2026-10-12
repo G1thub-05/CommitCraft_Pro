@@ -13758,3 +13758,4 @@
 2026-10-12T06:10:20: feat(filter): add price range filter
 2026-10-12T07:05:01: more stuff
 2026-10-12T07:14:21: feat(notifications): add push notification support
+2026-10-12T08:36:16: chore(config): update tailwind.config.js
