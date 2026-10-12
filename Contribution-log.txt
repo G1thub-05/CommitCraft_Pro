@@ -13789,3 +13789,4 @@
 2026-10-12T18:54:05: perf(deps): replace heavy library with lightweight
 2026-10-12T19:34:53: perf(code): optimize loops
 2026-10-12T19:42:41: refactor(api): standardize error response format
+2026-10-12T19:45:03: fix(ui): fix overflow issue on mobile
