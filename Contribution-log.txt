@@ -13809,3 +13809,4 @@
 2026-10-13T18:43:48: fix(auth): resolve race condition in token refresh
 2026-10-13T19:34:36: refactor(code): replace hardcoded constants
 2026-10-13T19:35:53: feat(cart): add 'save for later' functionality
+2026-10-13T19:48:24: perf(bundle): enable tree-shaking
