@@ -13821,3 +13821,4 @@
 2026-10-14T14:30:09: chore(ci): update build pipeline configuration
 2026-10-14T14:57:37: chore(deps-dev): update jest to latest
 2026-10-14T16:40:41: chore(git): update .gitignore
+2026-10-14T19:19:15: fix(validation): allow special chars in username
