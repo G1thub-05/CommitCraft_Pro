@@ -13823,3 +13823,4 @@
 2026-10-14T16:40:41: chore(git): update .gitignore
 2026-10-14T19:19:15: fix(validation): allow special chars in username
 2026-10-14T19:51:24: refactor(service): improve dependency injection
+2026-10-14T21:30:39: refactor(utils): remove unused helper functions
