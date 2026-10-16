@@ -13830,3 +13830,4 @@
 2026-10-15T15:16:52: chore(config): update tailwind.config.js
 2026-10-15T17:52:29: perf(deps): replace heavy library with lightweight
 2026-10-16T00:18:50: docs(readme): add project badges
+2026-10-16T12:29:01: feat(cart): add 'save for later' functionality
