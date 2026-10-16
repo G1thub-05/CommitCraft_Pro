@@ -13832,3 +13832,4 @@
 2026-10-16T00:18:50: docs(readme): add project badges
 2026-10-16T12:29:01: feat(cart): add 'save for later' functionality
 2026-10-16T15:06:02: refactor(code): replace hardcoded constants
+2026-10-16T22:52:04: refactor(css): migrate to CSS variables
