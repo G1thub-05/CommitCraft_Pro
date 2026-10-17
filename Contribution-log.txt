@@ -13834,3 +13834,4 @@
 2026-10-16T15:06:02: refactor(code): replace hardcoded constants
 2026-10-16T22:52:04: refactor(css): migrate to CSS variables
 2026-10-18T00:15:15: perf(api): cache responses for public routes
+2026-10-18T03:48:32: feat(notifications): add push notification support
