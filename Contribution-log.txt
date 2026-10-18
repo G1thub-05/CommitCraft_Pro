@@ -13858,3 +13858,4 @@
 2026-10-18T18:29:16: refactor(auth): move auth logic to middleware
 2026-10-18T18:34:05: docs(readme): add project badges
 2026-10-18T18:44:22: fix(forms): fix submit button disabled state
+2026-10-18T18:48:54: refactor(utils): remove unused helper functions
