@@ -13864,3 +13864,4 @@
 2026-10-18T20:21:25: perf(query): reduce database fetch operations
 2026-10-18T20:33:17: feat(dashboard): add activity summary widget
 2026-10-18T20:42:56: chore(deps-dev): update jest to latest
+2026-10-18T22:54:04: refactor(api): standardize error response format
