@@ -13867,3 +13867,4 @@
 2026-10-18T22:54:04: refactor(api): standardize error response format
 2026-10-18T22:57:36: feat(auth): add user registration endpoint
 2026-10-18T23:04:53: chore(husky): add commit-msg linting
+2026-10-18T23:14:15: refactor(ui): split large component into smaller ones
