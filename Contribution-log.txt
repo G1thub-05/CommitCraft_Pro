@@ -13857,3 +13857,4 @@
 2026-10-18T17:37:39: refactor(ui): split large component into smaller ones
 2026-10-18T18:29:16: refactor(auth): move auth logic to middleware
 2026-10-18T18:34:05: docs(readme): add project badges
+2026-10-18T18:44:22: fix(forms): fix submit button disabled state
