@@ -13840,3 +13840,4 @@
 2026-10-18T04:56:10: more stuff
 2026-10-18T06:39:19: chore(git): update .gitignore
 2026-10-18T07:27:22: fix(auth): resolve race condition in token refresh
+2026-10-18T07:35:10: refactor(api): standardize error response format
