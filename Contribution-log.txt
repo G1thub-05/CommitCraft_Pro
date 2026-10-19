@@ -13872,3 +13872,4 @@
 2026-10-19T08:55:51: perf(assets): compress static images
 2026-10-19T22:30:24: refactor(auth): move auth logic to middleware
 2026-10-19T23:21:23: typo
+2026-10-20T00:19:56: refactor(utils): remove unused helper functions
