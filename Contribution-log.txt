@@ -13880,3 +13880,4 @@
 2026-10-20T02:33:20: refactor(db): extract repository layer
 2026-10-20T04:21:57: docs(setup): clarify local environment variables
 2026-10-20T05:05:16: refactor(code): replace hardcoded constants
+2026-10-20T05:30:34: feat(export): add CSV export for reports
