@@ -13915,3 +13915,4 @@
 2026-10-20T19:10:38: feat(search): implement fuzzy search
 2026-10-20T19:33:03: fix(db): prevent duplicate user insertion
 2026-10-20T19:41:11: feat(cart): add 'save for later' functionality
+2026-10-20T20:04:25: refactor(api): standardize error response format
