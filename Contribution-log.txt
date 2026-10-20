@@ -13917,3 +13917,4 @@
 2026-10-20T19:41:11: feat(cart): add 'save for later' functionality
 2026-10-20T20:04:25: refactor(api): standardize error response format
 2026-10-20T20:14:14: oops
+2026-10-20T21:27:00: docs(setup): clarify local environment variables
