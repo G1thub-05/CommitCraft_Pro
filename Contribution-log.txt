@@ -13896,3 +13896,4 @@
 2026-10-20T09:54:50: fix(i18n): fix broken string interpolation
 2026-10-20T10:35:24: bug hunting
 2026-10-20T11:39:44: refactor(service): improve dependency injection
+2026-10-20T11:46:58: feat(api): add support for OAuth2 login
