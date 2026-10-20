@@ -13898,3 +13898,4 @@
 2026-10-20T11:39:44: refactor(service): improve dependency injection
 2026-10-20T11:46:58: feat(api): add support for OAuth2 login
 2026-10-20T12:38:41: fix(api): fix incorrect status code on 404
+2026-10-20T13:33:23: refactor(api): standardize error response format
