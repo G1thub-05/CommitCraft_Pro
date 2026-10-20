@@ -13903,3 +13903,4 @@
 2026-10-20T14:00:54: feat(api): add pagination to product list
 2026-10-20T14:01:46: docs(changelog): add release notes for v1.2.0
 2026-10-20T14:14:28: feat(email): integrate SendGrid
+2026-10-20T14:20:04: refactor(ui): split large component into smaller ones
