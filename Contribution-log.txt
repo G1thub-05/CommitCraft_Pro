@@ -13890,3 +13890,4 @@
 2026-10-20T07:24:20: fix(cart): resolve state mismatch
 2026-10-20T08:12:02: more stuff
 2026-10-20T08:15:01: oops
+2026-10-20T08:52:50: perf(network): enable gzip compression
