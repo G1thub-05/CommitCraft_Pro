@@ -13934,3 +13934,4 @@
 2026-10-21T15:14:20: fix(perf): resolve memory leak in data stream
 2026-10-21T17:27:21: refactor(utils): remove unused helper functions
 2026-10-21T17:54:14: chore(assets): remove unused icons
+2026-10-21T21:33:40: feat(api): add support for OAuth2 login
