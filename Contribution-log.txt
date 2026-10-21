@@ -13943,3 +13943,4 @@
 2026-10-22T02:25:19: chore(config): update tailwind.config.js
 2026-10-22T02:56:24: perf(assets): compress static images
 2026-10-22T03:50:01: perf(bundle): enable tree-shaking
+2026-10-22T04:22:07: refactor(api): standardize error response format
