@@ -13937,3 +13937,4 @@
 2026-10-21T21:33:40: feat(api): add support for OAuth2 login
 2026-10-21T22:37:44: refactor(ui): split large component into smaller ones
 2026-10-22T00:37:39: fix(search): handle empty queries gracefully
+2026-10-22T01:16:10: refactor(utils): remove unused helper functions
