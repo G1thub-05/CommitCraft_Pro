@@ -13942,3 +13942,4 @@
 2026-10-22T02:13:02: ez patch
 2026-10-22T02:25:19: chore(config): update tailwind.config.js
 2026-10-22T02:56:24: perf(assets): compress static images
+2026-10-22T03:50:01: perf(bundle): enable tree-shaking
