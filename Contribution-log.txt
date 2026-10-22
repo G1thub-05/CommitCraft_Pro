@@ -13994,3 +13994,4 @@
 2026-10-23T00:28:42: fix(ui): fix overflow issue on mobile
 2026-10-23T00:42:52: minor tweaks
 2026-10-23T00:48:52: feat(export): add CSV export for reports
+2026-10-23T00:53:41: fix(auth): resolve race condition in token refresh
