@@ -13978,3 +13978,4 @@
 2026-10-22T16:33:21: more stuff
 2026-10-22T18:01:58: minor tweaks
 2026-10-22T18:04:23: refactor(nav): simplify routing logic
+2026-10-22T18:43:02: docs(readme): add project badges
