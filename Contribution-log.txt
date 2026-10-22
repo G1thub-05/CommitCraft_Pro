@@ -13995,3 +13995,4 @@
 2026-10-23T00:42:52: minor tweaks
 2026-10-23T00:48:52: feat(export): add CSV export for reports
 2026-10-23T00:53:41: fix(auth): resolve race condition in token refresh
+2026-10-23T01:28:48: chore(git): update .gitignore
