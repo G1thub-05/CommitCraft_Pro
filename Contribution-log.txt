@@ -13989,3 +13989,4 @@
 2026-10-22T22:07:45: feat(notifications): add push notification support
 2026-10-22T22:15:50: fix(perf): resolve memory leak in data stream
 2026-10-22T23:06:41: fix(api): fix incorrect status code on 404
+2026-10-22T23:31:15: fix(auth): resolve race condition in token refresh
