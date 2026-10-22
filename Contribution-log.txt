@@ -13951,3 +13951,4 @@
 2026-10-22T06:43:32: refactor(utils): remove unused helper functions
 2026-10-22T07:13:07: ez patch
 2026-10-22T07:20:54: polishing
+2026-10-22T07:54:20: docs(readme): add project badges
