@@ -13967,3 +13967,4 @@
 2026-10-22T12:10:59: wip
 2026-10-22T12:14:33: fix(route): fix redirect loop after login
 2026-10-22T12:23:39: more stuff
+2026-10-22T13:05:12: docs(readme): add project badges
