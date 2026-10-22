@@ -13981,3 +13981,4 @@
 2026-10-22T18:43:02: docs(readme): add project badges
 2026-10-22T19:02:22: docs(changelog): add release notes for v1.2.0
 2026-10-22T19:19:10: docs(contrib): add contribution guidelines
+2026-10-22T19:37:54: chore(docker): update base image
