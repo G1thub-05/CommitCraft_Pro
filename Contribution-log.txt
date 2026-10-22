@@ -13991,3 +13991,4 @@
 2026-10-22T23:06:41: fix(api): fix incorrect status code on 404
 2026-10-22T23:31:15: fix(auth): resolve race condition in token refresh
 2026-10-22T23:42:10: refactor(nav): simplify routing logic
+2026-10-23T00:28:42: fix(ui): fix overflow issue on mobile
