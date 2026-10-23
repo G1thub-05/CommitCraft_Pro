@@ -14034,3 +14034,4 @@
 2026-10-23T17:22:01: polishing
 2026-10-23T18:01:54: minor tweaks
 2026-10-23T18:50:10: refactor(nav): simplify routing logic
+2026-10-23T19:12:29: feat(map): integrate Google Maps API
