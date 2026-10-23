@@ -14016,3 +14016,4 @@
 2026-10-23T08:01:04: perf(bundle): enable tree-shaking
 2026-10-23T08:37:13: fix(search): handle empty queries gracefully
 2026-10-23T09:15:16: feat(settings): add password strength meter
+2026-10-23T10:33:29: docs(contrib): add contribution guidelines
