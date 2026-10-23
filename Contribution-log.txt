@@ -14013,3 +14013,4 @@
 2026-10-23T07:43:54: perf(db): add index to email column
 2026-10-23T07:52:42: chore(ci): update build pipeline configuration
 2026-10-23T07:56:54: perf(render): memoize expensive components
+2026-10-23T08:01:04: perf(bundle): enable tree-shaking
