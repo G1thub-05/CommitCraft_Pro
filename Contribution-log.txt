@@ -14006,3 +14006,4 @@
 2026-10-23T05:53:19: fix(perf): resolve memory leak in data stream
 2026-10-23T06:13:26: cleanup
 2026-10-23T06:42:28: bug hunting
+2026-10-23T06:52:35: docs(setup): clarify local environment variables
