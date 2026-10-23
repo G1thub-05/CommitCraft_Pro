@@ -14042,3 +14042,4 @@
 2026-10-23T21:37:06: fix(logs): suppress sensitive data in console
 2026-10-23T22:16:01: minor tweaks
 2026-10-23T22:16:05: just committing
+2026-10-23T22:18:02: refactor(utils): remove unused helper functions
