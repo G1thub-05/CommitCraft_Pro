@@ -14082,3 +14082,4 @@
 2026-10-24T17:51:59: feat(export): add CSV export for reports
 2026-10-24T18:18:01: docs(api): document user endpoints
 2026-10-24T20:05:42: feat(map): integrate Google Maps API
+2026-10-24T20:38:06: fix(validation): allow special chars in username
