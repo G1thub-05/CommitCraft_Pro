@@ -14084,3 +14084,4 @@
 2026-10-24T20:05:42: feat(map): integrate Google Maps API
 2026-10-24T20:38:06: fix(validation): allow special chars in username
 2026-10-24T21:04:29: docs(api): document user endpoints
+2026-10-24T21:10:00: refactor(api): standardize error response format
