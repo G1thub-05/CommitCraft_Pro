@@ -14087,3 +14087,4 @@
 2026-10-24T21:10:00: refactor(api): standardize error response format
 2026-10-24T21:26:39: fix(ui): fix overflow issue on mobile
 2026-10-24T21:55:17: cleanup
+2026-10-24T22:01:48: docs(readme): add setup instructions
