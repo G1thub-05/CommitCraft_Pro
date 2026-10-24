@@ -14075,3 +14075,4 @@
 2026-10-24T12:47:32: fix(ui): fix overflow issue on mobile
 2026-10-24T12:48:48: chore(deps): bump dependencies
 2026-10-24T13:38:36: wip
+2026-10-24T13:50:48: docs(readme): add project badges
