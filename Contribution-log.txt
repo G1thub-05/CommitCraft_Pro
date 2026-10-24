@@ -14090,3 +14090,4 @@
 2026-10-24T22:01:48: docs(readme): add setup instructions
 2026-10-24T22:25:38: docs(api): document user endpoints
 2026-10-24T23:17:51: docs(api): document user endpoints
+2026-10-24T23:18:24: feat(search): implement fuzzy search
