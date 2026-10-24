@@ -14069,3 +14069,4 @@
 2026-10-24T11:00:33: fix(db): prevent duplicate user insertion
 2026-10-24T11:14:47: more stuff
 2026-10-24T11:30:19: chore(config): update tailwind.config.js
+2026-10-24T11:39:31: refactor(utils): remove unused helper functions
