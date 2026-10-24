@@ -14064,3 +14064,4 @@
 2026-10-24T08:45:03: feat(profile): allow users to upload avatar
 2026-10-24T09:03:52: feat(cart): add 'save for later' functionality
 2026-10-24T10:07:53: docs(license): update copyright year
+2026-10-24T10:49:18: fix(i18n): fix broken string interpolation
