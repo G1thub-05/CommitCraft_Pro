@@ -14061,3 +14061,4 @@
 2026-10-24T06:46:58: wip
 2026-10-24T06:48:42: perf(ui): lazy load images
 2026-10-24T07:15:14: docs(setup): clarify local environment variables
+2026-10-24T08:45:03: feat(profile): allow users to upload avatar
