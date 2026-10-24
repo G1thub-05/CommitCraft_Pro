@@ -14079,3 +14079,4 @@
 2026-10-24T15:32:28: refactor(service): improve dependency injection
 2026-10-24T16:39:28: refactor(nav): simplify routing logic
 2026-10-24T17:27:16: feat(search): implement fuzzy search
+2026-10-24T17:51:59: feat(export): add CSV export for reports
