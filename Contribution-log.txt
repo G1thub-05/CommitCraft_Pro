@@ -14076,3 +14076,4 @@
 2026-10-24T12:48:48: chore(deps): bump dependencies
 2026-10-24T13:38:36: wip
 2026-10-24T13:50:48: docs(readme): add project badges
+2026-10-24T15:32:28: refactor(service): improve dependency injection
