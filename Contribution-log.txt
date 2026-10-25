@@ -14091,3 +14091,4 @@
 2026-10-24T22:25:38: docs(api): document user endpoints
 2026-10-24T23:17:51: docs(api): document user endpoints
 2026-10-24T23:18:24: feat(search): implement fuzzy search
+2026-10-26T00:32:45: fix(route): fix redirect loop after login
