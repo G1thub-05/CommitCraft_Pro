@@ -14094,3 +14094,4 @@
 2026-10-26T00:32:45: fix(route): fix redirect loop after login
 2026-10-26T05:25:55: fix(auth): resolve race condition in token refresh
 2026-10-26T06:06:24: feat(ui): implement dark mode toggle
+2026-10-26T07:17:47: fix(css): fix z-index conflict in header
