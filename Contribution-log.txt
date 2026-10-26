@@ -14104,3 +14104,4 @@
 2026-10-26T19:17:48: feat(api): add support for OAuth2 login
 2026-10-27T00:26:49: feat(search): implement fuzzy search
 2026-10-27T02:01:47: perf(render): memoize expensive components
+2026-10-27T03:40:34: refactor(auth): move auth logic to middleware
