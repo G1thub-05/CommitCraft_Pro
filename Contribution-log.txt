@@ -14102,3 +14102,4 @@
 2026-10-26T16:24:43: fix(search): handle empty queries gracefully
 2026-10-26T17:15:39: feat(settings): add password strength meter
 2026-10-26T19:17:48: feat(api): add support for OAuth2 login
+2026-10-27T00:26:49: feat(search): implement fuzzy search
