@@ -14099,3 +14099,4 @@
 2026-10-26T12:40:44: perf(bundle): enable tree-shaking
 2026-10-26T13:24:04: just committing
 2026-10-26T14:18:58: feat(map): integrate Google Maps API
+2026-10-26T16:24:43: fix(search): handle empty queries gracefully
