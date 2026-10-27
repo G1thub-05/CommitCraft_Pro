@@ -14108,3 +14108,4 @@
 2026-10-27T04:04:47: chore(config): update tailwind.config.js
 2026-10-27T04:16:20: more stuff
 2026-10-27T06:36:19: perf(db): add index to email column
+2026-10-27T07:30:18: feat(email): integrate SendGrid
