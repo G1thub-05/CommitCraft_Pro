@@ -14125,3 +14125,4 @@
 2026-10-28T04:09:21: chore(config): update tailwind.config.js
 2026-10-28T04:33:12: refactor(nav): simplify routing logic
 2026-10-28T04:36:27: refactor(css): migrate to CSS variables
+2026-10-28T05:03:07: refactor(service): improve dependency injection
