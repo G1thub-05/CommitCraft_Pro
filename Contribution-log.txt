@@ -14156,3 +14156,4 @@
 2026-10-28T20:21:36: cleanup
 2026-10-28T20:42:28: refactor(css): migrate to CSS variables
 2026-10-28T21:15:36: docs(license): update copyright year
+2026-10-28T21:25:43: feat(filter): add price range filter
