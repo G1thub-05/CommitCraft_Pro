@@ -14151,3 +14151,4 @@
 2026-10-28T18:41:42: docs(license): update copyright year
 2026-10-28T19:18:41: chore(assets): remove unused icons
 2026-10-28T19:28:21: perf(render): memoize expensive components
+2026-10-28T20:15:11: perf(api): cache responses for public routes
