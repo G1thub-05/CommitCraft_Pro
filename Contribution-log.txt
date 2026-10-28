@@ -14159,3 +14159,4 @@
 2026-10-28T21:25:43: feat(filter): add price range filter
 2026-10-28T21:47:17: just committing
 2026-10-28T21:52:47: perf(code): optimize loops
+2026-10-28T21:55:48: docs(architecture): add component diagram
