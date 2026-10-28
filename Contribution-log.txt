@@ -14146,3 +14146,4 @@
 2026-10-28T15:13:53: feat(api): add support for OAuth2 login
 2026-10-28T15:49:39: final touch
 2026-10-28T16:28:37: refactor(css): migrate to CSS variables
+2026-10-28T16:34:22: fix(forms): fix submit button disabled state
