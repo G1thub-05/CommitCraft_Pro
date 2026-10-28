@@ -14137,3 +14137,4 @@
 2026-10-28T09:21:20: docs(api): document user endpoints
 2026-10-28T09:39:12: perf(render): memoize expensive components
 2026-10-28T11:08:16: bug hunting
+2026-10-28T11:49:04: refactor(auth): move auth logic to middleware
