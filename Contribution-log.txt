@@ -14167,3 +14167,4 @@
 2026-10-29T04:35:57: fix(db): prevent duplicate user insertion
 2026-10-29T04:52:27: perf(query): reduce database fetch operations
 2026-10-29T07:24:13: refactor(nav): simplify routing logic
+2026-10-29T10:07:06: feat(export): add CSV export for reports
