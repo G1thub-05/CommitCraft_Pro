@@ -14170,3 +14170,4 @@
 2026-10-29T10:07:06: feat(export): add CSV export for reports
 2026-10-29T12:29:06: refactor(model): optimize data structures
 2026-10-29T14:35:36: refactor(utils): remove unused helper functions
+2026-10-29T15:20:50: refactor(auth): move auth logic to middleware
