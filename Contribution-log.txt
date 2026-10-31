@@ -14183,3 +14183,4 @@
 2026-11-01T00:03:28: minor tweaks
 2026-11-01T01:58:38: perf(bundle): enable tree-shaking
 2026-11-01T02:33:42: just committing
+2026-11-01T03:18:43: fix(i18n): fix broken string interpolation
