@@ -14182,3 +14182,4 @@
 2026-11-01T00:02:31: refactor(db): extract repository layer
 2026-11-01T00:03:28: minor tweaks
 2026-11-01T01:58:38: perf(bundle): enable tree-shaking
+2026-11-01T02:33:42: just committing
