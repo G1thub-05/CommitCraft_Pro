@@ -14181,3 +14181,4 @@
 2026-10-31T23:34:53: perf(deps): replace heavy library with lightweight
 2026-11-01T00:02:31: refactor(db): extract repository layer
 2026-11-01T00:03:28: minor tweaks
+2026-11-01T01:58:38: perf(bundle): enable tree-shaking
