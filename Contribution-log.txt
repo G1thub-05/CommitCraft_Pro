@@ -14206,3 +14206,4 @@
 2026-11-01T18:56:33: docs(api): document user endpoints
 2026-11-01T19:09:33: fix(logs): suppress sensitive data in console
 2026-11-01T19:55:27: refactor(model): optimize data structures
+2026-11-01T20:16:09: refactor(auth): move auth logic to middleware
