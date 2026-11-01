@@ -14203,3 +14203,4 @@
 2026-11-01T15:43:13: feat(map): integrate Google Maps API
 2026-11-01T16:27:38: refactor(code): replace hardcoded constants
 2026-11-01T17:21:11: chore(git): update .gitignore
+2026-11-01T18:56:33: docs(api): document user endpoints
