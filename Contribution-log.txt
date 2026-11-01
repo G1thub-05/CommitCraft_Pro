@@ -14189,3 +14189,4 @@
 2026-11-01T05:32:12: refactor(auth): move auth logic to middleware
 2026-11-01T05:53:03: refactor(utils): remove unused helper functions
 2026-11-01T06:22:11: fix(route): fix redirect loop after login
+2026-11-01T09:04:01: fix(forms): fix submit button disabled state
