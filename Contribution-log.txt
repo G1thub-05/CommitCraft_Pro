@@ -14187,3 +14187,4 @@
 2026-11-01T04:07:44: fix(cart): resolve state mismatch
 2026-11-01T05:27:35: feat(dashboard): add activity summary widget
 2026-11-01T05:32:12: refactor(auth): move auth logic to middleware
+2026-11-01T05:53:03: refactor(utils): remove unused helper functions
