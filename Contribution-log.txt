@@ -14201,3 +14201,4 @@
 2026-11-01T12:25:48: chore(ci): update build pipeline configuration
 2026-11-01T14:48:06: refactor(service): improve dependency injection
 2026-11-01T15:43:13: feat(map): integrate Google Maps API
+2026-11-01T16:27:38: refactor(code): replace hardcoded constants
