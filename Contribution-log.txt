@@ -14228,3 +14228,4 @@
 2026-11-03T23:35:39: refactor(nav): simplify routing logic
 2026-11-03T23:39:48: docs(config): document environment configuration
 2026-11-04T00:38:45: typo
+2026-11-04T04:11:48: fix(validation): allow special chars in username
