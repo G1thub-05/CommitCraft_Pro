@@ -14224,3 +14224,4 @@
 2026-11-03T17:14:56: refactor(ui): split large component into smaller ones
 2026-11-03T19:06:43: fix(validation): allow special chars in username
 2026-11-03T20:48:52: fix(css): fix z-index conflict in header
+2026-11-03T23:21:40: feat(filter): add price range filter
