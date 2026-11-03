@@ -14226,3 +14226,4 @@
 2026-11-03T20:48:52: fix(css): fix z-index conflict in header
 2026-11-03T23:21:40: feat(filter): add price range filter
 2026-11-03T23:35:39: refactor(nav): simplify routing logic
+2026-11-03T23:39:48: docs(config): document environment configuration
