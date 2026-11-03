@@ -14222,3 +14222,4 @@
 2026-11-03T13:03:59: quick fix
 2026-11-03T14:12:45: refactor(db): extract repository layer
 2026-11-03T17:14:56: refactor(ui): split large component into smaller ones
+2026-11-03T19:06:43: fix(validation): allow special chars in username
