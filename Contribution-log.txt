@@ -14232,3 +14232,4 @@
 2026-11-04T05:09:37: fix(cart): resolve state mismatch
 2026-11-04T08:39:45: refactor(ui): split large component into smaller ones
 2026-11-04T09:03:06: chore(deps): bump dependencies
+2026-11-04T11:07:56: fix(search): handle empty queries gracefully
