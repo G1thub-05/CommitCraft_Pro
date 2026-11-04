@@ -14242,3 +14242,4 @@
 2026-11-05T00:03:12: refactor(api): standardize error response format
 2026-11-05T00:26:30: feat(chat): implement real-time message delivery
 2026-11-05T00:31:58: refactor(utils): remove unused helper functions
+2026-11-05T00:48:59: feat(api): add support for OAuth2 login
