@@ -14245,3 +14245,4 @@
 2026-11-05T00:48:59: feat(api): add support for OAuth2 login
 2026-11-05T01:08:18: refactor(auth): move auth logic to middleware
 2026-11-05T02:04:22: chore(deps): bump dependencies
+2026-11-05T02:04:51: refactor(css): migrate to CSS variables
