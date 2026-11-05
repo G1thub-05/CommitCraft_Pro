@@ -14282,3 +14282,4 @@
 2026-11-05T16:39:17: perf(deps): replace heavy library with lightweight
 2026-11-05T16:51:57: chore(assets): remove unused icons
 2026-11-05T17:21:18: final touch
+2026-11-05T17:48:40: refactor(db): extract repository layer
