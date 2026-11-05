@@ -14275,3 +14275,4 @@
 2026-11-05T14:57:58: just committing
 2026-11-05T15:29:10: feat(search): implement fuzzy search
 2026-11-05T15:33:45: docs(changelog): add release notes for v1.2.0
+2026-11-05T15:53:14: refactor(api): standardize error response format
