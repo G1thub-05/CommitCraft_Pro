@@ -14285,3 +14285,4 @@
 2026-11-05T17:48:40: refactor(db): extract repository layer
 2026-11-05T18:13:18: feat(settings): add password strength meter
 2026-11-05T18:54:47: perf(db): add index to email column
+2026-11-05T19:50:56: fix(validation): allow special chars in username
