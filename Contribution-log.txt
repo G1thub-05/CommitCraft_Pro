@@ -14264,3 +14264,4 @@
 2026-11-05T09:43:32: refactor(nav): simplify routing logic
 2026-11-05T10:16:34: wip
 2026-11-05T10:27:00: refactor(ui): split large component into smaller ones
+2026-11-05T10:29:04: feat(api): add pagination to product list
