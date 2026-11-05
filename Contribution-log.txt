@@ -14271,3 +14271,4 @@
 2026-11-05T12:41:24: feat(chat): implement real-time message delivery
 2026-11-05T14:02:09: ez patch
 2026-11-05T14:18:18: chore(lint): fix pre-commit hook errors
+2026-11-05T14:33:35: refactor(db): extract repository layer
