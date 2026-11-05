@@ -14267,3 +14267,4 @@
 2026-11-05T10:29:04: feat(api): add pagination to product list
 2026-11-05T11:21:38: feat(filter): add price range filter
 2026-11-05T11:36:50: docs(setup): clarify local environment variables
+2026-11-05T11:57:42: fix(deps): update vulnerable library version
