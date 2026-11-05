@@ -14260,3 +14260,4 @@
 2026-11-05T06:41:56: feat(search): implement fuzzy search
 2026-11-05T08:28:59: chore(config): update tailwind.config.js
 2026-11-05T08:53:19: refactor(api): standardize error response format
+2026-11-05T09:19:20: docs(readme): add project badges
