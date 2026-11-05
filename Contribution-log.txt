@@ -14289,3 +14289,4 @@
 2026-11-05T20:07:33: chore(docker): update base image
 2026-11-05T20:32:55: fix(validation): allow special chars in username
 2026-11-05T22:15:16: cleanup
+2026-11-05T22:21:12: perf(db): add index to email column
