@@ -14257,3 +14257,4 @@
 2026-11-05T05:57:52: minor tweaks
 2026-11-05T06:04:23: refactor(ui): split large component into smaller ones
 2026-11-05T06:29:16: ez patch
+2026-11-05T06:41:56: feat(search): implement fuzzy search
