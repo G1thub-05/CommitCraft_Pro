@@ -14299,3 +14299,4 @@
 2026-11-06T18:20:18: minor tweaks
 2026-11-06T20:55:54: fix(api): correct calculation error in tax module
 2026-11-06T21:13:13: refactor(model): optimize data structures
+2026-11-06T21:54:52: feat(search): implement fuzzy search
