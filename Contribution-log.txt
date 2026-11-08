@@ -14318,3 +14318,4 @@
 2026-11-09T00:28:59: fix(forms): fix submit button disabled state
 2026-11-09T01:04:43: refactor(auth): move auth logic to middleware
 2026-11-09T01:07:44: docs(changelog): add release notes for v1.2.0
+2026-11-09T01:37:55: refactor(utils): remove unused helper functions
