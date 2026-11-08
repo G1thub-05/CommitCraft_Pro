@@ -14310,3 +14310,4 @@
 2026-11-08T11:07:05: perf(db): add index to email column
 2026-11-08T11:23:43: refactor(nav): simplify routing logic
 2026-11-08T13:10:57: wip
+2026-11-08T14:47:06: feat(profile): allow users to upload avatar
