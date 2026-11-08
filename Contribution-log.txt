@@ -14307,3 +14307,4 @@
 2026-11-08T01:37:30: perf(render): memoize expensive components
 2026-11-08T02:27:30: docs(license): update copyright year
 2026-11-08T03:08:19: perf(query): reduce database fetch operations
+2026-11-08T11:07:05: perf(db): add index to email column
