@@ -14316,3 +14316,4 @@
 2026-11-08T18:16:22: refactor(utils): remove unused helper functions
 2026-11-09T00:07:26: fix(cart): resolve state mismatch
 2026-11-09T00:28:59: fix(forms): fix submit button disabled state
+2026-11-09T01:04:43: refactor(auth): move auth logic to middleware
