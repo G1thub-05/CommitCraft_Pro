@@ -14311,3 +14311,4 @@
 2026-11-08T11:23:43: refactor(nav): simplify routing logic
 2026-11-08T13:10:57: wip
 2026-11-08T14:47:06: feat(profile): allow users to upload avatar
+2026-11-08T16:10:20: docs(architecture): add component diagram
