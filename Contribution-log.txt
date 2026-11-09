@@ -14366,3 +14366,4 @@
 2026-11-09T21:29:14: chore(git): update .gitignore
 2026-11-09T21:35:57: perf(query): reduce database fetch operations
 2026-11-09T22:19:48: final touch
+2026-11-09T23:09:18: docs(changelog): add release notes for v1.2.0
