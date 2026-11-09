@@ -14343,3 +14343,4 @@
 2026-11-09T08:17:12: perf(network): enable gzip compression
 2026-11-09T08:45:33: refactor(code): replace hardcoded constants
 2026-11-09T08:51:36: docs(readme): add setup instructions
+2026-11-09T09:48:07: feat(api): add support for OAuth2 login
