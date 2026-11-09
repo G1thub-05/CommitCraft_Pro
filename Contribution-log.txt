@@ -14342,3 +14342,4 @@
 2026-11-09T08:06:22: refactor(model): optimize data structures
 2026-11-09T08:17:12: perf(network): enable gzip compression
 2026-11-09T08:45:33: refactor(code): replace hardcoded constants
+2026-11-09T08:51:36: docs(readme): add setup instructions
