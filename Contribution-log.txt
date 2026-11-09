@@ -14348,3 +14348,4 @@
 2026-11-09T10:41:50: chore(assets): remove unused icons
 2026-11-09T10:49:33: docs(api): document user endpoints
 2026-11-09T11:16:39: oops
+2026-11-09T11:51:16: fix(css): fix z-index conflict in header
