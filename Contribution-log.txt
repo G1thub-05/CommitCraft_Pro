@@ -14346,3 +14346,4 @@
 2026-11-09T09:48:07: feat(api): add support for OAuth2 login
 2026-11-09T09:50:31: fix(deps): update vulnerable library version
 2026-11-09T10:41:50: chore(assets): remove unused icons
+2026-11-09T10:49:33: docs(api): document user endpoints
