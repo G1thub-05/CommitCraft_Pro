@@ -14344,3 +14344,4 @@
 2026-11-09T08:45:33: refactor(code): replace hardcoded constants
 2026-11-09T08:51:36: docs(readme): add setup instructions
 2026-11-09T09:48:07: feat(api): add support for OAuth2 login
+2026-11-09T09:50:31: fix(deps): update vulnerable library version
