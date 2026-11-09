@@ -14368,3 +14368,4 @@
 2026-11-09T22:19:48: final touch
 2026-11-09T23:09:18: docs(changelog): add release notes for v1.2.0
 2026-11-10T00:39:56: perf(render): memoize expensive components
+2026-11-10T02:15:37: docs(readme): add setup instructions
