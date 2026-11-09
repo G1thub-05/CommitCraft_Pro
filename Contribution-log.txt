@@ -14371,3 +14371,4 @@
 2026-11-10T02:15:37: docs(readme): add setup instructions
 2026-11-10T03:21:57: fix(ui): fix overflow issue on mobile
 2026-11-10T04:02:09: refactor(db): extract repository layer
+2026-11-10T04:10:46: perf(deps): replace heavy library with lightweight
