@@ -14388,3 +14388,4 @@
 2026-11-10T06:46:52: feat(email): integrate SendGrid
 2026-11-10T07:22:03: more stuff
 2026-11-10T07:33:40: chore(deps-dev): update jest to latest
+2026-11-10T07:52:42: fix(i18n): fix broken string interpolation
