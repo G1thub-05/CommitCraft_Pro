@@ -14393,3 +14393,4 @@
 2026-11-10T11:04:12: perf(network): enable gzip compression
 2026-11-10T11:19:50: fix(search): handle empty queries gracefully
 2026-11-10T11:30:59: refactor(code): replace hardcoded constants
+2026-11-10T12:20:40: fix(ui): fix overflow issue on mobile
