@@ -14398,3 +14398,4 @@
 2026-11-10T14:30:22: final touch
 2026-11-10T14:35:14: feat(export): add CSV export for reports
 2026-11-10T15:13:29: perf(render): memoize expensive components
+2026-11-10T15:59:19: refactor(nav): simplify routing logic
