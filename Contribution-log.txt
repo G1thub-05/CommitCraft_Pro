@@ -14424,3 +14424,4 @@
 2026-11-11T10:30:39: refactor(utils): remove unused helper functions
 2026-11-11T11:10:10: feat(api): add support for OAuth2 login
 2026-11-11T18:56:49: docs(readme): add setup instructions
+2026-11-11T20:54:31: refactor(auth): move auth logic to middleware
