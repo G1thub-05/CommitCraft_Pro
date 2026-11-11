@@ -14422,3 +14422,4 @@
 2026-11-11T08:20:14: typo
 2026-11-11T10:11:38: perf(query): reduce database fetch operations
 2026-11-11T10:30:39: refactor(utils): remove unused helper functions
+2026-11-11T11:10:10: feat(api): add support for OAuth2 login
