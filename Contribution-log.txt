@@ -14447,3 +14447,4 @@
 2026-11-13T03:51:48: refactor(api): standardize error response format
 2026-11-13T04:02:05: feat(api): add support for OAuth2 login
 2026-11-13T04:18:25: refactor(css): migrate to CSS variables
+2026-11-13T04:32:52: refactor(db): extract repository layer
