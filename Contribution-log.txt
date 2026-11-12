@@ -14429,3 +14429,4 @@
 2026-11-11T21:35:47: typo
 2026-11-12T04:35:06: refactor(utils): remove unused helper functions
 2026-11-12T07:04:57: feat(notifications): add push notification support
+2026-11-12T08:14:28: fix(validation): allow special chars in username
