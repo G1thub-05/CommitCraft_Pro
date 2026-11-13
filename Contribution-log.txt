@@ -14482,3 +14482,4 @@
 2026-11-13T15:18:31: feat(auth): add user registration endpoint
 2026-11-13T16:04:50: refactor(service): improve dependency injection
 2026-11-13T16:58:55: chore(deps): bump dependencies
+2026-11-13T17:30:38: chore(docker): update base image
