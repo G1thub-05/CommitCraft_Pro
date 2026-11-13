@@ -14457,3 +14457,4 @@
 2026-11-13T06:40:42: chore(build): remove legacy scripts
 2026-11-13T09:11:33: docs(contrib): add contribution guidelines
 2026-11-13T09:15:59: minor tweaks
+2026-11-13T09:32:59: refactor(code): replace hardcoded constants
