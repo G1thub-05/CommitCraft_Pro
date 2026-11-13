@@ -14483,3 +14483,4 @@
 2026-11-13T16:04:50: refactor(service): improve dependency injection
 2026-11-13T16:58:55: chore(deps): bump dependencies
 2026-11-13T17:30:38: chore(docker): update base image
+2026-11-13T17:48:07: fix(css): fix z-index conflict in header
