@@ -14466,3 +14466,4 @@
 2026-11-13T11:21:56: more stuff
 2026-11-13T11:29:05: fix(db): prevent duplicate user insertion
 2026-11-13T11:30:53: docs(readme): add setup instructions
+2026-11-13T11:36:12: chore(assets): remove unused icons
