@@ -14489,3 +14489,4 @@
 2026-11-13T20:09:51: refactor(ui): split large component into smaller ones
 2026-11-13T20:44:08: docs(readme): add setup instructions
 2026-11-13T22:01:19: docs(architecture): add component diagram
+2026-11-13T22:17:04: refactor(api): standardize error response format
