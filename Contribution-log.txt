@@ -14479,3 +14479,4 @@
 2026-11-13T14:33:53: refactor(nav): simplify routing logic
 2026-11-13T14:38:52: perf(query): reduce database fetch operations
 2026-11-13T14:45:05: perf(deps): replace heavy library with lightweight
+2026-11-13T15:18:31: feat(auth): add user registration endpoint
