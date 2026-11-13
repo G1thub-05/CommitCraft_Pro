@@ -14464,3 +14464,4 @@
 2026-11-13T10:40:57: docs(style): fix typos in README
 2026-11-13T11:02:53: fix(api): fix incorrect status code on 404
 2026-11-13T11:21:56: more stuff
+2026-11-13T11:29:05: fix(db): prevent duplicate user insertion
