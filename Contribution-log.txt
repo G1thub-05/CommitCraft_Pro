@@ -14485,3 +14485,4 @@
 2026-11-13T17:30:38: chore(docker): update base image
 2026-11-13T17:48:07: fix(css): fix z-index conflict in header
 2026-11-13T18:07:30: feat(notifications): add push notification support
+2026-11-13T18:28:06: feat(filter): add price range filter
