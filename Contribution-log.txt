@@ -14487,3 +14487,4 @@
 2026-11-13T18:07:30: feat(notifications): add push notification support
 2026-11-13T18:28:06: feat(filter): add price range filter
 2026-11-13T20:09:51: refactor(ui): split large component into smaller ones
+2026-11-13T20:44:08: docs(readme): add setup instructions
