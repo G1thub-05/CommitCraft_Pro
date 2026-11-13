@@ -14454,3 +14454,4 @@
 2026-11-13T05:59:47: just committing
 2026-11-13T06:12:05: oops
 2026-11-13T06:23:01: perf(ui): lazy load images
+2026-11-13T06:40:42: chore(build): remove legacy scripts
