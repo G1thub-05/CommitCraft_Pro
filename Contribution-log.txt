@@ -14460,3 +14460,4 @@
 2026-11-13T09:32:59: refactor(code): replace hardcoded constants
 2026-11-13T09:46:53: minor tweaks
 2026-11-13T10:01:03: more stuff
+2026-11-13T10:03:59: feat(profile): allow users to upload avatar
