@@ -14468,3 +14468,4 @@
 2026-11-13T11:30:53: docs(readme): add setup instructions
 2026-11-13T11:36:12: chore(assets): remove unused icons
 2026-11-13T11:49:14: just committing
+2026-11-13T11:57:19: refactor(api): standardize error response format
