@@ -14507,3 +14507,4 @@
 2026-11-17T20:04:35: fix(forms): fix submit button disabled state
 2026-11-17T20:32:16: refactor(nav): simplify routing logic
 2026-11-17T21:17:42: refactor(utils): remove unused helper functions
+2026-11-17T21:24:06: chore(build): remove legacy scripts
