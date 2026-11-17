@@ -14504,3 +14504,4 @@
 2026-11-17T10:04:50: docs(readme): add project badges
 2026-11-17T15:04:35: fix(auth): resolve race condition in token refresh
 2026-11-17T16:02:26: feat(search): implement fuzzy search
+2026-11-17T20:04:35: fix(forms): fix submit button disabled state
