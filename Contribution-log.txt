@@ -14508,3 +14508,4 @@
 2026-11-17T20:32:16: refactor(nav): simplify routing logic
 2026-11-17T21:17:42: refactor(utils): remove unused helper functions
 2026-11-17T21:24:06: chore(build): remove legacy scripts
+2026-11-18T03:50:55: docs(setup): clarify local environment variables
