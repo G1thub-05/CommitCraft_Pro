@@ -14505,3 +14505,4 @@
 2026-11-17T15:04:35: fix(auth): resolve race condition in token refresh
 2026-11-17T16:02:26: feat(search): implement fuzzy search
 2026-11-17T20:04:35: fix(forms): fix submit button disabled state
+2026-11-17T20:32:16: refactor(nav): simplify routing logic
