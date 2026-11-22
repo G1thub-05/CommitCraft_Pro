@@ -14515,3 +14515,4 @@
 2026-11-23T01:38:53: refactor(model): optimize data structures
 2026-11-23T01:54:55: fix(deps): update vulnerable library version
 2026-11-23T02:07:19: feat(notifications): add push notification support
+2026-11-23T02:12:34: feat(api): add support for OAuth2 login
