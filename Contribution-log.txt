@@ -14523,3 +14523,4 @@
 2026-11-23T04:45:26: feat(settings): add password strength meter
 2026-11-23T05:02:58: refactor(service): improve dependency injection
 2026-11-23T05:11:47: updates
+2026-11-23T05:19:19: refactor(auth): move auth logic to middleware
