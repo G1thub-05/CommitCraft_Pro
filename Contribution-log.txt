@@ -14518,3 +14518,4 @@
 2026-11-23T02:12:34: feat(api): add support for OAuth2 login
 2026-11-23T02:28:40: typo
 2026-11-23T02:42:29: fix(validation): allow special chars in username
+2026-11-23T04:39:02: refactor(code): replace hardcoded constants
