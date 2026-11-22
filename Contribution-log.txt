@@ -14510,3 +14510,4 @@
 2026-11-17T21:24:06: chore(build): remove legacy scripts
 2026-11-18T03:50:55: docs(setup): clarify local environment variables
 2026-11-18T12:29:26: docs(api): document user endpoints
+2026-11-23T00:05:54: docs(readme): add setup instructions
