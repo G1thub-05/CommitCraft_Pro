@@ -14530,3 +14530,4 @@
 2026-11-23T07:08:49: perf(bundle): enable tree-shaking
 2026-11-23T07:47:06: fix(logs): suppress sensitive data in console
 2026-11-23T08:13:26: feat(chat): implement real-time message delivery
+2026-11-23T08:29:29: fix(validation): allow special chars in username
