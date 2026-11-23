@@ -14549,3 +14549,4 @@
 2026-11-23T14:44:23: docs(setup): clarify local environment variables
 2026-11-23T16:04:20: chore(ci): update build pipeline configuration
 2026-11-23T16:16:32: refactor(code): replace hardcoded constants
+2026-11-23T17:10:16: chore(assets): remove unused icons
