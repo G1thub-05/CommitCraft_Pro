@@ -14527,3 +14527,4 @@
 2026-11-23T06:19:41: feat(search): implement fuzzy search
 2026-11-23T06:29:01: feat(ui): implement dark mode toggle
 2026-11-23T07:05:12: fix(route): fix redirect loop after login
+2026-11-23T07:08:49: perf(bundle): enable tree-shaking
