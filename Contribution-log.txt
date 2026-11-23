@@ -14571,3 +14571,4 @@
 2026-11-24T00:29:48: refactor(db): extract repository layer
 2026-11-24T02:29:15: final touch
 2026-11-24T02:35:38: fix(logs): suppress sensitive data in console
+2026-11-24T03:03:11: feat(map): integrate Google Maps API
