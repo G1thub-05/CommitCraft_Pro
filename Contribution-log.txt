@@ -14558,3 +14558,4 @@
 2026-11-23T19:33:06: bug hunting
 2026-11-23T19:39:26: fix(forms): fix submit button disabled state
 2026-11-23T19:50:08: updates
+2026-11-23T20:44:03: refactor(db): extract repository layer
