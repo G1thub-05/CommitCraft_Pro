@@ -14534,3 +14534,4 @@
 2026-11-23T08:40:43: perf(ui): lazy load images
 2026-11-23T09:17:30: refactor(auth): move auth logic to middleware
 2026-11-23T09:30:18: updates
+2026-11-23T09:33:16: refactor(ui): split large component into smaller ones
