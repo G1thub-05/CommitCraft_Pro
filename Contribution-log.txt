@@ -14563,3 +14563,4 @@
 2026-11-23T21:44:13: final touch
 2026-11-23T21:56:46: fix(route): fix redirect loop after login
 2026-11-23T22:05:33: feat(filter): add price range filter
+2026-11-23T22:49:34: refactor(utils): remove unused helper functions
