@@ -14567,3 +14567,4 @@
 2026-11-23T22:56:11: ez patch
 2026-11-23T23:11:39: refactor(auth): move auth logic to middleware
 2026-11-23T23:20:47: refactor(nav): simplify routing logic
+2026-11-23T23:26:02: feat(email): integrate SendGrid
