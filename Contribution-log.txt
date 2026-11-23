@@ -14546,3 +14546,4 @@
 2026-11-23T13:45:34: feat(cart): add 'save for later' functionality
 2026-11-23T13:55:08: refactor(css): migrate to CSS variables
 2026-11-23T13:56:23: fix(api): correct calculation error in tax module
+2026-11-23T14:44:23: docs(setup): clarify local environment variables
