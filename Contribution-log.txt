@@ -14542,3 +14542,4 @@
 2026-11-23T12:03:30: feat(settings): add password strength meter
 2026-11-23T12:20:06: feat(settings): add password strength meter
 2026-11-23T12:34:26: fix(logs): suppress sensitive data in console
+2026-11-23T12:40:37: perf(network): enable gzip compression
