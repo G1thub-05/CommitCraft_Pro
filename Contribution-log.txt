@@ -14585,3 +14585,4 @@
 2026-11-24T08:08:51: just committing
 2026-11-24T09:03:33: more stuff
 2026-11-24T09:39:41: chore(git): update .gitignore
+2026-11-24T09:55:26: chore(husky): add commit-msg linting
