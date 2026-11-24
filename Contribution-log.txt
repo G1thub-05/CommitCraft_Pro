@@ -14588,3 +14588,4 @@
 2026-11-24T09:55:26: chore(husky): add commit-msg linting
 2026-11-24T10:19:02: refactor(utils): remove unused helper functions
 2026-11-24T10:49:09: bug hunting
+2026-11-24T11:27:12: refactor(code): replace hardcoded constants
