@@ -14600,3 +14600,4 @@
 2026-11-24T20:47:56: feat(search): implement fuzzy search
 2026-11-24T21:23:17: more stuff
 2026-11-24T21:31:40: fix(auth): resolve race condition in token refresh
+2026-11-24T22:13:45: chore(assets): remove unused icons
