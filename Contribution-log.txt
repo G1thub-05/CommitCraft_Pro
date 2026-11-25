@@ -14603,3 +14603,4 @@
 2026-11-24T22:13:45: chore(assets): remove unused icons
 2026-11-24T23:03:27: feat(dashboard): add activity summary widget
 2026-11-24T23:28:43: refactor(db): extract repository layer
+2026-11-25T06:47:24: feat(filter): add price range filter
