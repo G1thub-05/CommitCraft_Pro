@@ -14611,3 +14611,4 @@
 2026-11-28T01:31:58: cleanup
 2026-11-28T01:42:04: docs(architecture): add component diagram
 2026-11-28T02:54:33: ez patch
+2026-11-28T03:17:45: refactor(nav): simplify routing logic
