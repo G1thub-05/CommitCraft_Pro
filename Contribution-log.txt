@@ -14645,3 +14645,4 @@
 2026-11-28T19:01:01: fix(css): fix z-index conflict in header
 2026-11-28T19:27:49: docs(api): document user endpoints
 2026-11-28T20:11:24: refactor(css): migrate to CSS variables
+2026-11-28T20:18:11: polishing
