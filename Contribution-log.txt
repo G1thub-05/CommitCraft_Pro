@@ -14635,3 +14635,4 @@
 2026-11-28T14:08:44: refactor(utils): remove unused helper functions
 2026-11-28T16:09:50: refactor(css): migrate to CSS variables
 2026-11-28T16:27:43: chore(git): update .gitignore
+2026-11-28T16:33:18: fix(i18n): fix broken string interpolation
