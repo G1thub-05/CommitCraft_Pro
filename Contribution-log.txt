@@ -14618,3 +14618,4 @@
 2026-11-28T04:25:50: docs(contrib): add contribution guidelines
 2026-11-28T05:50:23: chore(lint): fix pre-commit hook errors
 2026-11-28T06:21:42: docs(readme): add setup instructions
+2026-11-28T06:50:26: feat(api): add pagination to product list
