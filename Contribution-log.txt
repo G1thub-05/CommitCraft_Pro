@@ -14632,3 +14632,4 @@
 2026-11-28T13:29:19: fix(api): fix incorrect status code on 404
 2026-11-28T13:53:35: docs(setup): clarify local environment variables
 2026-11-28T14:06:58: feat(search): implement fuzzy search
+2026-11-28T14:08:44: refactor(utils): remove unused helper functions
