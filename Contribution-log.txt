@@ -14624,3 +14624,4 @@
 2026-11-28T09:50:33: refactor(code): replace hardcoded constants
 2026-11-28T11:23:48: refactor(ui): split large component into smaller ones
 2026-11-28T11:44:35: docs(architecture): add component diagram
+2026-11-28T11:49:39: docs(readme): add setup instructions
