@@ -14625,3 +14625,4 @@
 2026-11-28T11:23:48: refactor(ui): split large component into smaller ones
 2026-11-28T11:44:35: docs(architecture): add component diagram
 2026-11-28T11:49:39: docs(readme): add setup instructions
+2026-11-28T11:56:04: feat(auth): add user registration endpoint
