@@ -14626,3 +14626,4 @@
 2026-11-28T11:44:35: docs(architecture): add component diagram
 2026-11-28T11:49:39: docs(readme): add setup instructions
 2026-11-28T11:56:04: feat(auth): add user registration endpoint
+2026-11-28T12:20:03: refactor(utils): remove unused helper functions
