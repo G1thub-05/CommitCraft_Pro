@@ -14669,3 +14669,4 @@
 2026-12-01T07:49:48: fix(ui): fix overflow issue on mobile
 2026-12-01T08:53:04: fix(db): prevent duplicate user insertion
 2026-12-01T10:16:01: perf(render): memoize expensive components
+2026-12-01T12:08:31: docs(changelog): add release notes for v1.2.0
