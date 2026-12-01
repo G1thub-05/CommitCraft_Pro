@@ -14694,3 +14694,4 @@
 2026-12-01T22:01:51: refactor(ui): split large component into smaller ones
 2026-12-01T22:08:34: feat(settings): add password strength meter
 2026-12-01T22:19:12: docs(config): document environment configuration
+2026-12-01T22:36:39: perf(bundle): enable tree-shaking
