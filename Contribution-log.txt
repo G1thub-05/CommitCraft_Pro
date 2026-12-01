@@ -14662,3 +14662,4 @@
 2026-12-01T03:30:41: docs(readme): add project badges
 2026-12-01T03:36:01: refactor(db): extract repository layer
 2026-12-01T05:53:51: fix(deps): update vulnerable library version
+2026-12-01T06:04:54: perf(bundle): enable tree-shaking
