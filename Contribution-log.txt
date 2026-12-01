@@ -14673,3 +14673,4 @@
 2026-12-01T12:12:47: docs(setup): clarify local environment variables
 2026-12-01T12:26:44: updates
 2026-12-01T12:31:17: feat(profile): allow users to upload avatar
+2026-12-01T13:19:15: feat(cart): add 'save for later' functionality
