@@ -14680,3 +14680,4 @@
 2026-12-01T14:01:36: refactor(model): optimize data structures
 2026-12-01T14:34:23: refactor(service): improve dependency injection
 2026-12-01T15:05:11: feat(cart): add 'save for later' functionality
+2026-12-01T16:02:28: fix(api): fix incorrect status code on 404
