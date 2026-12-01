@@ -14664,3 +14664,4 @@
 2026-12-01T05:53:51: fix(deps): update vulnerable library version
 2026-12-01T06:04:54: perf(bundle): enable tree-shaking
 2026-12-01T06:17:16: refactor(model): optimize data structures
+2026-12-01T06:20:59: docs(contrib): add contribution guidelines
