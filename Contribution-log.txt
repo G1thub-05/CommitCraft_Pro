@@ -14666,3 +14666,4 @@
 2026-12-01T06:17:16: refactor(model): optimize data structures
 2026-12-01T06:20:59: docs(contrib): add contribution guidelines
 2026-12-01T07:10:12: feat(settings): add password strength meter
+2026-12-01T07:49:48: fix(ui): fix overflow issue on mobile
