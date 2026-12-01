@@ -14698,3 +14698,4 @@
 2026-12-01T22:45:19: chore(deps): bump dependencies
 2026-12-01T23:27:03: docs(api): document user endpoints
 2026-12-02T01:22:06: docs(readme): add setup instructions
+2026-12-02T04:52:39: perf(bundle): enable tree-shaking
