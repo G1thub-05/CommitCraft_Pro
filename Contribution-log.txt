@@ -14667,3 +14667,4 @@
 2026-12-01T06:20:59: docs(contrib): add contribution guidelines
 2026-12-01T07:10:12: feat(settings): add password strength meter
 2026-12-01T07:49:48: fix(ui): fix overflow issue on mobile
+2026-12-01T08:53:04: fix(db): prevent duplicate user insertion
