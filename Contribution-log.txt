@@ -14685,3 +14685,4 @@
 2026-12-01T17:11:16: oops
 2026-12-01T17:14:10: just committing
 2026-12-01T18:23:47: docs(license): update copyright year
+2026-12-01T18:41:08: feat(profile): allow users to upload avatar
