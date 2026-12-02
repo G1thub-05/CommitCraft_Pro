@@ -14703,3 +14703,4 @@
 2026-12-02T11:54:22: refactor(code): replace hardcoded constants
 2026-12-02T15:16:11: refactor(ui): split large component into smaller ones
 2026-12-02T16:38:45: chore(ci): update build pipeline configuration
+2026-12-02T17:06:42: chore(docker): update base image
