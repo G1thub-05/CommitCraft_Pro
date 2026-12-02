@@ -14709,3 +14709,4 @@
 2026-12-02T21:49:21: chore(git): update .gitignore
 2026-12-03T00:00:20: feat(notifications): add push notification support
 2026-12-03T01:21:39: fix(css): fix z-index conflict in header
+2026-12-03T01:28:20: perf(render): memoize expensive components
