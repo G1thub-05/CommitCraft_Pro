@@ -14707,3 +14707,4 @@
 2026-12-02T18:36:49: fix(deps): update vulnerable library version
 2026-12-02T19:07:47: chore(deps): bump dependencies
 2026-12-02T21:49:21: chore(git): update .gitignore
+2026-12-03T00:00:20: feat(notifications): add push notification support
