@@ -14716,3 +14716,4 @@
 2026-12-03T03:48:33: fix(cart): resolve state mismatch
 2026-12-03T04:08:01: refactor(service): improve dependency injection
 2026-12-03T04:09:42: quick fix
+2026-12-03T04:11:43: docs(changelog): add release notes for v1.2.0
