@@ -14700,3 +14700,4 @@
 2026-12-02T01:22:06: docs(readme): add setup instructions
 2026-12-02T04:52:39: perf(bundle): enable tree-shaking
 2026-12-02T06:54:56: refactor(service): improve dependency injection
+2026-12-02T11:54:22: refactor(code): replace hardcoded constants
