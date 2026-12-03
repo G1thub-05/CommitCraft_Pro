@@ -14753,3 +14753,4 @@
 2026-12-04T01:13:49: feat(filter): add price range filter
 2026-12-04T01:45:46: fix(perf): resolve memory leak in data stream
 2026-12-04T01:53:32: feat(api): add pagination to product list
+2026-12-04T01:56:24: feat(api): add support for OAuth2 login
