@@ -14743,3 +14743,4 @@
 2026-12-03T18:57:54: refactor(auth): move auth logic to middleware
 2026-12-03T19:54:44: refactor(api): standardize error response format
 2026-12-03T20:21:12: docs(setup): clarify local environment variables
+2026-12-03T20:34:47: refactor(db): extract repository layer
