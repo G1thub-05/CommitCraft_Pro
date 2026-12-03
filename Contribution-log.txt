@@ -14740,3 +14740,4 @@
 2026-12-03T16:23:29: docs(contrib): add contribution guidelines
 2026-12-03T17:06:52: cleanup
 2026-12-03T18:52:24: polishing
+2026-12-03T18:57:54: refactor(auth): move auth logic to middleware
