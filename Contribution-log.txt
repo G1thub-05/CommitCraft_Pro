@@ -14730,3 +14730,4 @@
 2026-12-03T09:29:18: feat(filter): add price range filter
 2026-12-03T11:50:20: refactor(css): migrate to CSS variables
 2026-12-03T11:50:58: typo
+2026-12-03T12:31:23: perf(assets): compress static images
