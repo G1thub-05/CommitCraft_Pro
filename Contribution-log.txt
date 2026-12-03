@@ -14736,3 +14736,4 @@
 2026-12-03T13:51:28: perf(assets): compress static images
 2026-12-03T14:50:52: perf(deps): replace heavy library with lightweight
 2026-12-03T15:19:48: refactor(service): improve dependency injection
+2026-12-03T16:07:35: fix(api): correct calculation error in tax module
