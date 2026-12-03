@@ -14726,3 +14726,4 @@
 2026-12-03T08:14:09: fix(logs): suppress sensitive data in console
 2026-12-03T08:31:33: perf(render): memoize expensive components
 2026-12-03T09:17:05: perf(ui): lazy load images
+2026-12-03T09:18:51: fix(css): fix z-index conflict in header
