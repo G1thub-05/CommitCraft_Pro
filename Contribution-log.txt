@@ -14732,3 +14732,4 @@
 2026-12-03T11:50:58: typo
 2026-12-03T12:31:23: perf(assets): compress static images
 2026-12-03T12:39:09: chore(deps-dev): update jest to latest
+2026-12-03T13:34:28: fix(logs): suppress sensitive data in console
