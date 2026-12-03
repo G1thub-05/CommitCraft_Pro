@@ -14757,3 +14757,4 @@
 2026-12-04T02:41:31: fix(route): fix redirect loop after login
 2026-12-04T03:54:48: docs(api): document user endpoints
 2026-12-04T04:38:46: refactor(nav): simplify routing logic
+2026-12-04T04:45:20: docs(api): document user endpoints
