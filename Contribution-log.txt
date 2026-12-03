@@ -14737,3 +14737,4 @@
 2026-12-03T14:50:52: perf(deps): replace heavy library with lightweight
 2026-12-03T15:19:48: refactor(service): improve dependency injection
 2026-12-03T16:07:35: fix(api): correct calculation error in tax module
+2026-12-03T16:23:29: docs(contrib): add contribution guidelines
