@@ -14734,3 +14734,4 @@
 2026-12-03T12:39:09: chore(deps-dev): update jest to latest
 2026-12-03T13:34:28: fix(logs): suppress sensitive data in console
 2026-12-03T13:51:28: perf(assets): compress static images
+2026-12-03T14:50:52: perf(deps): replace heavy library with lightweight
