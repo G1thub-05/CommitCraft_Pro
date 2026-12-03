@@ -14751,3 +14751,4 @@
 2026-12-04T01:05:32: refactor(nav): simplify routing logic
 2026-12-04T01:09:05: perf(bundle): enable tree-shaking
 2026-12-04T01:13:49: feat(filter): add price range filter
+2026-12-04T01:45:46: fix(perf): resolve memory leak in data stream
