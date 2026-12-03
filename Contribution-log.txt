@@ -14731,3 +14731,4 @@
 2026-12-03T11:50:20: refactor(css): migrate to CSS variables
 2026-12-03T11:50:58: typo
 2026-12-03T12:31:23: perf(assets): compress static images
+2026-12-03T12:39:09: chore(deps-dev): update jest to latest
