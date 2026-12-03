@@ -14741,3 +14741,4 @@
 2026-12-03T17:06:52: cleanup
 2026-12-03T18:52:24: polishing
 2026-12-03T18:57:54: refactor(auth): move auth logic to middleware
+2026-12-03T19:54:44: refactor(api): standardize error response format
