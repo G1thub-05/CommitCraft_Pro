@@ -14719,3 +14719,4 @@
 2026-12-03T04:11:43: docs(changelog): add release notes for v1.2.0
 2026-12-03T04:12:20: docs(config): document environment configuration
 2026-12-03T05:00:08: refactor(model): optimize data structures
+2026-12-03T05:44:53: docs(license): update copyright year
