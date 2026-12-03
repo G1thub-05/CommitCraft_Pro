@@ -14728,3 +14728,4 @@
 2026-12-03T09:17:05: perf(ui): lazy load images
 2026-12-03T09:18:51: fix(css): fix z-index conflict in header
 2026-12-03T09:29:18: feat(filter): add price range filter
+2026-12-03T11:50:20: refactor(css): migrate to CSS variables
