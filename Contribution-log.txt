@@ -14755,3 +14755,4 @@
 2026-12-04T01:53:32: feat(api): add pagination to product list
 2026-12-04T01:56:24: feat(api): add support for OAuth2 login
 2026-12-04T02:41:31: fix(route): fix redirect loop after login
+2026-12-04T03:54:48: docs(api): document user endpoints
