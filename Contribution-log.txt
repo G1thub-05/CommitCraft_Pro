@@ -14783,3 +14783,4 @@
 2026-12-04T22:33:56: refactor(model): optimize data structures
 2026-12-04T22:38:37: docs(changelog): add release notes for v1.2.0
 2026-12-04T23:09:10: wip
+2026-12-04T23:14:31: fix(css): fix z-index conflict in header
