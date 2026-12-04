@@ -14765,3 +14765,4 @@
 2026-12-04T06:47:48: fix(logs): suppress sensitive data in console
 2026-12-04T07:08:57: perf(api): cache responses for public routes
 2026-12-04T08:18:56: minor tweaks
+2026-12-04T08:30:35: refactor(model): optimize data structures
