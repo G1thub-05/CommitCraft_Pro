@@ -14760,3 +14760,4 @@
 2026-12-04T04:45:20: docs(api): document user endpoints
 2026-12-04T04:58:03: refactor(service): improve dependency injection
 2026-12-04T05:17:26: fix(route): fix redirect loop after login
+2026-12-04T05:56:47: cleanup
