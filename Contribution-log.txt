@@ -14763,3 +14763,4 @@
 2026-12-04T05:56:47: cleanup
 2026-12-04T06:25:20: fix(api): correct calculation error in tax module
 2026-12-04T06:47:48: fix(logs): suppress sensitive data in console
+2026-12-04T07:08:57: perf(api): cache responses for public routes
