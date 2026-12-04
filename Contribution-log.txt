@@ -14784,3 +14784,4 @@
 2026-12-04T22:38:37: docs(changelog): add release notes for v1.2.0
 2026-12-04T23:09:10: wip
 2026-12-04T23:14:31: fix(css): fix z-index conflict in header
+2026-12-05T00:00:25: feat(api): add support for OAuth2 login
