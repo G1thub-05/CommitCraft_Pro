@@ -14773,3 +14773,4 @@
 2026-12-04T14:06:12: updates
 2026-12-04T14:25:48: oops
 2026-12-04T14:33:39: fix(route): fix redirect loop after login
+2026-12-04T14:47:58: perf(bundle): enable tree-shaking
