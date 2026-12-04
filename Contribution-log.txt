@@ -14785,3 +14785,4 @@
 2026-12-04T23:09:10: wip
 2026-12-04T23:14:31: fix(css): fix z-index conflict in header
 2026-12-05T00:00:25: feat(api): add support for OAuth2 login
+2026-12-05T00:46:33: refactor(api): standardize error response format
