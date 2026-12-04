@@ -14781,3 +14781,4 @@
 2026-12-04T20:15:23: typo
 2026-12-04T21:37:04: final touch
 2026-12-04T22:33:56: refactor(model): optimize data structures
+2026-12-04T22:38:37: docs(changelog): add release notes for v1.2.0
