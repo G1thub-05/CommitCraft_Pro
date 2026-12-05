@@ -14793,3 +14793,4 @@
 2026-12-05T06:01:03: perf(deps): replace heavy library with lightweight
 2026-12-05T06:05:55: more stuff
 2026-12-05T07:48:46: docs(config): document environment configuration
+2026-12-05T08:24:55: refactor(css): migrate to CSS variables
