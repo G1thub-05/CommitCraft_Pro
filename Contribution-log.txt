@@ -14806,3 +14806,4 @@
 2026-12-05T16:11:13: perf(assets): compress static images
 2026-12-05T16:20:42: wip
 2026-12-05T16:45:15: chore(lint): fix pre-commit hook errors
+2026-12-05T17:05:15: refactor(service): improve dependency injection
