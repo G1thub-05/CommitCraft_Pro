@@ -14799,3 +14799,4 @@
 2026-12-05T10:59:59: feat(search): implement fuzzy search
 2026-12-05T11:03:29: feat(api): add support for OAuth2 login
 2026-12-05T12:23:42: chore(build): remove legacy scripts
+2026-12-05T12:29:04: perf(assets): compress static images
