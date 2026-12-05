@@ -14803,3 +14803,4 @@
 2026-12-05T14:04:20: perf(db): add index to email column
 2026-12-05T14:23:46: fix(perf): resolve memory leak in data stream
 2026-12-05T15:35:26: docs(license): update copyright year
+2026-12-05T16:11:13: perf(assets): compress static images
