@@ -14809,3 +14809,4 @@
 2026-12-05T17:05:15: refactor(service): improve dependency injection
 2026-12-05T18:08:45: refactor(service): improve dependency injection
 2026-12-05T18:21:32: fix(logs): suppress sensitive data in console
+2026-12-05T18:34:10: refactor(utils): remove unused helper functions
