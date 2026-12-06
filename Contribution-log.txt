@@ -14815,3 +14815,4 @@
 2026-12-05T21:43:41: docs(api): document user endpoints
 2026-12-05T21:46:48: wip
 2026-12-07T03:20:56: typo
+2026-12-07T03:58:20: refactor(ui): split large component into smaller ones
