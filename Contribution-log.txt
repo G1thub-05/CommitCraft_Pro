@@ -14818,3 +14818,4 @@
 2026-12-07T03:58:20: refactor(ui): split large component into smaller ones
 2026-12-07T05:34:50: docs(setup): clarify local environment variables
 2026-12-07T07:58:31: feat(profile): allow users to upload avatar
+2026-12-07T10:27:40: chore(git): update .gitignore
