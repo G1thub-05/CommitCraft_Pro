@@ -14821,3 +14821,4 @@
 2026-12-07T10:27:40: chore(git): update .gitignore
 2026-12-07T10:52:01: oops
 2026-12-07T11:35:12: perf(ui): lazy load images
+2026-12-07T12:32:11: feat(auth): add user registration endpoint
