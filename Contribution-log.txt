@@ -14827,3 +14827,4 @@
 2026-12-07T13:27:31: fix(ui): fix overflow issue on mobile
 2026-12-07T16:42:28: wip
 2026-12-07T18:04:45: chore(assets): remove unused icons
+2026-12-07T23:55:45: refactor(db): extract repository layer
