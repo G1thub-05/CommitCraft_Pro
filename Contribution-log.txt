@@ -14830,3 +14830,4 @@
 2026-12-07T23:55:45: refactor(db): extract repository layer
 2026-12-07T23:59:34: perf(assets): compress static images
 2026-12-08T00:04:49: fix(forms): fix submit button disabled state
+2026-12-08T00:18:31: feat(email): integrate SendGrid
