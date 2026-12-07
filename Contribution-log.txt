@@ -14824,3 +14824,4 @@
 2026-12-07T12:32:11: feat(auth): add user registration endpoint
 2026-12-07T13:05:30: refactor(ui): split large component into smaller ones
 2026-12-07T13:18:09: chore(assets): remove unused icons
+2026-12-07T13:27:31: fix(ui): fix overflow issue on mobile
