@@ -14834,3 +14834,4 @@
 2026-12-08T01:24:03: just committing
 2026-12-08T01:38:45: feat(api): add pagination to product list
 2026-12-08T02:28:49: cleanup
+2026-12-08T02:32:44: fix(forms): fix submit button disabled state
