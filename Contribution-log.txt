@@ -14868,3 +14868,4 @@
 2026-12-08T20:14:40: refactor(model): optimize data structures
 2026-12-08T20:57:47: refactor(nav): simplify routing logic
 2026-12-08T20:59:06: refactor(model): optimize data structures
+2026-12-08T21:20:52: refactor(api): standardize error response format
