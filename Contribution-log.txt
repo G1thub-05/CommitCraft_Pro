@@ -14872,3 +14872,4 @@
 2026-12-08T21:37:38: fix(api): fix incorrect status code on 404
 2026-12-09T00:30:03: docs(config): document environment configuration
 2026-12-09T01:27:40: wip
+2026-12-09T04:43:36: docs(changelog): add release notes for v1.2.0
