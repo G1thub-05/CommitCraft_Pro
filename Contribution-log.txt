@@ -14851,3 +14851,4 @@
 2026-12-08T10:55:37: perf(query): reduce database fetch operations
 2026-12-08T11:16:23: fix(ui): fix overflow issue on mobile
 2026-12-08T11:17:08: refactor(css): migrate to CSS variables
+2026-12-08T12:41:57: feat(map): integrate Google Maps API
