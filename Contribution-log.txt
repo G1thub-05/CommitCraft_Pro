@@ -14856,3 +14856,4 @@
 2026-12-08T13:42:42: perf(api): cache responses for public routes
 2026-12-08T13:44:42: oops
 2026-12-08T13:46:09: fix(search): handle empty queries gracefully
+2026-12-08T15:26:21: just committing
