@@ -14860,3 +14860,4 @@
 2026-12-08T15:36:38: bug hunting
 2026-12-08T16:05:47: chore(husky): add commit-msg linting
 2026-12-08T17:29:45: feat(notifications): add push notification support
+2026-12-08T18:24:35: fix(forms): fix submit button disabled state
