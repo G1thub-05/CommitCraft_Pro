@@ -14866,3 +14866,4 @@
 2026-12-08T19:42:09: docs(style): fix typos in README
 2026-12-08T19:48:18: docs(readme): add project badges
 2026-12-08T20:14:40: refactor(model): optimize data structures
+2026-12-08T20:57:47: refactor(nav): simplify routing logic
