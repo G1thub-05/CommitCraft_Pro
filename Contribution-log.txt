@@ -14858,3 +14858,4 @@
 2026-12-08T13:46:09: fix(search): handle empty queries gracefully
 2026-12-08T15:26:21: just committing
 2026-12-08T15:36:38: bug hunting
+2026-12-08T16:05:47: chore(husky): add commit-msg linting
