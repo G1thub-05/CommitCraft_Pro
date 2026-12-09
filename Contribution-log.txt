@@ -14882,3 +14882,4 @@
 2026-12-09T13:33:24: refactor(nav): simplify routing logic
 2026-12-09T17:07:39: refactor(ui): split large component into smaller ones
 2026-12-09T17:11:54: fix(perf): resolve memory leak in data stream
+2026-12-09T19:21:00: docs(readme): add project badges
