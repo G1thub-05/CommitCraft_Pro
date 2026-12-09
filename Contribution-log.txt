@@ -14888,3 +14888,4 @@
 2026-12-10T00:40:25: docs(setup): clarify local environment variables
 2026-12-10T00:46:46: fix(route): fix redirect loop after login
 2026-12-10T01:33:05: feat(chat): implement real-time message delivery
+2026-12-10T02:26:24: feat(export): add CSV export for reports
