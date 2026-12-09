@@ -14878,3 +14878,4 @@
 2026-12-09T07:13:44: bug hunting
 2026-12-09T07:45:22: docs(api): document user endpoints
 2026-12-09T09:19:17: fix(css): fix z-index conflict in header
+2026-12-09T12:57:14: refactor(nav): simplify routing logic
