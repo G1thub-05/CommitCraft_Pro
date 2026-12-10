@@ -14896,3 +14896,4 @@
 2026-12-10T04:03:25: refactor(service): improve dependency injection
 2026-12-10T04:31:10: final touch
 2026-12-10T05:22:39: chore(ci): update build pipeline configuration
+2026-12-10T06:55:24: docs(architecture): add component diagram
