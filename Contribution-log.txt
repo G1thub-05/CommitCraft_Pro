@@ -14917,3 +14917,4 @@
 2026-12-10T17:40:07: feat(settings): add password strength meter
 2026-12-10T17:51:30: perf(db): add index to email column
 2026-12-10T18:48:51: docs(changelog): add release notes for v1.2.0
+2026-12-10T19:24:02: feat(cart): add 'save for later' functionality
