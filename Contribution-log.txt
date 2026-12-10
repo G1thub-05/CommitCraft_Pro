@@ -14915,3 +14915,4 @@
 2026-12-10T15:41:40: feat(map): integrate Google Maps API
 2026-12-10T16:53:36: docs(style): fix typos in README
 2026-12-10T17:40:07: feat(settings): add password strength meter
+2026-12-10T17:51:30: perf(db): add index to email column
