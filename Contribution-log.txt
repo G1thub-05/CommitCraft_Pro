@@ -14933,3 +14933,4 @@
 2026-12-11T19:13:20: final touch
 2026-12-11T20:14:37: docs(changelog): add release notes for v1.2.0
 2026-12-11T20:18:05: fix(db): prevent duplicate user insertion
+2026-12-11T23:59:38: just committing
