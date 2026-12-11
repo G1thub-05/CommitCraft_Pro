@@ -14935,3 +14935,4 @@
 2026-12-11T20:18:05: fix(db): prevent duplicate user insertion
 2026-12-11T23:59:38: just committing
 2026-12-12T02:22:35: fix(css): fix z-index conflict in header
+2026-12-12T03:04:57: fix(search): handle empty queries gracefully
