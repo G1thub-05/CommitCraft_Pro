@@ -14928,3 +14928,4 @@
 2026-12-11T00:02:43: refactor(utils): remove unused helper functions
 2026-12-11T11:22:06: fix(search): handle empty queries gracefully
 2026-12-11T12:02:01: perf(bundle): enable tree-shaking
+2026-12-11T12:28:51: refactor(code): replace hardcoded constants
