@@ -14947,3 +14947,4 @@
 2026-12-13T00:42:18: feat(notifications): add push notification support
 2026-12-13T01:24:52: docs(config): document environment configuration
 2026-12-13T01:51:16: docs(architecture): add component diagram
+2026-12-13T01:53:43: refactor(ui): split large component into smaller ones
