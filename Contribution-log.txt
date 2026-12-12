@@ -14938,3 +14938,4 @@
 2026-12-12T03:04:57: fix(search): handle empty queries gracefully
 2026-12-12T11:21:32: feat(map): integrate Google Maps API
 2026-12-12T16:06:59: fix(i18n): fix broken string interpolation
+2026-12-12T17:22:16: feat(api): add support for OAuth2 login
