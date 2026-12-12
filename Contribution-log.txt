@@ -14945,3 +14945,4 @@
 2026-12-12T22:41:43: chore(deps): bump dependencies
 2026-12-12T23:09:56: typo
 2026-12-13T00:42:18: feat(notifications): add push notification support
+2026-12-13T01:24:52: docs(config): document environment configuration
