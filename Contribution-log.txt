@@ -14940,3 +14940,4 @@
 2026-12-12T16:06:59: fix(i18n): fix broken string interpolation
 2026-12-12T17:22:16: feat(api): add support for OAuth2 login
 2026-12-12T18:25:21: fix(route): fix redirect loop after login
+2026-12-12T22:27:59: chore(git): update .gitignore
