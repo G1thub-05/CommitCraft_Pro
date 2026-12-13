@@ -14951,3 +14951,4 @@
 2026-12-13T02:01:27: feat(profile): allow users to upload avatar
 2026-12-13T06:40:17: refactor(model): optimize data structures
 2026-12-13T07:51:35: feat(chat): implement real-time message delivery
+2026-12-13T08:32:27: refactor(api): standardize error response format
