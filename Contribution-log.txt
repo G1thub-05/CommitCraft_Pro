@@ -15197,3 +15197,4 @@
 2026-12-14T10:53:13: more stuff
 2026-12-14T11:41:32: just committing
 2026-12-14T14:02:07: wip
+2026-12-14T14:12:39: perf(bundle): enable tree-shaking
