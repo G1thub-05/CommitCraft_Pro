@@ -15199,3 +15199,4 @@
 2026-12-14T14:02:07: wip
 2026-12-14T14:12:39: perf(bundle): enable tree-shaking
 2026-12-14T15:29:40: refactor(css): migrate to CSS variables
+2026-12-14T16:10:22: refactor(service): improve dependency injection
