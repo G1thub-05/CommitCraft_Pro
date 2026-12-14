@@ -14964,3 +14964,4 @@
 2026-12-14T08:45:32: refactor(db): extract repository layer
 2026-12-14T10:13:06: fix(forms): fix submit button disabled state
 2026-12-14T10:27:49: cleanup
+2026-12-14T10:56:44: refactor(model): optimize data structures
