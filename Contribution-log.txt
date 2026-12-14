@@ -14970,3 +14970,4 @@
 2026-12-14T13:42:30: wip
 2026-12-14T21:25:57: perf(ui): lazy load images
 2026-12-14T23:06:17: refactor(service): improve dependency injection
+2026-12-15T01:33:47: feat(email): integrate SendGrid
