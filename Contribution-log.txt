@@ -15190,3 +15190,4 @@
 2026-12-30T22:53:00: cleanup
 2026-12-30T23:49:51: chore(docker): update base image
 2026-12-14T09:14:09: docs(setup): clarify local environment variables
+2026-12-14T09:30:17: refactor(code): replace hardcoded constants
