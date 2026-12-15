@@ -14994,3 +14994,4 @@
 2026-12-16T03:08:50: refactor(service): improve dependency injection
 2026-12-16T03:21:31: fix(ui): fix overflow issue on mobile
 2026-12-16T03:38:36: chore(husky): add commit-msg linting
+2026-12-16T03:40:39: docs(license): update copyright year
