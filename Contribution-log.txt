@@ -14989,3 +14989,4 @@
 2026-12-16T02:19:36: minor tweaks
 2026-12-16T02:25:12: feat(export): add CSV export for reports
 2026-12-16T02:35:52: fix(search): handle empty queries gracefully
+2026-12-16T02:41:22: refactor(code): replace hardcoded constants
