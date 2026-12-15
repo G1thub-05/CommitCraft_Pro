@@ -15205,3 +15205,4 @@
 2026-12-14T17:55:57: perf(network): enable gzip compression
 2026-12-15T09:01:45: just committing
 2026-12-15T09:10:42: refactor(nav): simplify routing logic
+2026-12-15T10:46:10: fix(perf): resolve memory leak in data stream
