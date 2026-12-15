@@ -15207,3 +15207,4 @@
 2026-12-15T09:10:42: refactor(nav): simplify routing logic
 2026-12-15T10:46:10: fix(perf): resolve memory leak in data stream
 2026-12-15T10:57:43: docs(changelog): add release notes for v1.2.0
+2026-12-15T11:41:00: typo
