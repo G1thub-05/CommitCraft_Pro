@@ -15214,3 +15214,4 @@
 2026-12-15T13:14:17: docs(changelog): add release notes for v1.2.0
 2026-12-15T13:28:38: bug hunting
 2026-12-15T14:15:41: chore(ci): update build pipeline configuration
+2026-12-15T14:33:34: refactor(css): migrate to CSS variables
