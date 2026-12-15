@@ -15215,3 +15215,4 @@
 2026-12-15T13:28:38: bug hunting
 2026-12-15T14:15:41: chore(ci): update build pipeline configuration
 2026-12-15T14:33:34: refactor(css): migrate to CSS variables
+2026-12-15T15:38:16: fix(route): fix redirect loop after login
