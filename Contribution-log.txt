@@ -14985,3 +14985,4 @@
 2026-12-15T18:51:25: feat(api): add support for OAuth2 login
 2026-12-15T19:58:09: fix(forms): fix submit button disabled state
 2026-12-16T01:45:34: docs(config): document environment configuration
+2026-12-16T02:10:52: fix(auth): resolve race condition in token refresh
