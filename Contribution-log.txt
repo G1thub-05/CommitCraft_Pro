@@ -15209,3 +15209,4 @@
 2026-12-15T10:57:43: docs(changelog): add release notes for v1.2.0
 2026-12-15T11:41:00: typo
 2026-12-15T12:02:23: docs(style): fix typos in README
+2026-12-15T12:11:49: refactor(auth): move auth logic to middleware
