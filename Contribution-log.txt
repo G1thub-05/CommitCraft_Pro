@@ -15031,3 +15031,4 @@
 2026-12-16T19:49:29: feat(api): add pagination to product list
 2026-12-16T20:02:09: feat(auth): add user registration endpoint
 2026-12-16T21:14:12: refactor(model): optimize data structures
+2026-12-16T21:15:59: refactor(service): improve dependency injection
