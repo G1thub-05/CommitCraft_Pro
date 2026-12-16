@@ -15011,3 +15011,4 @@
 2026-12-16T10:47:02: docs(api): document user endpoints
 2026-12-16T11:03:43: feat(api): add support for OAuth2 login
 2026-12-16T11:15:51: chore(git): update .gitignore
+2026-12-16T11:22:21: typo
