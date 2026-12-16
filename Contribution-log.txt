@@ -15008,3 +15008,4 @@
 2026-12-16T08:33:38: cleanup
 2026-12-16T08:57:39: refactor(utils): remove unused helper functions
 2026-12-16T10:16:39: chore(lint): fix pre-commit hook errors
+2026-12-16T10:47:02: docs(api): document user endpoints
