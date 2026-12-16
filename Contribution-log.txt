@@ -15009,3 +15009,4 @@
 2026-12-16T08:57:39: refactor(utils): remove unused helper functions
 2026-12-16T10:16:39: chore(lint): fix pre-commit hook errors
 2026-12-16T10:47:02: docs(api): document user endpoints
+2026-12-16T11:03:43: feat(api): add support for OAuth2 login
