@@ -15017,3 +15017,4 @@
 2026-12-16T13:08:38: quick fix
 2026-12-16T13:41:17: docs(style): fix typos in README
 2026-12-16T13:42:25: fix(ui): fix overflow issue on mobile
+2026-12-16T13:57:16: perf(db): add index to email column
