@@ -15016,3 +15016,4 @@
 2026-12-16T13:06:13: perf(deps): replace heavy library with lightweight
 2026-12-16T13:08:38: quick fix
 2026-12-16T13:41:17: docs(style): fix typos in README
+2026-12-16T13:42:25: fix(ui): fix overflow issue on mobile
