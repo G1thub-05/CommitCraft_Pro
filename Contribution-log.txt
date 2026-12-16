@@ -15037,3 +15037,4 @@
 2026-12-16T21:48:26: refactor(auth): move auth logic to middleware
 2026-12-16T21:58:53: refactor(nav): simplify routing logic
 2026-12-16T23:21:22: quick fix
+2026-12-17T00:05:09: feat(notifications): add push notification support
