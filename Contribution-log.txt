@@ -15029,3 +15029,4 @@
 2026-12-16T19:25:53: chore(ci): update build pipeline configuration
 2026-12-16T19:49:09: polishing
 2026-12-16T19:49:29: feat(api): add pagination to product list
+2026-12-16T20:02:09: feat(auth): add user registration endpoint
