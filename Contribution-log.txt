@@ -15046,3 +15046,4 @@
 2026-12-17T17:17:03: refactor(db): extract repository layer
 2026-12-17T18:28:22: chore(ci): update build pipeline configuration
 2026-12-17T19:38:01: refactor(code): replace hardcoded constants
+2026-12-17T22:15:42: chore(build): remove legacy scripts
