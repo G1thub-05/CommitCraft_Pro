@@ -15225,3 +15225,4 @@
 2026-12-16T16:54:42: refactor(db): extract repository layer
 2026-12-17T10:33:06: refactor(db): extract repository layer
 2026-12-17T10:46:39: chore(git): update .gitignore
+2026-12-17T11:14:35: fix(search): handle empty queries gracefully
