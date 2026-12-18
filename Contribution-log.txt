@@ -15054,3 +15054,4 @@
 2026-12-18T13:37:40: fix(validation): allow special chars in username
 2026-12-18T15:24:53: docs(config): document environment configuration
 2026-12-18T17:22:56: feat(export): add CSV export for reports
+2026-12-18T18:37:11: refactor(auth): move auth logic to middleware
