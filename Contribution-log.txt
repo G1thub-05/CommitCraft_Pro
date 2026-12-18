@@ -15055,3 +15055,4 @@
 2026-12-18T15:24:53: docs(config): document environment configuration
 2026-12-18T17:22:56: feat(export): add CSV export for reports
 2026-12-18T18:37:11: refactor(auth): move auth logic to middleware
+2026-12-18T19:05:43: perf(assets): compress static images
