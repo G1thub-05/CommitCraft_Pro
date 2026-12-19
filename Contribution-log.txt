@@ -15060,3 +15060,4 @@
 2026-12-19T02:57:22: docs(readme): add project badges
 2026-12-19T04:39:19: docs(changelog): add release notes for v1.2.0
 2026-12-19T05:58:17: fix(deps): update vulnerable library version
+2026-12-19T09:13:00: perf(assets): compress static images
