@@ -15069,3 +15069,4 @@
 2026-12-19T21:25:35: refactor(css): migrate to CSS variables
 2026-12-19T23:29:35: wip
 2026-12-20T02:17:53: more stuff
+2026-12-20T05:19:47: refactor(auth): move auth logic to middleware
