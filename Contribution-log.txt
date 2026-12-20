@@ -15074,3 +15074,4 @@
 2026-12-20T15:10:15: fix(ui): fix overflow issue on mobile
 2026-12-20T16:36:46: docs(readme): add project badges
 2026-12-20T18:05:05: perf(deps): replace heavy library with lightweight
+2026-12-20T20:47:21: refactor(auth): move auth logic to middleware
