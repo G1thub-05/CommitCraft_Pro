@@ -15082,3 +15082,4 @@
 2026-12-23T16:09:35: oops
 2026-12-23T18:00:24: perf(db): add index to email column
 2026-12-24T00:20:45: feat(chat): implement real-time message delivery
+2026-12-24T00:46:23: feat(notifications): add push notification support
