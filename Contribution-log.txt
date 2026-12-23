@@ -15228,3 +15228,4 @@
 2026-12-17T11:14:35: fix(search): handle empty queries gracefully
 2026-12-23T09:26:21: docs(architecture): add component diagram
 2026-12-23T12:05:42: docs(changelog): add release notes for v1.2.0
+2026-12-23T15:09:19: ez patch
