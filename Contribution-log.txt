@@ -15230,3 +15230,4 @@
 2026-12-23T12:05:42: docs(changelog): add release notes for v1.2.0
 2026-12-23T15:09:19: ez patch
 2026-12-23T16:29:09: feat(profile): allow users to upload avatar
+2026-12-23T17:23:51: final touch
