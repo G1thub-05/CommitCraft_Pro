@@ -15089,3 +15089,4 @@
 2026-12-24T18:10:05: feat(cart): add 'save for later' functionality
 2026-12-24T20:25:52: docs(style): fix typos in README
 2026-12-24T21:04:48: refactor(service): improve dependency injection
+2026-12-24T23:22:29: feat(api): add pagination to product list
