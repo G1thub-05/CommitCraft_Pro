@@ -15234,3 +15234,4 @@
 2026-12-23T17:28:58: fix(css): fix z-index conflict in header
 2026-12-24T10:17:44: final touch
 2026-12-24T11:33:00: docs(changelog): add release notes for v1.2.0
+2026-12-24T15:16:44: more stuff
