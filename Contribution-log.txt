@@ -15092,3 +15092,4 @@
 2026-12-24T23:22:29: feat(api): add pagination to product list
 2026-12-24T23:28:22: more stuff
 2026-12-25T00:05:47: feat(api): add support for OAuth2 login
+2026-12-25T00:32:25: refactor(service): improve dependency injection
