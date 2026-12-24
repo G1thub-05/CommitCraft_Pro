@@ -15086,3 +15086,4 @@
 2026-12-24T04:05:38: refactor(code): replace hardcoded constants
 2026-12-24T13:40:30: feat(settings): add password strength meter
 2026-12-24T15:31:04: refactor(auth): move auth logic to middleware
+2026-12-24T18:10:05: feat(cart): add 'save for later' functionality
