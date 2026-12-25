@@ -15236,3 +15236,4 @@
 2026-12-24T11:33:00: docs(changelog): add release notes for v1.2.0
 2026-12-24T15:16:44: more stuff
 2026-12-24T17:27:58: docs(style): fix typos in README
+2026-12-25T14:23:59: refactor(code): replace hardcoded constants
