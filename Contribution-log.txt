@@ -15119,3 +15119,4 @@
 2026-12-25T15:16:24: just committing
 2026-12-25T15:22:38: feat(map): integrate Google Maps API
 2026-12-25T16:36:16: docs(readme): add project badges
+2026-12-25T18:08:08: refactor(css): migrate to CSS variables
