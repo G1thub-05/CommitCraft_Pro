@@ -15111,3 +15111,4 @@
 2026-12-25T12:30:33: cleanup
 2026-12-25T12:31:42: fix(api): fix incorrect status code on 404
 2026-12-25T12:55:35: fix(auth): resolve race condition in token refresh
+2026-12-25T13:20:49: feat(settings): add password strength meter
