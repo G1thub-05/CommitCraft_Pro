@@ -15110,3 +15110,4 @@
 2026-12-25T12:16:47: refactor(code): replace hardcoded constants
 2026-12-25T12:30:33: cleanup
 2026-12-25T12:31:42: fix(api): fix incorrect status code on 404
+2026-12-25T12:55:35: fix(auth): resolve race condition in token refresh
