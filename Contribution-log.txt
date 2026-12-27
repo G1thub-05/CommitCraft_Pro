@@ -15130,3 +15130,4 @@
 2026-12-26T19:02:00: polishing
 2026-12-27T04:08:03: refactor(api): standardize error response format
 2026-12-27T14:47:49: feat(settings): add password strength meter
+2026-12-27T15:06:35: fix(route): fix redirect loop after login
