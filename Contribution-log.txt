@@ -15239,3 +15239,4 @@
 2026-12-25T14:23:59: refactor(code): replace hardcoded constants
 2026-12-25T15:34:11: typo
 2026-12-28T09:32:10: feat(notifications): add push notification support
+2026-12-28T13:17:11: refactor(utils): remove unused helper functions
