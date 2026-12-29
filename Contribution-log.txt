@@ -15142,3 +15142,4 @@
 2026-12-28T18:47:01: refactor(ui): split large component into smaller ones
 2026-12-30T00:02:55: updates
 2026-12-30T00:31:45: refactor(css): migrate to CSS variables
+2026-12-30T00:50:52: docs(architecture): add component diagram
