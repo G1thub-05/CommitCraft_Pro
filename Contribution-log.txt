@@ -15180,3 +15180,4 @@
 2026-12-30T17:15:56: fix(search): handle empty queries gracefully
 2026-12-30T17:20:40: refactor(code): replace hardcoded constants
 2026-12-30T19:08:14: feat(map): integrate Google Maps API
+2026-12-30T19:50:52: feat(filter): add price range filter
