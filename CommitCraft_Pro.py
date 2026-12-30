@@ -510,7 +510,7 @@ def main(
 
     console.print()
     header = Text(justify="center")
-    header.append("COMMITE CRAFT PRO\n",style="bold bright_green")
+    header.append("COMMIT CRAFT PRO\n",style="bold bright_green")
     header.append("GITHUB CONTRIBUTION TOOL BY DIGESHWAR",style="bold white")
     console.print(
         Align.center(
