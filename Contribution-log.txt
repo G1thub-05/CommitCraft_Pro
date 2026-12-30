@@ -15182,3 +15182,4 @@
 2026-12-30T19:08:14: feat(map): integrate Google Maps API
 2026-12-30T19:50:52: feat(filter): add price range filter
 2026-12-30T20:44:37: refactor(db): extract repository layer
+2026-12-30T20:57:37: chore(config): update tailwind.config.js
