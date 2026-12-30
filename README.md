@@ -80,7 +80,7 @@ Before running CommitCraft Pro, ensure that the following software and tools are
 
 - **Run the Application:** After installing the dependencies, execute Python file: <code>python CommitCraft_Pro.py</code>
 
-- **configure preferences:** Once application starts, follow on-screen instructions and generate your activity simulation.
+- **configure preferences:** Once application starts, follow on-screen instructions and generate your activity.
 
 
 
