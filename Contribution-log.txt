@@ -15157,3 +15157,4 @@
 2026-12-30T05:02:20: wip
 2026-12-30T05:57:38: more stuff
 2026-12-30T06:09:40: updates
+2026-12-30T06:14:23: chore(assets): remove unused icons
