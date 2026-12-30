@@ -61,7 +61,7 @@ Before running CommitCraft Pro, ensure that the following software and tools are
 - **Python 3.9 or above:** Required to execute the application and its Python-based functionality.
 - **Git:** Required for repository-related operations and Git integration.
 - **Internet Connection:** Required to access GitHub API services and retrieve account information.
-- **Python Libraries:** Typer, Rich, and Requests are required for CLI interaction, terminal formatting, and API communication.
+- **Python Libraries:** Typer, Rich, and Requests are required for CLI interaction, formatting, and API communication.
 
 
 
