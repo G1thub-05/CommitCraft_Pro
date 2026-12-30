@@ -7,7 +7,7 @@ It is a Python-based command-line application designed to simulate GitHub-style 
 </p>
 
 <p align="center">
-  <img src="Commitcraft-pro.svg" width="100%" alt="CommitCraft Pro">
+  <img src="CommitCraft Pro Github Automation.svg" width="100%" alt="CommitCraft Pro">
 </p>
 
 > [!NOTE]
