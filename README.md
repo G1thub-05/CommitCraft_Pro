@@ -69,17 +69,11 @@ Before running CommitCraft Pro, ensure that the following software and tools are
 
 
 - **Open the GitHub Repository:** Visit your private GitHub repository and open its main page.
-
 - **Copy the Repository URL:** Click the **Code** button and copy the repository URL.
-
 - **Clone the Repository:** Open Terminal execute the following command: <code>git clone YOUR_REPOSITORY_URL</code>
-
 - **Open the Project Folder:** Navigate to the cloned project directory and launch Terminal inside that folder.
-
 - **Install Dependencies:** Install required Python libraries using: <code>pip install typer requests rich python-dateutil</code>
-
 - **Run the Application:** After installing the dependencies, execute Python file: <code>python CommitCraft_Pro.py</code>
-
 - **configure preferences:** Once application starts, follow on-screen instructions and generate your activity.
 
 
