@@ -15178,3 +15178,4 @@
 2026-12-30T16:33:27: docs(setup): clarify local environment variables
 2026-12-30T16:40:42: fix(deps): update vulnerable library version
 2026-12-30T17:15:56: fix(search): handle empty queries gracefully
+2026-12-30T17:20:40: refactor(code): replace hardcoded constants
