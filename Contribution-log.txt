@@ -15175,3 +15175,4 @@
 2026-12-30T14:33:43: fix(search): handle empty queries gracefully
 2026-12-30T16:09:43: refactor(ui): split large component into smaller ones
 2026-12-30T16:18:59: docs(style): fix typos in README
+2026-12-30T16:33:27: docs(setup): clarify local environment variables
