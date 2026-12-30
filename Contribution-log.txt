@@ -15165,3 +15165,4 @@
 2026-12-30T08:07:23: chore(lint): fix pre-commit hook errors
 2026-12-30T08:28:26: refactor(model): optimize data structures
 2026-12-30T08:36:53: perf(db): add index to email column
+2026-12-30T09:36:27: chore(build): remove legacy scripts
