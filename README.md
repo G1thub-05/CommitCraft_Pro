@@ -11,7 +11,7 @@ It is a Python-based command-line application designed to simulate GitHub-style 
 </p>
 
 > [!NOTE]
-> This tool is intended for **local simulation, personal and only for educational purposes**. It is designed to help you experiment with Git history and explore visualization patterns on your profile. **We are not responsible for how you use this tool or any consequences resulting from its use.** Simulated activities are not genuine GitHub contribution history. Use it responsibly!
+> <p align="justify">This tool is intended for **local simulation, personal and only for educational purposes**. It is designed to help you experiment with Git history and explore visualization patterns on your profile. **We are not responsible for how you use this tool or any consequences resulting from its use.** Simulated activities are not genuine GitHub contribution history. Use it responsibly!</p>
 ---
 
 ## **✨ Features**
